@@ -102,7 +102,7 @@ The application defaults are defined in [`src/Aiursoft.EventsRecorder/appsetting
     "AllowCache": "True",
 
     "DbType": "Sqlite",
-    "DefaultConnection": "DataSource=app.db;Cache=Shared"
+    "DefaultConnection": "DataSource=app.db"
 
     // sudo docker run -d --name db -e MYSQL_RANDOM_ROOT_PASSWORD=true -e MYSQL_DATABASE=events-recorder -e MYSQL_USER=events-recorder -e MYSQL_PASSWORD=events-recorder-password -p 3306:3306 hub.aiursoft.com/mysql
     //"DbType": "MySql",
