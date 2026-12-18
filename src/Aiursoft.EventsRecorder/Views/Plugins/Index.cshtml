@@ -66,11 +66,11 @@ Localization markers for dotlang:
                     <div>
                         <h5 class="card-title mb-0">
                             <i class="align-middle me-2" data-lucide="plug"></i>
-                            @Localizer[result.Plugin.Name]
+                            @result.Plugin.Name
                             @if (result.IsConfigured)
                             {
                                 <button type="button" class="btn btn-sm btn-link text-muted" data-bs-toggle="popover" data-bs-trigger="hover focus" data-bs-placement="auto" data-bs-container="body"
-                                        aria-label="@string.Format(@Localizer["About {0}"].Value, Localizer[result.Plugin.Name].Value)" data-bs-content="@Localizer[result.Plugin.Description]">
+                                        aria-label="@string.Format(@Localizer["About {0}"].Value, result.Plugin.Name)" data-bs-content="@result.Plugin.Description">
                                     <i class="align-middle" data-lucide="circle-help" aria-hidden="true" style="width:16px;height:16px;"></i>
                                 </button>
                             }
@@ -99,11 +99,11 @@ Localization markers for dotlang:
                                             <small class="text-muted fs-6">@metric.Unit</small>
                                         </div>
                                         <div class="text-muted small">
-                                            @Localizer[metric.MetricName]
+                                            @metric.MetricName
                                             @if (!string.IsNullOrWhiteSpace(metric.Explanation))
                                             {
                                                 <button type="button" class="btn btn-sm btn-link text-muted" data-bs-toggle="popover" data-bs-trigger="hover focus" data-bs-placement="auto" data-bs-container="body"
-                                                        aria-label="@string.Format(@Localizer["About {0}"].Value, Localizer[metric.MetricName].Value)" data-bs-content="@Localizer[metric.Explanation]">
+                                                        aria-label="@string.Format(@Localizer["About {0}"].Value, metric.MetricName)" data-bs-content="@metric.Explanation">
                                                     <i class="align-middle" data-lucide="circle-help" aria-hidden="true" style="width:16px;height:16px;"></i>
                                                 </button>
                                             }
@@ -115,7 +115,7 @@ Localization markers for dotlang:
                     }
                     else if (!result.IsConfigured)
                     {
-                        <p class="text-muted small mb-0">@Localizer[result.Plugin.Description]</p>
+                        <p class="text-muted small mb-0">@result.Plugin.Description</p>
                     }
                     else
                     {
