@@ -1,24 +1,25 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-  <xs:schema id="root">
-    <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-  </xs:schema>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
-  <resheader name="version">
-    <value>1.3</value>
-  </resheader>
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>"Fire-and-forget"-ondersteuning voor langdurige taken (zoals e-mails of AI), met een GUI voor wachtrijbeheer, parallelle verwerking en annulering.</value>
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
+    <value>&quot;Fire-and-forget&quot;-ondersteuning voor langdurige taken (zoals e-mails of AI), met een GUI voor wachtrijbeheer, parallelle verwerking en annulering.</value>
   </data>
   <data name="1. Define an Event Type" xml:space="preserve">
     <value>1. Definieer een gebeurtenistype</value>
@@ -56,7 +57,7 @@
   <data name="Achieve more with Aiursoft Event Recorder" xml:space="preserve">
     <value>Bereik meer met Aiursoft Event Recorder</value>
   </data>
-  <data name="Add free-form notes to any event record for additional context that doesn't fit neatly into structured fields." xml:space="preserve">
+  <data name="Add free-form notes to any event record for additional context that doesn&apos;t fit neatly into structured fields." xml:space="preserve">
     <value>Voeg vrije notities toe aan elk gebeurtenisrecord voor extra context die niet netjes in gestructureerde velden past.</value>
   </data>
   <data name="Add the data fields that matter for this event — Distance, Duration, Medication Name, Dosage — choosing the field type and whether each is required." xml:space="preserve">
@@ -74,14 +75,14 @@
   <data name="Aiursoft Event Recorder" xml:space="preserve">
     <value>Aiursoft Event Recorder</value>
   </data>
-  <data name="Aiursoft Event Recorder is our definitive choice for enterprise projects! It's built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
+  <data name="Aiursoft Event Recorder is our definitive choice for enterprise projects! It&apos;s built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
     <value>Aiursoft Event Recorder is onze definitieve keuze voor enterprise projecten! Het is gebouwd voor ontwikkelaars en is lichtgewicht maar krachtig. We kunnen alle standaardcode voor authenticatie en gebruikersbeheer overslaan.</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>Alle afhankelijkheden worden automatisch geregistreerd en zijn altijd beschikbaar via constructorinjectie.</value>
   </data>
-  <data name="An Event Type is a template for a category of events you want to track. For example, 'Morning Run' or 'Medicine Intake'. Each Event Type can have custom fields so you always capture exactly the data you need." xml:space="preserve">
-    <value>Een Event Type is een sjabloon voor een categorie van gebeurtenissen die u wilt bijhouden. Bijvoorbeeld 'Ochtendloop' of 'Medicijninname'. Elke Event Type kan aangepaste velden hebben, zodat u altijd precies de gegevens vastlegt die u nodig heeft.</value>
+  <data name="An Event Type is a template for a category of events you want to track. For example, &apos;Morning Run&apos; or &apos;Medicine Intake&apos;. Each Event Type can have custom fields so you always capture exactly the data you need." xml:space="preserve">
+    <value>Een Event Type is een sjabloon voor een categorie van gebeurtenissen die u wilt bijhouden. Bijvoorbeeld &apos;Ochtendloop&apos; of &apos;Medicijninname&apos;. Elke Event Type kan aangepaste velden hebben, zodat u altijd precies de gegevens vastlegt die u nodig heeft.</value>
   </data>
   <data name="Anduin" xml:space="preserve">
     <value>Anduin</value>
@@ -218,8 +219,8 @@
   <data name="Coverage Report" xml:space="preserve">
     <value>Dekkingsrapport</value>
   </data>
-  <data name="Create a named event type such as 'Morning Run', 'Medicine Intake', or 'Work Session'. Add a description so everyone knows what it tracks." xml:space="preserve">
-    <value>Maak een benoemd gebeurtenistype aan, zoals 'Ochtendhardloop', 'Medicijninname' of 'Werksessie'. Voeg een beschrijving toe zodat iedereen weet wat het bijhoudt.</value>
+  <data name="Create a named event type such as &apos;Morning Run&apos;, &apos;Medicine Intake&apos;, or &apos;Work Session&apos;. Add a description so everyone knows what it tracks." xml:space="preserve">
+    <value>Maak een benoemd gebeurtenistype aan, zoals &apos;Ochtendhardloop&apos;, &apos;Medicijninname&apos; of &apos;Werksessie&apos;. Voeg een beschrijving toe zodat iedereen weet wat het bijhoudt.</value>
   </data>
   <data name="Cross Platform" xml:space="preserve">
     <value>Platformonafhankelijk</value>
@@ -272,7 +273,7 @@
   <data name="DevOps Native" xml:space="preserve">
     <value>DevOps-natief</value>
   </data>
-  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone." xml:space="preserve">
+  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>Ontwikkel uitsluitend in UTC terwijl het systeem automatisch datums converteert en weergeeft in de lokale tijdzone van de gebruiker.</value>
   </data>
   <data name="Developer Experience" xml:space="preserve">
@@ -458,7 +459,7 @@
   <data name="Here are some of the answers you might be looking for." xml:space="preserve">
     <value>Hier zijn enkele antwoorden waar je mogelijk naar op zoek bent.</value>
   </data>
-  <data name="Here's what developers from our community have to say." xml:space="preserve">
+  <data name="Here&apos;s what developers from our community have to say." xml:space="preserve">
     <value>Dit is wat ontwikkelaars uit onze community te zeggen hebben.</value>
   </data>
   <data name="High Quality" xml:space="preserve">
@@ -482,7 +483,7 @@
   <data name="How do I deploy my application?" xml:space="preserve">
     <value>Hoe implementeer ik mijn applicatie?</value>
   </data>
-  <data name="I built Aiursoft Event Recorder because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn't just a template; it's the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
+  <data name="I built Aiursoft Event Recorder because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a template; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
     <value>Ik heb Aiursoft Event Recorder gemaakt omdat ik het zat was om steeds dezelfde Auth, Log en CI/CD-pijplijnen in te stellen voor elk nieuwe enterprise-project. Dit is niet zomaar een sjabloon; het is de geconcentreerde beste praktijken uit jaren van productieomgevingen met hoge concurrentie. Het stelt mijn team in staat om de saaie setup over te slaan en direct aan de kern van de businesslogica te beginnen.</value>
   </data>
   <data name="IDE Support" xml:space="preserve">
@@ -576,7 +577,7 @@
     <value>Muziekhulpmiddelen</value>
   </data>
   <data name="Nature &amp; Hobbies" xml:space="preserve">
-    <value>Natuur &amp; Hobby's</value>
+    <value>Natuur &amp; Hobby&apos;s</value>
   </data>
   <data name="Needs CASL or similar" xml:space="preserve">
     <value>Vereist CASL of vergelijkbaar</value>
@@ -725,10 +726,10 @@
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Slimme configuratie-overschrijvingen</value>
   </data>
-  <data name="Smart dark mode that adapts to the user's system settings." xml:space="preserve">
+  <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
     <value>Slimme donkere modus die zich aanpast aan de systeeminstellingen van de gebruiker.</value>
   </data>
-  <data name="Smart dark mode that automatically adapts to the user's system settings." xml:space="preserve">
+  <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
     <value>Slimme donkere modus die zich automatisch aanpast aan de systeeminstellingen van de gebruiker.</value>
   </data>
   <data name="Standard OpenID" xml:space="preserve">
@@ -746,8 +747,8 @@
   <data name="Start recording your events today!" xml:space="preserve">
     <value>Start vandaag met het opnemen van uw evenementen!</value>
   </data>
-  <data name="Start with a single 'docker run' command." xml:space="preserve">
-    <value>Begin met een enkele 'docker run' opdracht.</value>
+  <data name="Start with a single &apos;docker run&apos; command." xml:space="preserve">
+    <value>Begin met een enkele &apos;docker run&apos; opdracht.</value>
   </data>
   <data name="Starts without any configuration" xml:space="preserve">
     <value>Start zonder configuratie</value>
@@ -785,11 +786,11 @@
   <data name="The Philosophy" xml:space="preserve">
     <value>De filosofie</value>
   </data>
-  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we've solved the hard parts so you don't have to." xml:space="preserve">
+  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
     <value>De definitieve, bewezen .NET enterprise basis. Van Auth tot AI, hebben we de lastige onderdelen opgelost, zodat u dat niet hoeft te doen.</value>
   </data>
-  <data name="The easiest way is Docker: a single 'docker run' command is all you need. EventsRecorder is fully self-contained and works offline with SQLite by default. You can also install it directly on Ubuntu via the provided install script, or run it locally with the .NET 10 SDK." xml:space="preserve">
-    <value>De makkelijkste manier is Docker: een enkele 'docker run'-opdracht is alles wat je nodig hebt. EventsRecorder is volledig zelfstandig en werkt standaard offline met SQLite. Je kunt het ook rechtstreeks op Ubuntu installeren via het meegeleverde installatiescript, of het lokaal uitvoeren met de .NET 10 SDK.</value>
+  <data name="The easiest way is Docker: a single &apos;docker run&apos; command is all you need. EventsRecorder is fully self-contained and works offline with SQLite by default. You can also install it directly on Ubuntu via the provided install script, or run it locally with the .NET 10 SDK." xml:space="preserve">
+    <value>De makkelijkste manier is Docker: een enkele &apos;docker run&apos;-opdracht is alles wat je nodig hebt. EventsRecorder is volledig zelfstandig en werkt standaard offline met SQLite. Je kunt het ook rechtstreeks op Ubuntu installeren via het meegeleverde installatiescript, of het lokaal uitvoeren met de .NET 10 SDK.</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
     <value>De navigatiebalk past zich automatisch aan op basis van gebruikersrollen en machtigingen.</value>
@@ -815,7 +816,7 @@
   <data name="Track work sessions, meeting outcomes, task completions, or any recurring workplace activity with structured data fields." xml:space="preserve">
     <value>Volg werksessies, vergaderuitkomsten, taakafhandelingen of elke terugkerende werkplekactiviteit met gestructureerde gegevensvelden.</value>
   </data>
-  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don't just share this code; we run our entire business on it." xml:space="preserve">
+  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
     <value>Vertrouwd door productie-gebaseerde toepassingen, waaronder AnduinOS, StatHub en Warp. We delen deze code niet alleen; we draaien onze hele bedrijfsactiviteiten erop.</value>
   </data>
   <data name="Unified Env" xml:space="preserve">
@@ -828,7 +829,7 @@
     <value>Gebruik</value>
   </data>
   <data name="Use Cases" xml:space="preserve">
-    <value>Gebruiksscenario's</value>
+    <value>Gebruiksscenario&apos;s</value>
   </data>
   <data name="Use it as a foundation for your SaaS, a backend for your mobile app, a corporate website, or a personal blog. The possibilities are endless." xml:space="preserve">
     <value>Gebruik het als basis voor je SaaS, als backend voor je mobiele app, als bedrijfswebsite of als persoonlijke blog. De mogelijkheden zijn eindeloos.</value>
@@ -884,10 +885,10 @@
   <data name="You can get community support via GitHub Discussions. Please visit our" xml:space="preserve">
     <value>Je kunt gemeenschapsondersteuning krijgen via GitHub Discussions. Bezoek onze</value>
   </data>
-  <data name="You'll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
+  <data name="You&apos;ll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
     <value>Je hebt de .NET 10 SDK, npm en je favoriete IDE nodig, zoals Visual Studio of JetBrains Rider. Je kunt de volledige installatiehandleiding in onze documentatie vinden.</value>
   </data>
-  <data name="Your enterprise users don't need to register repeatedly." xml:space="preserve">
+  <data name="Your enterprise users don&apos;t need to register repeatedly." xml:space="preserve">
     <value>Uw bedrijfsgebruikers hoeven zich niet herhaaldelijk te registreren.</value>
   </data>
   <data name="Yubikey &amp; TOTP" xml:space="preserve">
@@ -911,4 +912,5 @@
   <data name="is Free Software" xml:space="preserve">
     <value>is Gratis Software</value>
   </data>
+
 </root>

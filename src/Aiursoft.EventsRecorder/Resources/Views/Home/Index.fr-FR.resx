@@ -1,27 +1,28 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-  <xs:schema id="root">
-    <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-  </xs:schema>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
-  <resheader name="version">
-    <value>1.3</value>
-  </resheader>
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>Prise en charge « Fire-and-forget » pour les tâches longues (comme les e-mails ou l'IA), avec une interface graphique (GUI) pour la gestion de file d'attente, le traitement parallèle et l'annulation.</value>
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
+    <value>Prise en charge « Fire-and-forget » pour les tâches longues (comme les e-mails ou l&apos;IA), avec une interface graphique (GUI) pour la gestion de file d&apos;attente, le traitement parallèle et l&apos;annulation.</value>
   </data>
   <data name="1. Define an Event Type" xml:space="preserve">
-    <value>1. Définir un type d'événement</value>
+    <value>1. Définir un type d&apos;événement</value>
   </data>
   <data name="2. Configure Custom Fields" xml:space="preserve">
     <value>2. Configurer des champs personnalisés</value>
@@ -30,13 +31,13 @@
     <value>3. Enregistrer chaque occurrence</value>
   </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
-    <value>Un système intégré de contrôle d'accès basé sur les rôles (RBAC) pour une gestion fine des permissions.</value>
+    <value>Un système intégré de contrôle d&apos;accès basé sur les rôles (RBAC) pour une gestion fine des permissions.</value>
   </data>
   <data name="A complete solution for user authentication and profile management right out of the box." xml:space="preserve">
-    <value>Une solution complète pour l'authentification des utilisateurs et la gestion des profils, prête à l'emploi.</value>
+    <value>Une solution complète pour l&apos;authentification des utilisateurs et la gestion des profils, prête à l&apos;emploi.</value>
   </data>
   <data name="A complete solution for user authentication and profile management." xml:space="preserve">
-    <value>Une solution complète pour l'authentification des utilisateurs et la gestion des profils.</value>
+    <value>Une solution complète pour l&apos;authentification des utilisateurs et la gestion des profils.</value>
   </data>
   <data name="A fully responsive layout that looks great on both desktop and mobile devices." xml:space="preserve">
     <value>Une mise en page entièrement réactive qui offre un rendu optimal sur les ordinateurs de bureau et les appareils mobiles.</value>
@@ -45,10 +46,10 @@
     <value>Une base moderne, riche en fonctionnalités et hautement extensible pour votre prochaine application web.</value>
   </data>
   <data name="AI Driven Translation" xml:space="preserve">
-    <value>Traduction pilotée par l'IA</value>
+    <value>Traduction pilotée par l&apos;IA</value>
   </data>
   <data name="AI Readable" xml:space="preserve">
-    <value>Lisible par l'IA</value>
+    <value>Lisible par l&apos;IA</value>
   </data>
   <data name="AI-Powered Translations" xml:space="preserve">
     <value>Traductions par IA</value>
@@ -56,32 +57,32 @@
   <data name="Achieve more with Aiursoft Event Recorder" xml:space="preserve">
     <value>Atteignez plus avec Aiursoft Event Recorder</value>
   </data>
-  <data name="Add free-form notes to any event record for additional context that doesn't fit neatly into structured fields." xml:space="preserve">
-    <value>Ajoutez des notes libres à tout enregistrement d'événement pour obtenir des informations contextuelles supplémentaires qui ne s'intègrent pas facilement dans des champs structurés.</value>
+  <data name="Add free-form notes to any event record for additional context that doesn&apos;t fit neatly into structured fields." xml:space="preserve">
+    <value>Ajoutez des notes libres à tout enregistrement d&apos;événement pour obtenir des informations contextuelles supplémentaires qui ne s&apos;intègrent pas facilement dans des champs structurés.</value>
   </data>
   <data name="Add the data fields that matter for this event — Distance, Duration, Medication Name, Dosage — choosing the field type and whether each is required." xml:space="preserve">
     <value>Ajoutez les champs de données pertinents pour cet événement — Distance, Durée, Nom du médicament, Posologie — en choisissant le type de champ et si chacun est obligatoire.</value>
   </data>
   <data name="Admin Settings" xml:space="preserve">
-    <value>Paramètres d'administrateur</value>
+    <value>Paramètres d&apos;administrateur</value>
   </data>
   <data name="Admin site included" xml:space="preserve">
-    <value>Site d'administration inclus</value>
+    <value>Site d&apos;administration inclus</value>
   </data>
   <data name="Administrators can manage global settings through the dashboard, with environment variable overrides for production deployments." xml:space="preserve">
-    <value>Les administrateurs peuvent gérer les paramètres globaux via le tableau de bord, avec des variables d'environnement pour les déploiements en production.</value>
+    <value>Les administrateurs peuvent gérer les paramètres globaux via le tableau de bord, avec des variables d&apos;environnement pour les déploiements en production.</value>
   </data>
   <data name="Aiursoft Event Recorder" xml:space="preserve">
     <value>Aiursoft Event Recorder</value>
   </data>
-  <data name="Aiursoft Event Recorder is our definitive choice for enterprise projects! It's built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
-    <value>Aiursoft Event Recorder est notre choix définitif pour les projets d'entreprise ! Il est conçu pour les développeurs, léger mais puissant. Nous pouvons ignorer tout le code passe-partout pour l'authentification et la gestion des utilisateurs.</value>
+  <data name="Aiursoft Event Recorder is our definitive choice for enterprise projects! It&apos;s built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
+    <value>Aiursoft Event Recorder est notre choix définitif pour les projets d&apos;entreprise ! Il est conçu pour les développeurs, léger mais puissant. Nous pouvons ignorer tout le code passe-partout pour l&apos;authentification et la gestion des utilisateurs.</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
-    <value>Toutes les dépendances sont automatiquement enregistrées et toujours disponibles via l'injection de constructeur.</value>
+    <value>Toutes les dépendances sont automatiquement enregistrées et toujours disponibles via l&apos;injection de constructeur.</value>
   </data>
-  <data name="An Event Type is a template for a category of events you want to track. For example, 'Morning Run' or 'Medicine Intake'. Each Event Type can have custom fields so you always capture exactly the data you need." xml:space="preserve">
-    <value>Un type d'événement est un modèle pour une catégorie d'événements que vous souhaitez suivre. Par exemple, « Course du matin » ou « Prise de médicaments ». Chaque type d'événement peut avoir des champs personnalisés afin que vous capturiez toujours exactement les données dont vous avez besoin.</value>
+  <data name="An Event Type is a template for a category of events you want to track. For example, &apos;Morning Run&apos; or &apos;Medicine Intake&apos;. Each Event Type can have custom fields so you always capture exactly the data you need." xml:space="preserve">
+    <value>Un type d&apos;événement est un modèle pour une catégorie d&apos;événements que vous souhaitez suivre. Par exemple, « Course du matin » ou « Prise de médicaments ». Chaque type d&apos;événement peut avoir des champs personnalisés afin que vous capturiez toujours exactement les données dont vous avez besoin.</value>
   </data>
   <data name="Anduin" xml:space="preserve">
     <value>Anduin</value>
@@ -96,7 +97,7 @@
     <value>Traduction par intelligence artificielle</value>
   </data>
   <data name="Attach custom fields of various types to each event type — text, numbers, booleans, and more — with configurable order and required constraints." xml:space="preserve">
-    <value>Attachez des champs personnalisés de différents types à chaque type d'événement — texte, nombres, booléens et plus encore — avec un ordre configurable et des contraintes obligatoires.</value>
+    <value>Attachez des champs personnalisés de différents types à chaque type d&apos;événement — texte, nombres, booléens et plus encore — avec un ordre configurable et des contraintes obligatoires.</value>
   </data>
   <data name="Authentik &amp; Okta" xml:space="preserve">
     <value>Authentik &amp; Okta</value>
@@ -129,7 +130,7 @@
     <value>Traduction automatique par IA vers 28 langues pour une portée mondiale.</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages." xml:space="preserve">
-    <value>Traduction automatique, alimentée par l'IA, en 28 langues.</value>
+    <value>Traduction automatique, alimentée par l&apos;IA, en 28 langues.</value>
   </data>
   <data name="Automatically deploy to Docker Swarm or Kubernetes clusters." xml:space="preserve">
     <value>Déploiement automatique vers des clusters Docker Swarm ou Kubernetes.</value>
@@ -147,7 +148,7 @@
     <value>Tutoriels bilingues</value>
   </data>
   <data name="Browse, search, and filter your event history to spot patterns, review past activity, and gain insights from your long-term data." xml:space="preserve">
-    <value>Parcourez, recherchez et filtrez votre historique d'événements pour repérer des tendances, examiner les activités passées et tirer des enseignements de vos données à long terme.</value>
+    <value>Parcourez, recherchez et filtrez votre historique d&apos;événements pour repérer des tendances, examiner les activités passées et tirer des enseignements de vos données à long terme.</value>
   </data>
   <data name="Build once, run anywhere. Fully containerized architecture." xml:space="preserve">
     <value>Construisez une fois, exécutez partout. Architecture entièrement conteneurisée.</value>
@@ -156,7 +157,7 @@
     <value>Construisez votre prochain grand projet,</value>
   </data>
   <data name="Built for engineers who care about quality." xml:space="preserve">
-    <value>Conçu pour les ingénieurs qui s'intéressent à la qualité.</value>
+    <value>Conçu pour les ingénieurs qui s&apos;intéressent à la qualité.</value>
   </data>
   <data name="Built with Aiursoft Event Recorder" xml:space="preserve">
     <value>Construit avec Aiursoft Event Recorder</value>
@@ -171,13 +172,13 @@
     <value>Auth intégrée</value>
   </data>
   <data name="Built-in Job Queue GUI" xml:space="preserve">
-    <value>Interface graphique intégrée pour la file d'attente des tâches</value>
+    <value>Interface graphique intégrée pour la file d&apos;attente des tâches</value>
   </data>
   <data name="Built-in User Management" xml:space="preserve">
     <value>Gestion intégrée des utilisateurs</value>
   </data>
   <data name="Built-in administration panel" xml:space="preserve">
-    <value>Panneau d'administration intégré</value>
+    <value>Panneau d&apos;administration intégré</value>
   </data>
   <data name="Can multiple users share the same instance?" xml:space="preserve">
     <value>Plusieurs utilisateurs peuvent-ils partager la même instance ?</value>
@@ -189,7 +190,7 @@
     <value>Inclut un support Docker pour des déploiements simplifiés et cohérents.</value>
   </data>
   <data name="Comes with full Docker support for simplified, consistent, and reliable deployments." xml:space="preserve">
-    <value>Bénéficie d'une prise en charge complète de Docker pour des déploiements simplifiés, cohérents et fiables.</value>
+    <value>Bénéficie d&apos;une prise en charge complète de Docker pour des déploiements simplifiés, cohérents et fiables.</value>
   </data>
   <data name="Comes with strict unit tests, making test-driven development easy." xml:space="preserve">
     <value>Comprend des tests unitaires stricts, ce qui rend le développement piloté par les tests facile.</value>
@@ -198,7 +199,7 @@
     <value>Documentation complète</value>
   </data>
   <data name="Comprehensive usage tutorials in both English and Chinese." xml:space="preserve">
-    <value>Tutoriels d'utilisation complets en anglais et en chinois.</value>
+    <value>Tutoriels d&apos;utilisation complets en anglais et en chinois.</value>
   </data>
   <data name="Concise Docs" xml:space="preserve">
     <value>Docs concis</value>
@@ -218,14 +219,14 @@
   <data name="Coverage Report" xml:space="preserve">
     <value>Rapport de couverture</value>
   </data>
-  <data name="Create a named event type such as 'Morning Run', 'Medicine Intake', or 'Work Session'. Add a description so everyone knows what it tracks." xml:space="preserve">
-    <value>Créez un type d'événement nommé tel que « Course du matin », « Prise de médicament » ou « Session de travail ». Ajoutez une description pour que chacun sache ce qu'il suit.</value>
+  <data name="Create a named event type such as &apos;Morning Run&apos;, &apos;Medicine Intake&apos;, or &apos;Work Session&apos;. Add a description so everyone knows what it tracks." xml:space="preserve">
+    <value>Créez un type d&apos;événement nommé tel que « Course du matin », « Prise de médicament » ou « Session de travail ». Ajoutez une description pour que chacun sache ce qu&apos;il suit.</value>
   </data>
   <data name="Cross Platform" xml:space="preserve">
     <value>Multiplateforme</value>
   </data>
   <data name="Custom Event Types" xml:space="preserve">
-    <value>Types d'événements personnalisés</value>
+    <value>Types d&apos;événements personnalisés</value>
   </data>
   <data name="Custom dev required" xml:space="preserve">
     <value>Développement personnalisé requis</value>
@@ -246,7 +247,7 @@
     <value>Prêt le jour 1</value>
   </data>
   <data name="Deep integration testing with Authentik. Compatible with Okta." xml:space="preserve">
-    <value>Tests d'intégration approfondis avec Authentik. Compatible avec Okta.</value>
+    <value>Tests d&apos;intégration approfondis avec Authentik. Compatible avec Okta.</value>
   </data>
   <data name="Deep integration with DotLang AI" xml:space="preserve">
     <value>Intégration profonde avec DotLang AI</value>
@@ -255,16 +256,16 @@
     <value>Base de données SQLite par défaut, aucune configuration nécessaire.</value>
   </data>
   <data name="Define your own event types with custom fields, then log every occurrence with structured data. Understand your habits, activities, and history at a glance." xml:space="preserve">
-    <value>Définissez vos propres types d'événements avec des champs personnalisés, puis enregistrez chaque occurrence avec des données structurées. Comprenez vos habitudes, vos activités et votre historique d'un coup d'œil.</value>
+    <value>Définissez vos propres types d&apos;événements avec des champs personnalisés, puis enregistrez chaque occurrence avec des données structurées. Comprenez vos habitudes, vos activités et votre historique d&apos;un coup d&apos;œil.</value>
   </data>
   <data name="Define your own event types with names and descriptions tailored to your specific tracking needs." xml:space="preserve">
-    <value>Définissez vos propres types d'événements avec des noms et des descriptions adaptés à vos besoins spécifiques de suivi.</value>
+    <value>Définissez vos propres types d&apos;événements avec des noms et des descriptions adaptés à vos besoins spécifiques de suivi.</value>
   </data>
   <data name="Designed for everyone, from beginners to experts." xml:space="preserve">
     <value>Conçu pour tout le monde, des débutants aux experts.</value>
   </data>
   <data name="Designed for the container era. Includes pre-configured CI/CD pipelines for GitLab. Push code, pass strictly linting, auto-test, and deploy to Docker Swarm or Kubernetes automatically." xml:space="preserve">
-    <value>Conçu pour l'ère des conteneurs. Inclut des pipelines CI/CD préconfigurés pour GitLab. Poussez votre code, validez le linting strict, lancez les tests et déployez automatiquement sur Docker Swarm ou Kubernetes.</value>
+    <value>Conçu pour l&apos;ère des conteneurs. Inclut des pipelines CI/CD préconfigurés pour GitLab. Poussez votre code, validez le linting strict, lancez les tests et déployez automatiquement sur Docker Swarm ou Kubernetes.</value>
   </data>
   <data name="Dev &amp; Prod" xml:space="preserve">
     <value>Dev &amp; Prod</value>
@@ -272,8 +273,8 @@
   <data name="DevOps Native" xml:space="preserve">
     <value>Natif DevOps</value>
   </data>
-  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone." xml:space="preserve">
-    <value>Développez exclusivement en UTC tandis que le système convertit automatiquement et affiche les dates dans le fuseau horaire local de l'utilisateur.</value>
+  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
+    <value>Développez exclusivement en UTC tandis que le système convertit automatiquement et affiche les dates dans le fuseau horaire local de l&apos;utilisateur.</value>
   </data>
   <data name="Developer Experience" xml:space="preserve">
     <value>Expérience développeur</value>
@@ -294,19 +295,19 @@
     <value>Barre de navigation dynamique</value>
   </data>
   <data name="Each time the event happens, create a record. Fill in the field values, optionally add notes, and the timestamp is captured automatically." xml:space="preserve">
-    <value>Chaque fois que l'événement se produit, créez un enregistrement. Remplissez les valeurs des champs, ajoutez éventuellement des notes, et l'horodatage est capturé automatiquement.</value>
+    <value>Chaque fois que l&apos;événement se produit, créez un enregistrement. Remplissez les valeurs des champs, ajoutez éventuellement des notes, et l&apos;horodatage est capturé automatiquement.</value>
   </data>
   <data name="Each user manages their own isolated event types and records. Built-in RBAC ensures administrators can oversee all activity." xml:space="preserve">
-    <value>Chaque utilisateur gère ses propres types d'événements et enregistrements isolés. La RBAC intégrée permet aux administrateurs de superviser toutes les activités.</value>
+    <value>Chaque utilisateur gère ses propres types d&apos;événements et enregistrements isolés. La RBAC intégrée permet aux administrateurs de superviser toutes les activités.</value>
   </data>
   <data name="Easily switch between database providers, including SQLite, MySQL, SQL Server, and an in-memory database for testing." xml:space="preserve">
-    <value>Passez facilement d'un fournisseur de base de données à un autre, y compris SQLite, MySQL, SQL Server et une base de données en mémoire pour les tests.</value>
+    <value>Passez facilement d&apos;un fournisseur de base de données à un autre, y compris SQLite, MySQL, SQL Server et une base de données en mémoire pour les tests.</value>
   </data>
   <data name="Easily switch between providers like SQLite, MySQL, SQL Server, and an in-memory database for testing." xml:space="preserve">
     <value>Basculer facilement entre différents fournisseurs comme SQLite, MySQL, SQL Server, et une base de données en mémoire pour les tests.</value>
   </data>
   <data name="Effortlessly write integration tests using in-memory databases, temporary file systems, built-in mocking, and real-world HTTP request simulation." xml:space="preserve">
-    <value>Écrivez facilement des tests d'intégration en utilisant des bases de données en mémoire, des systèmes de fichiers temporaires, un mock intégré et une simulation de requêtes HTTP réelles.</value>
+    <value>Écrivez facilement des tests d&apos;intégration en utilisant des bases de données en mémoire, des systèmes de fichiers temporaires, un mock intégré et une simulation de requêtes HTTP réelles.</value>
   </data>
   <data name="Enforced" xml:space="preserve">
     <value>Imposé</value>
@@ -321,7 +322,7 @@
     <value>Fonctionnalités Entreprise</value>
   </data>
   <data name="Enterprise Ready" xml:space="preserve">
-    <value>Prêt pour l'entreprise</value>
+    <value>Prêt pour l&apos;entreprise</value>
   </data>
   <data name="Enterprise Security" xml:space="preserve">
     <value>Sécurité entreprise</value>
@@ -333,19 +334,19 @@
     <value>EventsRecorder</value>
   </data>
   <data name="EventsRecorder is a structured event recording and tracking system that allows users to define custom event types and log every occurrence with structured data." xml:space="preserve">
-    <value>EventsRecorder est un système structuré d'enregistrement et de suivi d'événements permettant aux utilisateurs de définir des types d'événements personnalisés et d'enregistrer chaque occurrence avec des données structurées.</value>
+    <value>EventsRecorder est un système structuré d&apos;enregistrement et de suivi d&apos;événements permettant aux utilisateurs de définir des types d&apos;événements personnalisés et d&apos;enregistrer chaque occurrence avec des données structurées.</value>
   </data>
   <data name="EventsRecorder is a structured event recording and tracking system." xml:space="preserve">
-    <value>EventsRecorder est un système structuré d'enregistrement et de suivi d'événements.</value>
+    <value>EventsRecorder est un système structuré d&apos;enregistrement et de suivi d&apos;événements.</value>
   </data>
   <data name="EventsRecorder is schema-flexible. If you have a recurring event you want to capture in a structured way, it fits right in." xml:space="preserve">
-    <value>EventsRecorder est flexible en matière de schéma. Si vous avez un événement récurrent que vous souhaitez capturer de manière structurée, il s'adapte parfaitement.</value>
+    <value>EventsRecorder est flexible en matière de schéma. Si vous avez un événement récurrent que vous souhaitez capturer de manière structurée, il s&apos;adapte parfaitement.</value>
   </data>
   <data name="EventsRecorder supports multiple field types including text, numbers, and booleans. Each field can be marked as required and assigned a display order, giving you full control over the data structure." xml:space="preserve">
-    <value>EventsRecorder prend en charge plusieurs types de champs, notamment les textes, les nombres et les booléens. Chaque champ peut être marqué comme obligatoire et se voir attribuer un ordre d'affichage, vous donnant un contrôle total sur la structure des données.</value>
+    <value>EventsRecorder prend en charge plusieurs types de champs, notamment les textes, les nombres et les booléens. Chaque champ peut être marqué comme obligatoire et se voir attribuer un ordre d&apos;affichage, vous donnant un contrôle total sur la structure des données.</value>
   </data>
   <data name="Every event record is automatically timestamped in UTC so you can accurately reconstruct a history of occurrences over time." xml:space="preserve">
-    <value>Chaque enregistrement d'événement est automatiquement horodaté en UTC afin que vous puissiez reconstituer avec précision l'historique des occurrences au fil du temps.</value>
+    <value>Chaque enregistrement d&apos;événement est automatiquement horodaté en UTC afin que vous puissiez reconstituer avec précision l&apos;historique des occurrences au fil du temps.</value>
   </data>
   <data name="Everything you need to track structured events." xml:space="preserve">
     <value>Tout ce dont vous avez besoin pour suivre des événements structurés.</value>
@@ -396,7 +397,7 @@
     <value>Questions fréquemment posées</value>
   </data>
   <data name="From personal health habits to team workflow checkpoints, EventsRecorder adapts to any structured data you want to capture over time." xml:space="preserve">
-    <value>Des habitudes de santé personnelles aux points de contrôle du flux de travail d'équipe, EventsRecorder s'adapte à toutes les données structurées que vous souhaitez capturer au fil du temps.</value>
+    <value>Des habitudes de santé personnelles aux points de contrôle du flux de travail d&apos;équipe, EventsRecorder s&apos;adapte à toutes les données structurées que vous souhaitez capturer au fil du temps.</value>
   </data>
   <data name="From the Architect" xml:space="preserve">
     <value>Du concepteur</value>
@@ -435,13 +436,13 @@
     <value>Échelle mondiale</value>
   </data>
   <data name="Go global without extra effort." xml:space="preserve">
-    <value>Allez à l'échelle mondiale sans effort supplémentaire.</value>
+    <value>Allez à l&apos;échelle mondiale sans effort supplémentaire.</value>
   </data>
   <data name="Go to dashboard" xml:space="preserve">
     <value>Accéder au tableau de bord</value>
   </data>
   <data name="Handle recurring jobs like cleanup and synchronization with a comprehensive GUI for monitoring execution history and logs." xml:space="preserve">
-    <value>Gérer les tâches récurrentes comme le nettoyage et la synchronisation avec une interface graphique complète pour surveiller l'historique d'exécution et les journaux.</value>
+    <value>Gérer les tâches récurrentes comme le nettoyage et la synchronisation avec une interface graphique complète pour surveiller l&apos;historique d&apos;exécution et les journaux.</value>
   </data>
   <data name="Hands-on tutorials suitable for computer science interns." xml:space="preserve">
     <value>Des tutoriels pratiques adaptés aux stagiaires en informatique.</value>
@@ -458,7 +459,7 @@
   <data name="Here are some of the answers you might be looking for." xml:space="preserve">
     <value>Voici quelques-unes des réponses que vous cherchez peut-être.</value>
   </data>
-  <data name="Here's what developers from our community have to say." xml:space="preserve">
+  <data name="Here&apos;s what developers from our community have to say." xml:space="preserve">
     <value>Voici ce que les développeurs de notre communauté ont à dire.</value>
   </data>
   <data name="High Quality" xml:space="preserve">
@@ -474,7 +475,7 @@
     <value>Comment ça marche</value>
   </data>
   <data name="How can I get support?" xml:space="preserve">
-    <value>Comment puis-je obtenir de l'aide ?</value>
+    <value>Comment puis-je obtenir de l&apos;aide ?</value>
   </data>
   <data name="How do I deploy EventsRecorder?" xml:space="preserve">
     <value>Comment déployer EventsRecorder ?</value>
@@ -482,11 +483,11 @@
   <data name="How do I deploy my application?" xml:space="preserve">
     <value>Comment déployer mon application ?</value>
   </data>
-  <data name="I built Aiursoft Event Recorder because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn't just a template; it's the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
-    <value>J'ai créé Aiursoft Event Recorder parce que j'en avais marre de configurer les mêmes pipelines d'Auth, de Log et de CI/CD pour chaque nouveau projet d'entreprise. Ce n'est pas seulement un modèle ; c'est l'essence des meilleures pratiques accumulées au fil de plusieurs années d'environnements de production à haute concurrence. Cela permet à mon équipe d'oublier les configurations fastidieuses et de passer directement à la logique métier.</value>
+  <data name="I built Aiursoft Event Recorder because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a template; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
+    <value>J&apos;ai créé Aiursoft Event Recorder parce que j&apos;en avais marre de configurer les mêmes pipelines d&apos;Auth, de Log et de CI/CD pour chaque nouveau projet d&apos;entreprise. Ce n&apos;est pas seulement un modèle ; c&apos;est l&apos;essence des meilleures pratiques accumulées au fil de plusieurs années d&apos;environnements de production à haute concurrence. Cela permet à mon équipe d&apos;oublier les configurations fastidieuses et de passer directement à la logique métier.</value>
   </data>
   <data name="IDE Support" xml:space="preserve">
-    <value>Prise en charge de l'IDE</value>
+    <value>Prise en charge de l&apos;IDE</value>
   </data>
   <data name="Included" xml:space="preserve">
     <value>Inclus</value>
@@ -510,16 +511,16 @@
     <value>EventsRecorder est-il gratuit à utiliser ?</value>
   </data>
   <data name="Is it free to use Aiursoft Event Recorder?" xml:space="preserve">
-    <value>L'utilisation d'Aiursoft Event Recorder est-elle gratuite ?</value>
+    <value>L&apos;utilisation d&apos;Aiursoft Event Recorder est-elle gratuite ?</value>
   </data>
   <data name="Join Discussions" xml:space="preserve">
     <value>Rejoindre les discussions</value>
   </data>
   <data name="Join our community and start building today!" xml:space="preserve">
-    <value>Rejoignez notre communauté et commencez à développer dès aujourd'hui !</value>
+    <value>Rejoignez notre communauté et commencez à développer dès aujourd&apos;hui !</value>
   </data>
   <data name="Join our growing community of developers building the next generation of web applications." xml:space="preserve">
-    <value>Rejoignez notre communauté grandissante de développeurs qui construisent la prochaine génération d'applications web.</value>
+    <value>Rejoignez notre communauté grandissante de développeurs qui construisent la prochaine génération d&apos;applications web.</value>
   </data>
   <data name="K8s / Swarm Ready" xml:space="preserve">
     <value>Prêt pour K8s / Swarm</value>
@@ -531,10 +532,10 @@
     <value>Vérification de lint</value>
   </data>
   <data name="Log garden watering, bird sightings, photography outings, or any hobby with the exact custom fields your activity demands." xml:space="preserve">
-    <value>Enregistrez l'arrosage du jardin, les observations d'oiseaux, les sorties photo, ou tout autre hobby avec les champs personnalisés exacts que votre activité exige.</value>
+    <value>Enregistrez l&apos;arrosage du jardin, les observations d&apos;oiseaux, les sorties photo, ou tout autre hobby avec les champs personnalisés exacts que votre activité exige.</value>
   </data>
   <data name="Log runs, workouts, medicine intake, sleep hours, or blood pressure readings with custom fields for every metric that matters to you." xml:space="preserve">
-    <value>Enregistrez les courses, séances d'entraînement, prises de médicaments, heures de sommeil ou lectures de tension artérielle avec des champs personnalisés pour chaque indicateur qui compte pour vous.</value>
+    <value>Enregistrez les courses, séances d&apos;entraînement, prises de médicaments, heures de sommeil ou lectures de tension artérielle avec des champs personnalisés pour chaque indicateur qui compte pour vous.</value>
   </data>
   <data name="MIT Licence" xml:space="preserve">
     <value>Licence MIT</value>
@@ -609,7 +610,7 @@
     <value>Nécessite TypeORM ou similaire</value>
   </data>
   <data name="Needs complex authentication logic" xml:space="preserve">
-    <value>Nécessite une logique d'authentification complexe</value>
+    <value>Nécessite une logique d&apos;authentification complexe</value>
   </data>
   <data name="Needs config/plugins" xml:space="preserve">
     <value>Nécessite une configuration/des plugins</value>
@@ -621,7 +622,7 @@
     <value>Nécessite des plugins tiers</value>
   </data>
   <data name="No dependency on any cloud vendor. Run anywhere, any time — your data stays with you." xml:space="preserve">
-    <value>Aucune dépendance envers un fournisseur cloud. Exécutez n'importe où, à tout moment — vos données restent avec vous.</value>
+    <value>Aucune dépendance envers un fournisseur cloud. Exécutez n&apos;importe où, à tout moment — vos données restent avec vous.</value>
   </data>
   <data name="No dependency on any cloud vendor. Run anywhere, any time." xml:space="preserve">
     <value>Aucune dépendance vis-à-vis de fournisseur de cloud. Exécutez partout, à tout moment.</value>
@@ -651,7 +652,7 @@
     <value>Configuration Docker &amp; K8s optimisée</value>
   </data>
   <data name="Out-of-the-box" xml:space="preserve">
-    <value>Prêt à l'emploi</value>
+    <value>Prêt à l&apos;emploi</value>
   </data>
   <data name="Permission discovery and sync" xml:space="preserve">
     <value>Découverte et synchronisation des autorisations</value>
@@ -678,7 +679,7 @@
     <value>Enregistrez tout.</value>
   </data>
   <data name="Record daily reading sessions, language practice, study hours, or any habit you want to build — with progress visible over time." xml:space="preserve">
-    <value>Enregistrez vos séances de lecture quotidiennes, votre pratique des langues, vos heures d'étude ou toute habitude que vous souhaitez développer — avec une progression visible au fil du temps.</value>
+    <value>Enregistrez vos séances de lecture quotidiennes, votre pratique des langues, vos heures d&apos;étude ou toute habitude que vous souhaitez développer — avec une progression visible au fil du temps.</value>
   </data>
   <data name="Requires Laravel Socialite config" xml:space="preserve">
     <value>Nécessite la configuration de Laravel Socialite</value>
@@ -693,7 +694,7 @@
     <value>Avis</value>
   </data>
   <data name="Robust Integration Testing" xml:space="preserve">
-    <value>Tests d'intégration robustes</value>
+    <value>Tests d&apos;intégration robustes</value>
   </data>
   <data name="Runs without any internet connection required." xml:space="preserve">
     <value>Fonctionne sans connexion Internet requise.</value>
@@ -702,7 +703,7 @@
     <value>Gestion des tâches planifiées</value>
   </data>
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
-    <value>Intégration transparente avec n'importe quel fournisseur OpenID Connect, avec synchronisation automatique des rôles.</value>
+    <value>Intégration transparente avec n&apos;importe quel fournisseur OpenID Connect, avec synchronisation automatique des rôles.</value>
   </data>
   <data name="Self Hosted" xml:space="preserve">
     <value>Auto-hébergé</value>
@@ -714,7 +715,7 @@
     <value>Passez en toute confiance</value>
   </data>
   <data name="Sign up for free and start defining your event types in minutes." xml:space="preserve">
-    <value>Inscrivez-vous gratuitement et commencez à définir vos types d'événements en quelques minutes.</value>
+    <value>Inscrivez-vous gratuitement et commencez à définir vos types d&apos;événements en quelques minutes.</value>
   </data>
   <data name="Simple &amp; Easy" xml:space="preserve">
     <value>Simple &amp; Facile</value>
@@ -725,11 +726,11 @@
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Substitutions intelligentes de configuration</value>
   </data>
-  <data name="Smart dark mode that adapts to the user's system settings." xml:space="preserve">
-    <value>Mode sombre intelligent qui s'adapte aux paramètres système de l'utilisateur.</value>
+  <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
+    <value>Mode sombre intelligent qui s&apos;adapte aux paramètres système de l&apos;utilisateur.</value>
   </data>
-  <data name="Smart dark mode that automatically adapts to the user's system settings." xml:space="preserve">
-    <value>Mode sombre intelligent qui s'adapte automatiquement aux paramètres système de l'utilisateur.</value>
+  <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
+    <value>Mode sombre intelligent qui s&apos;adapte automatiquement aux paramètres système de l&apos;utilisateur.</value>
   </data>
   <data name="Standard OpenID" xml:space="preserve">
     <value>OpenID standard</value>
@@ -744,16 +745,16 @@
     <value>Démarrer un nouveau projet</value>
   </data>
   <data name="Start recording your events today!" xml:space="preserve">
-    <value>Commencez à enregistrer vos événements dès aujourd'hui !</value>
+    <value>Commencez à enregistrer vos événements dès aujourd&apos;hui !</value>
   </data>
-  <data name="Start with a single 'docker run' command." xml:space="preserve">
-    <value>Commencez avec une seule commande 'docker run'.</value>
+  <data name="Start with a single &apos;docker run&apos; command." xml:space="preserve">
+    <value>Commencez avec une seule commande &apos;docker run&apos;.</value>
   </data>
   <data name="Starts without any configuration" xml:space="preserve">
     <value>Démarrage sans aucune configuration</value>
   </data>
   <data name="Stop Coding Boilerplate." xml:space="preserve">
-    <value>Arrêtez d'écrire du code répétitif.</value>
+    <value>Arrêtez d&apos;écrire du code répétitif.</value>
   </data>
   <data name="Strict Lint Rules" xml:space="preserve">
     <value>Règles strictes de linting</value>
@@ -774,7 +775,7 @@
     <value>Prise en charge de JetBrains Rider pour des corrections de style de code faciles.</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
-    <value>Prend en charge à la fois les variables d'environnement et les paramètres stockés dans la base de données, avec une priorité automatique accordée aux variables d'environnement pour des substitutions transparentes.</value>
+    <value>Prend en charge à la fois les variables d&apos;environnement et les paramètres stockés dans la base de données, avec une priorité automatique accordée aux variables d&apos;environnement pour des substitutions transparentes.</value>
   </data>
   <data name="Task Runner" xml:space="preserve">
     <value>Exécuteur de tâches</value>
@@ -785,20 +786,20 @@
   <data name="The Philosophy" xml:space="preserve">
     <value>La Philosophie</value>
   </data>
-  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we've solved the hard parts so you don't have to." xml:space="preserve">
-    <value>La fondation entreprise .NET définitive et éprouvée. De l'Auth à l'IA, nous avons résolu les parties difficiles afin que vous n'ayez pas à le faire.</value>
+  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
+    <value>La fondation entreprise .NET définitive et éprouvée. De l&apos;Auth à l&apos;IA, nous avons résolu les parties difficiles afin que vous n&apos;ayez pas à le faire.</value>
   </data>
-  <data name="The easiest way is Docker: a single 'docker run' command is all you need. EventsRecorder is fully self-contained and works offline with SQLite by default. You can also install it directly on Ubuntu via the provided install script, or run it locally with the .NET 10 SDK." xml:space="preserve">
-    <value>La méthode la plus simple est Docker : une seule commande 'docker run' suffit. EventsRecorder est entièrement autonome et fonctionne hors ligne avec SQLite par défaut. Vous pouvez également l'installer directement sur Ubuntu via le script d'installation fourni, ou l'exécuter localement avec le SDK .NET 10.</value>
+  <data name="The easiest way is Docker: a single &apos;docker run&apos; command is all you need. EventsRecorder is fully self-contained and works offline with SQLite by default. You can also install it directly on Ubuntu via the provided install script, or run it locally with the .NET 10 SDK." xml:space="preserve">
+    <value>La méthode la plus simple est Docker : une seule commande &apos;docker run&apos; suffit. EventsRecorder est entièrement autonome et fonctionne hors ligne avec SQLite par défaut. Vous pouvez également l&apos;installer directement sur Ubuntu via le script d&apos;installation fourni, ou l&apos;exécuter localement avec le SDK .NET 10.</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
-    <value>La barre de navigation s'ajuste automatiquement en fonction des rôles et des permissions de l'utilisateur.</value>
+    <value>La barre de navigation s&apos;ajuste automatiquement en fonction des rôles et des permissions de l&apos;utilisateur.</value>
   </data>
   <data name="The template is built for easy deployment. It includes full Docker support, so you can containerize your app and run it anywhere. You can also deploy it directly to IIS, Azure App Service, or any server that supports ASP.NET Core." xml:space="preserve">
-    <value>Le template est conçu pour un déploiement facile. Il inclut une prise en charge complète de Docker, vous permettant de conteneuriser votre application et de l'exécuter n'importe où. Vous pouvez également le déployer directement sur IIS, Azure App Service ou tout serveur prenant en charge ASP.NET Core.</value>
+    <value>Le template est conçu pour un déploiement facile. Il inclut une prise en charge complète de Docker, vous permettant de conteneuriser votre application et de l&apos;exécuter n&apos;importe où. Vous pouvez également le déployer directement sur IIS, Azure App Service ou tout serveur prenant en charge ASP.NET Core.</value>
   </data>
   <data name="Three simple steps to structured event tracking." xml:space="preserve">
-    <value>Trois étapes simples pour un suivi d'événements structuré.</value>
+    <value>Trois étapes simples pour un suivi d&apos;événements structuré.</value>
   </data>
   <data name="Timestamped Records" xml:space="preserve">
     <value>Enregistrements horodatés</value>
@@ -810,12 +811,12 @@
     <value>Suivez ce qui compte.</value>
   </data>
   <data name="Track vehicle maintenance, home repairs, equipment servicing, or any periodic maintenance activity with timestamped records." xml:space="preserve">
-    <value>Suivez la maintenance des véhicules, les réparations à domicile, l'entretien des équipements ou toute activité de maintenance périodique avec des enregistrements horodatés.</value>
+    <value>Suivez la maintenance des véhicules, les réparations à domicile, l&apos;entretien des équipements ou toute activité de maintenance périodique avec des enregistrements horodatés.</value>
   </data>
   <data name="Track work sessions, meeting outcomes, task completions, or any recurring workplace activity with structured data fields." xml:space="preserve">
-    <value>Suivez les sessions de travail, les résultats des réunions, l'achèvement des tâches ou toute activité de bureau récurrente à l'aide de champs de données structurés.</value>
+    <value>Suivez les sessions de travail, les résultats des réunions, l&apos;achèvement des tâches ou toute activité de bureau récurrente à l&apos;aide de champs de données structurés.</value>
   </data>
-  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don't just share this code; we run our entire business on it." xml:space="preserve">
+  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
     <value>Utilisé en toute confiance par des applications de production, notamment AnduinOS, StatHub et Warp. Nous ne partageons pas seulement ce code ; nous faisons fonctionner toute notre entreprise avec.</value>
   </data>
   <data name="Unified Env" xml:space="preserve">
@@ -828,10 +829,10 @@
     <value>Utilisation</value>
   </data>
   <data name="Use Cases" xml:space="preserve">
-    <value>Cas d'utilisation</value>
+    <value>Cas d&apos;utilisation</value>
   </data>
   <data name="Use it as a foundation for your SaaS, a backend for your mobile app, a corporate website, or a personal blog. The possibilities are endless." xml:space="preserve">
-    <value>Utilisez-le comme fondation pour votre SaaS, comme backend pour votre application mobile, comme site web d'entreprise ou comme blog personnel. Les possibilités sont infinies.</value>
+    <value>Utilisez-le comme fondation pour votre SaaS, comme backend pour votre application mobile, comme site web d&apos;entreprise ou comme blog personnel. Les possibilités sont infinies.</value>
   </data>
   <data name="Validation Built In" xml:space="preserve">
     <value>Validation intégrée</value>
@@ -855,7 +856,7 @@
     <value>Quels types de champs sont pris en charge ?</value>
   </data>
   <data name="What is an Event Type?" xml:space="preserve">
-    <value>Qu'est-ce qu'un type d'événement ?</value>
+    <value>Qu&apos;est-ce qu&apos;un type d&apos;événement ?</value>
   </data>
   <data name="What our developers say" xml:space="preserve">
     <value>Ce que nos développeurs en disent</value>
@@ -873,22 +874,22 @@
     <value>Travail &amp; Productivité</value>
   </data>
   <data name="Yes, Aiursoft Event Recorder is completely free and open-source under the MIT License. You can use it for personal and commercial projects without any cost." xml:space="preserve">
-    <value>Oui, Aiursoft Event Recorder est entièrement gratuit et open-source sous licence MIT. Vous pouvez l'utiliser pour des projets personnels et commerciaux sans aucun coût.</value>
+    <value>Oui, Aiursoft Event Recorder est entièrement gratuit et open-source sous licence MIT. Vous pouvez l&apos;utiliser pour des projets personnels et commerciaux sans aucun coût.</value>
   </data>
   <data name="Yes, EventsRecorder is completely free and open-source under the MIT License. You can use it for personal or commercial purposes at no cost and self-host it on your own infrastructure." xml:space="preserve">
-    <value>Oui, EventsRecorder est entièrement gratuit et open-source sous la licence MIT. Vous pouvez l'utiliser à des fins personnelles ou commerciales sans frais et l'héberger vous-même sur votre propre infrastructure.</value>
+    <value>Oui, EventsRecorder est entièrement gratuit et open-source sous la licence MIT. Vous pouvez l&apos;utiliser à des fins personnelles ou commerciales sans frais et l&apos;héberger vous-même sur votre propre infrastructure.</value>
   </data>
   <data name="Yes. EventsRecorder supports multiple users on a single instance. Each user has their own private event types and records. Administrators have additional oversight capabilities through the built-in RBAC system." xml:space="preserve">
-    <value>Oui. EventsRecorder prend en charge plusieurs utilisateurs sur une seule instance. Chaque utilisateur dispose de ses propres types d'événements et enregistrements privés. Les administrateurs disposent de capacités de supervision supplémentaires grâce au système RBAC intégré.</value>
+    <value>Oui. EventsRecorder prend en charge plusieurs utilisateurs sur une seule instance. Chaque utilisateur dispose de ses propres types d&apos;événements et enregistrements privés. Les administrateurs disposent de capacités de supervision supplémentaires grâce au système RBAC intégré.</value>
   </data>
   <data name="You can get community support via GitHub Discussions. Please visit our" xml:space="preserve">
     <value>Vous pouvez obtenir le soutien de la communauté via GitHub Discussions. Veuillez visiter notre</value>
   </data>
-  <data name="You'll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
-    <value>Vous aurez besoin du SDK .NET 10, de npm et de votre IDE préféré, comme Visual Studio ou JetBrains Rider. Vous trouverez le guide d'installation complet dans notre documentation.</value>
+  <data name="You&apos;ll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
+    <value>Vous aurez besoin du SDK .NET 10, de npm et de votre IDE préféré, comme Visual Studio ou JetBrains Rider. Vous trouverez le guide d&apos;installation complet dans notre documentation.</value>
   </data>
-  <data name="Your enterprise users don't need to register repeatedly." xml:space="preserve">
-    <value>Vos utilisateurs professionnels n'ont pas besoin de s'inscrire à nouveau.</value>
+  <data name="Your enterprise users don&apos;t need to register repeatedly." xml:space="preserve">
+    <value>Vos utilisateurs professionnels n&apos;ont pas besoin de s&apos;inscrire à nouveau.</value>
   </data>
   <data name="Yubikey &amp; TOTP" xml:space="preserve">
     <value>Yubikey &amp; TOTP</value>
@@ -911,4 +912,5 @@
   <data name="is Free Software" xml:space="preserve">
     <value>est un logiciel libre</value>
   </data>
+
 </root>
