@@ -1,28 +1,27 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>Υποστήριξη &quot;Fire-and-forget&quot; για μακροχρόνιες εργασίες (όπως email ή AI), με GUI για διαχείριση ουράς, παράλληλη επεξεργασία και ακύρωση.</value>
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
+    <value>Υποστήριξη "Fire-and-forget" για μακροχρόνιες εργασίες (όπως email ή AI), με GUI για διαχείριση ουράς, παράλληλη επεξεργασία και ακύρωση.</value>
   </data>
   <data name="1. Define an Event Type" xml:space="preserve">
-    <value>1. Ορισμός τύπου γεγονός</value>
+    <value>1. Ορισμός τύπου γεγονότος</value>
   </data>
   <data name="2. Configure Custom Fields" xml:space="preserve">
     <value>2. Διαμόρφωση Προσαρμοσμένων Πεδίων</value>
@@ -57,7 +56,7 @@
   <data name="Achieve more with Aiursoft Event Recorder" xml:space="preserve">
     <value>Κερδίστε περισσότερα με το Aiursoft Event Recorder</value>
   </data>
-  <data name="Add free-form notes to any event record for additional context that doesn&apos;t fit neatly into structured fields." xml:space="preserve">
+  <data name="Add free-form notes to any event record for additional context that doesn't fit neatly into structured fields." xml:space="preserve">
     <value>Προσθέστε ελεύθερης μορφής σημειώσεις σε οποιαδήποτε καταγραφή γεγονότος για επιπλέον πλαίσιο που δεν χωράει άψογα σε δομημένα πεδία.</value>
   </data>
   <data name="Add the data fields that matter for this event — Distance, Duration, Medication Name, Dosage — choosing the field type and whether each is required." xml:space="preserve">
@@ -70,19 +69,19 @@
     <value>Περιλαμβάνεται το διαχειριστικό site</value>
   </data>
   <data name="Administrators can manage global settings through the dashboard, with environment variable overrides for production deployments." xml:space="preserve">
-    <value>Οι διαχειριστές μπορούν να διαχειρίζονται τις παγκόσμιες ρυθμίσεις μέσω του πίνακα ελέγχου, με δυνατότητα υπεράνθεσης μεταβλητών περιβάλλοντος για τις εγκαταστάσεις παραγωγής.</value>
+    <value>Οι διαχειριστές μπορούν να διαχειρίζονται τις καθολικές ρυθμίσεις μέσω του πίνακα ελέγχου, με δυνατότητα παράκαμψης μέσω μεταβλητών περιβάλλοντος για εγκαταστάσεις παραγωγής.</value>
   </data>
   <data name="Aiursoft Event Recorder" xml:space="preserve">
     <value>Aiursoft Event Recorder</value>
   </data>
-  <data name="Aiursoft Event Recorder is our definitive choice for enterprise projects! It&apos;s built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
+  <data name="Aiursoft Event Recorder is our definitive choice for enterprise projects! It's built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
     <value>Το Aiursoft Event Recorder είναι η απόλυτη μας επιλογή για εταιρικά έργα! Είναι φτιαγμένο για προγραμματιστές και είναι ελαφρύ αλλά και ισχυρό. Μπορούμε να παραλείψουμε όλο τον τυπικό κώδικα για την ταυτοποίηση και τη διαχείριση χρηστών.</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>Όλες οι εξαρτήσεις εγγράφονται αυτόματα και είναι πάντα διαθέσιμες μέσω της εισαγωγής από κατασκευαστή.</value>
   </data>
-  <data name="An Event Type is a template for a category of events you want to track. For example, &apos;Morning Run&apos; or &apos;Medicine Intake&apos;. Each Event Type can have custom fields so you always capture exactly the data you need." xml:space="preserve">
-    <value>Ένα είδος γεγονότος είναι ένα πρότυπο για μια κατηγορία γεγονότων που θέλετε να παρακολουθείτε. Για παράδειγμα, &apos;Πρωινή τρέξιμο&apos; ή &apos;Λήψη φαρμάκου&apos;. Κάθε είδος γεγονότος μπορεί να έχει προσαρμοσμένα πεδία ώστε να καταγράφετε πάντα ακριβώς τα δεδομένα που χρειάζεστε.</value>
+  <data name="An Event Type is a template for a category of events you want to track. For example, 'Morning Run' or 'Medicine Intake'. Each Event Type can have custom fields so you always capture exactly the data you need." xml:space="preserve">
+    <value>Ένας τύπος γεγονότος είναι ένα πρότυπο για μια κατηγορία γεγονότων που θέλετε να παρακολουθείτε. Για παράδειγμα, «Πρωινό τρέξιμο» ή «Λήψη φαρμάκου». Κάθε τύπος γεγονότος μπορεί να έχει προσαρμοσμένα πεδία ώστε να καταγράφετε πάντα ακριβώς τα δεδομένα που χρειάζεστε.</value>
   </data>
   <data name="Anduin" xml:space="preserve">
     <value>Anduin</value>
@@ -118,7 +117,7 @@
     <value>Αυτόματη Ενσωμάτωση Εξαρτήσεων</value>
   </data>
   <data name="Automatic Role Sync" xml:space="preserve">
-    <value>Αυτόματη συγχρονισμός ρόλων</value>
+    <value>Αυτόματος συγχρονισμός ρόλων</value>
   </data>
   <data name="Automatic Time Zone Handling" xml:space="preserve">
     <value>Αυτόματη Διαχείριση Ζώνης Ώρας</value>
@@ -127,19 +126,19 @@
     <value>Αυτόματη μετατροπή UTC/Τοπική</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages for global reach." xml:space="preserve">
-    <value>Αυτόματη, τεχνητή νοημοσύνη μετάφραση σε 28 γλώσσες για παγκόσμια εμβέλεια.</value>
+    <value>Αυτόματη μετάφραση με τεχνητή νοημοσύνη σε 28 γλώσσες για παγκόσμια εμβέλεια.</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages." xml:space="preserve">
-    <value>Αυτόματη, AI-οδηγούμενη μετάφραση σε 28 γλώσσες.</value>
+    <value>Αυτόματη μετάφραση με τεχνητή νοημοσύνη σε 28 γλώσσες.</value>
   </data>
   <data name="Automatically deploy to Docker Swarm or Kubernetes clusters." xml:space="preserve">
     <value>Αυτόματη αποστολή σε κόμβους Docker Swarm ή Kubernetes.</value>
   </data>
   <data name="Automatically sync OpenID roles. Unified Rule management." xml:space="preserve">
-    <value>Αυτόματη συγχρονισμός ρόλων OpenID. Ομοιομορφισμός διαχείρισης κανόνων.</value>
+    <value>Αυτόματος συγχρονισμός ρόλων OpenID. Ενιαία διαχείριση κανόνων.</value>
   </data>
   <data name="Background Job Processing" xml:space="preserve">
-    <value>Επεξεργασία Υπόβαθρο Εργασίας</value>
+    <value>Επεξεργασία Εργασιών Παρασκηνίου</value>
   </data>
   <data name="Beginner Friendly" xml:space="preserve">
     <value>Φιλικό για αρχάριους</value>
@@ -148,10 +147,10 @@
     <value>Διγλωσσικά Μαθήματα</value>
   </data>
   <data name="Browse, search, and filter your event history to spot patterns, review past activity, and gain insights from your long-term data." xml:space="preserve">
-    <value>Περιηγηθείτε, αναζητήστε και φιλτράρετε το ιστορικό των συμβάντων σας για να εντοπίσετε μοτίβα, να αναθεωρήσετε την προηγούμενη δραστηριότητα και να αποκτήσετε insights από τα μακροπρόθεσμα δεδομένα σας.</value>
+    <value>Περιηγηθείτε, αναζητήστε και φιλτράρετε το ιστορικό των συμβάντων σας για να εντοπίσετε μοτίβα, να αναθεωρήσετε την προηγούμενη δραστηριότητα και να αποκτήσετε χρήσιμες πληροφορίες από τα μακροπρόθεσμα δεδομένα σας.</value>
   </data>
   <data name="Build once, run anywhere. Fully containerized architecture." xml:space="preserve">
-    <value>Κατασκευάστε μία φορά, εκτελέστε παντού. Πλήρως ενσωματωμένη αρχιτεκτονική με δοχεία.</value>
+    <value>Χτίστε μία φορά, εκτελέστε παντού. Πλήρως containerized αρχιτεκτονική.</value>
   </data>
   <data name="Build your next big thing," xml:space="preserve">
     <value>Δημιουργήστε το επόμενό σας μεγάλο πράγμα,</value>
@@ -172,7 +171,7 @@
     <value>Ενσωματωμένη Πιστοποίηση</value>
   </data>
   <data name="Built-in Job Queue GUI" xml:space="preserve">
-    <value>Ενσωματωμένη GUI Ουράς Εργασιών</value>
+    <value>Ενσωματωμένη γραφική διεπαφή ουράς εργασιών</value>
   </data>
   <data name="Built-in User Management" xml:space="preserve">
     <value>Ενσωματωμένη Διαχείριση Χρηστών</value>
@@ -181,13 +180,13 @@
     <value>Ενσωματωμένο πάνελ διαχείρισης</value>
   </data>
   <data name="Can multiple users share the same instance?" xml:space="preserve">
-    <value>Μπορούν πολλαπλοί χρήστες να μοιραστούν την ίδια instance;</value>
+    <value>Μπορούν πολλαπλοί χρήστες να μοιραστούν την ίδια εγκατάσταση;</value>
   </data>
   <data name="Choose from SQLite, MySQL, or SQL Server depending on your scale. Easily swap providers with minimal configuration." xml:space="preserve">
     <value>Επιλέξτε από SQLite, MySQL ή SQL Server ανάλογα με την κλίμακά σας. Εναλλάξτε εύκολα τους παρόχους με ελάχιστη διαμόρφωση.</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
-    <value>Διαθέτει υποστήριξη για Docker για απλούς και συνεκτικούς τρόπους μεταφοράς.</value>
+    <value>Διαθέτει υποστήριξη Docker για απλοποιημένες και συνεπείς αναπτύξεις.</value>
   </data>
   <data name="Comes with full Docker support for simplified, consistent, and reliable deployments." xml:space="preserve">
     <value>Διαθέτει πλήρη υποστήριξη Docker για απλοποιημένες, συνεπείς και αξιόπιστες αναπτύξεις.</value>
@@ -199,10 +198,10 @@
     <value>Πληρέστερη Τεκμηρίωση</value>
   </data>
   <data name="Comprehensive usage tutorials in both English and Chinese." xml:space="preserve">
-    <value>Συμπληρωματικά εγχειρίδια χρήσης σε και τα δύο γλώσσες, Αγγλικά και Κινεζικά.</value>
+    <value>Ολοκληρωμένοι οδηγοί χρήσης τόσο στα Αγγλικά όσο και στα Κινεζικά.</value>
   </data>
   <data name="Concise Docs" xml:space="preserve">
-    <value>Συνοπτική Αποσπασματική Αποσπασματική</value>
+    <value>Συνοπτική Τεκμηρίωση</value>
   </data>
   <data name="Consistency Validation" xml:space="preserve">
     <value>Έλεγχος Συνοχής</value>
@@ -219,14 +218,14 @@
   <data name="Coverage Report" xml:space="preserve">
     <value>Αναφορά κάλυψης</value>
   </data>
-  <data name="Create a named event type such as &apos;Morning Run&apos;, &apos;Medicine Intake&apos;, or &apos;Work Session&apos;. Add a description so everyone knows what it tracks." xml:space="preserve">
-    <value>Δημιουργήστε ένα ονομασμένο τύπο συμβάντος, όπως «Πρωινή Τρέξιμο», «Λήψη Φαρμάκου» ή «Εργασιακή Συνεδρία». Προσθέστε μια περιγραφή ώστε όλοι να γνωρίζουν τι καταγράφει.</value>
+  <data name="Create a named event type such as 'Morning Run', 'Medicine Intake', or 'Work Session'. Add a description so everyone knows what it tracks." xml:space="preserve">
+    <value>Δημιουργήστε έναν επώνυμο τύπο γεγονότος, όπως «Πρωινό Τρέξιμο», «Λήψη Φαρμάκου» ή «Εργασιακή Συνεδρία». Προσθέστε μια περιγραφή ώστε όλοι να γνωρίζουν τι καταγράφει.</value>
   </data>
   <data name="Cross Platform" xml:space="preserve">
     <value>Διαπλατφορμικό</value>
   </data>
   <data name="Custom Event Types" xml:space="preserve">
-    <value>Είδη Εργασιών</value>
+    <value>Προσαρμοσμένοι Τύποι Γεγονότων</value>
   </data>
   <data name="Custom dev required" xml:space="preserve">
     <value>Απαιτείται προσαρμοσμένη ανάπτυξη</value>
@@ -241,10 +240,10 @@
     <value>Πίνακας ελέγχου για εργασίες υποβάθρου</value>
   </data>
   <data name="Day 1 Compliance &amp; Security." xml:space="preserve">
-    <value>Ημέρα 1 Συμμόρφωση &amp; Ασφάλεια.</value>
+    <value>Συμμόρφωση &amp; Ασφάλεια από την πρώτη μέρα.</value>
   </data>
   <data name="Day 1 Ready" xml:space="preserve">
-    <value>Έτος 1 έτοιμο</value>
+    <value>Έτοιμο από την 1η ημέρα</value>
   </data>
   <data name="Deep integration testing with Authentik. Compatible with Okta." xml:space="preserve">
     <value>Ακριβής δοκιμή ενσωμάτωσης με Authentik. Συμβατό με Okta.</value>
@@ -265,15 +264,15 @@
     <value>Φτιαγμένο για όλους, από αρχάριους μέχρι ειδικούς.</value>
   </data>
   <data name="Designed for the container era. Includes pre-configured CI/CD pipelines for GitLab. Push code, pass strictly linting, auto-test, and deploy to Docker Swarm or Kubernetes automatically." xml:space="preserve">
-    <value>Σχεδιάστηκε για την εποχή των container. Συμπεριλαμβάνει προ-διαμορφωμένους CI/CD pipelines για το GitLab. Ανεβάστε κώδικα, περάστε το στριμούλι, αυτόματη δοκιμή και αυτόματη εγκατάσταση σε Docker Swarm ή Kubernetes.</value>
+    <value>Σχεδιασμένο για την εποχή των containers. Περιλαμβάνει προδιαμορφωμένα CI/CD pipelines για το GitLab. Ανεβάστε κώδικα, περάστε αυστηρούς ελέγχους lint, αυτόματες δοκιμές και αυτόματη ανάπτυξη σε Docker Swarm ή Kubernetes.</value>
   </data>
   <data name="Dev &amp; Prod" xml:space="preserve">
     <value>Dev &amp; Prod</value>
   </data>
   <data name="DevOps Native" xml:space="preserve">
-    <value>DevOps Φυσικός</value>
+    <value>Εγγενές DevOps</value>
   </data>
-  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
+  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone." xml:space="preserve">
     <value>Αναπτύξτε αποκλειστικά στο UTC, ενώ το σύστημα μετατρέπει αυτόματα και εμφανίζει τις ημερομηνίες στην τοπική ώρα του χρήστη.</value>
   </data>
   <data name="Developer Experience" xml:space="preserve">
@@ -289,7 +288,7 @@
     <value>Σε Docker για Ανάπτυξη</value>
   </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
-    <value>Dockerized for Easy Deployment</value>
+    <value>Έτοιμο για εύκολη ανάπτυξη με Docker</value>
   </data>
   <data name="Dynamic Navigation Bar" xml:space="preserve">
     <value>Δυναμική Γραμμή Πλοήγησης</value>
@@ -307,10 +306,10 @@
     <value>Εύκολη εναλλαγή μεταξύ παρόχων όπως SQLite, MySQL, SQL Server και μιας βάσης δεδομένων στη μνήμη για δοκιμές.</value>
   </data>
   <data name="Effortlessly write integration tests using in-memory databases, temporary file systems, built-in mocking, and real-world HTTP request simulation." xml:space="preserve">
-    <value>Εύκολα γράψτε δοκιμές ενοποίησης χρησιμοποιώντας βάσεις δεδομένων στη μνήμη, προσωρινά συστήματα αρχείων, ενσωματωμένη μοκινγκ και πραγματικές εξελίξεις HTTP αιτήσεων.</value>
+    <value>Γράψτε εύκολα δοκιμές ενοποίησης χρησιμοποιώντας βάσεις δεδομένων στη μνήμη, προσωρινά συστήματα αρχείων, ενσωματωμένο mocking και προσομοίωση πραγματικών αιτημάτων HTTP.</value>
   </data>
   <data name="Enforced" xml:space="preserve">
-    <value>Επιβεβαιωμένο</value>
+    <value>Υποχρεωτικό</value>
   </data>
   <data name="Enforced quality gate" xml:space="preserve">
     <value>Υποχρεωτικό φράγμα ποιότητας</value>
@@ -358,7 +357,7 @@
     <value>Λειτουργίες</value>
   </data>
   <data name="Features a built-in file management system with automatic avatar compression and privacy protection." xml:space="preserve">
-    <value>Διαθέτει ένα ενσωματωμένο σύστημα διαχείρισης αρχείων με αυτόματη συμπίεση αβαρίων και προστασία της ιδιωτικότητας.</value>
+    <value>Διαθέτει ενσωματωμένο σύστημα διαχείρισης αρχείων με αυτόματη συμπίεση avatar και προστασία της ιδιωτικότητας.</value>
   </data>
   <data name="Features a built-in file management system with automatic avatar compression." xml:space="preserve">
     <value>Διαθέτει ενσωματωμένο σύστημα διαχείρισης αρχείων με αυτόματη συμπίεση avatar.</value>
@@ -373,7 +372,7 @@
     <value>Λεπτομερής RBAC</value>
   </data>
   <data name="Flexible API" xml:space="preserve">
-    <value>Ευέλικτη API</value>
+    <value>Ευέλικτο API</value>
   </data>
   <data name="Flexible Field Definitions" xml:space="preserve">
     <value>Εύκαμπτοι Ορισμοί Πεδίων</value>
@@ -433,10 +432,10 @@
     <value>GitLab CI/CD Native</value>
   </data>
   <data name="Global Scale" xml:space="preserve">
-    <value>Διεθνές Κλίμακα</value>
+    <value>Παγκόσμια Κλίμακα</value>
   </data>
   <data name="Go global without extra effort." xml:space="preserve">
-    <value>Πάρε τον κόσμο χωρίς περιττή προσπάθεια.</value>
+    <value>Επεκταθείτε παγκοσμίως χωρίς επιπλέον προσπάθεια.</value>
   </data>
   <data name="Go to dashboard" xml:space="preserve">
     <value>Μετάβαση στον πίνακα ελέγχου</value>
@@ -445,7 +444,7 @@
     <value>Διαχείριση επαναλαμβανόμενων εργασιών όπως καθαρισμός και συγχρονισμός με ολοκληρωμένη διεπαφή χρήστη για την παρακολούθηση της ιστορίας εκτέλεσης και των καταγραφών.</value>
   </data>
   <data name="Hands-on tutorials suitable for computer science interns." xml:space="preserve">
-    <value>Πρακτικά εκπαιδευτικά εργαστήρια κατάλληλα για εντεύθεν υποψήφιους προγραμματιστές στον τομέα της επιστήμης υπολογιστών.</value>
+    <value>Πρακτικοί οδηγοί κατάλληλοι για ασκούμενους στην επιστήμη υπολογιστών.</value>
   </data>
   <data name="Handwritten based on Policies" xml:space="preserve">
     <value>Γραμμένο χειροκίνητα με βάση τα Policies</value>
@@ -459,7 +458,7 @@
   <data name="Here are some of the answers you might be looking for." xml:space="preserve">
     <value>Ακολουθούν μερικές από τις απαντήσεις που ίσως ψάχνετε.</value>
   </data>
-  <data name="Here&apos;s what developers from our community have to say." xml:space="preserve">
+  <data name="Here's what developers from our community have to say." xml:space="preserve">
     <value>Αυτά έχουν να πουν οι προγραμματιστές από την κοινότητά μας.</value>
   </data>
   <data name="High Quality" xml:space="preserve">
@@ -483,7 +482,7 @@
   <data name="How do I deploy my application?" xml:space="preserve">
     <value>Πώς μπορώ να αναπτύξω την εφαρμογή μου;</value>
   </data>
-  <data name="I built Aiursoft Event Recorder because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a template; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
+  <data name="I built Aiursoft Event Recorder because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn't just a template; it's the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
     <value>Δημιούργησα το Aiursoft Event Recorder επειδή ήμουν κουρασμένος από τη διαδικασία δημιουργίας των ίδιων πύλων Auth, Log και CI/CD για κάθε νέο επιχειρηματικό έργο. Δεν είναι απλώς ένα πρότυπο· είναι η συγκεντρωμένη καλύτερη πρακτική από χρόνια λειτουργίας σε περιβάλλοντα υψηλής συγχρονισμού. Επιτρέπει στην ομάδα μου να παραλείψει την ένοικτη διαδικασία ρύθμισης και να προχωρήσει αμέσως στη λογική της επιχείρησης.</value>
   </data>
   <data name="IDE Support" xml:space="preserve">
@@ -502,10 +501,10 @@
     <value>Ενσωματωμένη Διαχείριση Αρχείων</value>
   </data>
   <data name="Intern Friendly" xml:space="preserve">
-    <value>Φιλικό για εντερν</value>
+    <value>Φιλικό για ασκούμενους</value>
   </data>
   <data name="Interoperability" xml:space="preserve">
-    <value>Αλληλεπίδραση</value>
+    <value>Διαλειτουργικότητα</value>
   </data>
   <data name="Is EventsRecorder free to use?" xml:space="preserve">
     <value>Το EventsRecorder είναι δωρεάν προς χρήση;</value>
@@ -520,7 +519,7 @@
     <value>Γίνετε μέλος της κοινότητάς μας και ξεκινήστε να χτίζετε σήμερα!</value>
   </data>
   <data name="Join our growing community of developers building the next generation of web applications." xml:space="preserve">
-    <value>Συμμετάσχετε στην αναπτυσσόμενη κοινότητα αναπτυσσόμενων που δημιουργούν την επόμενη γενιά εφαρμογών για το διαδίκτυο.</value>
+    <value>Γίνετε μέλος της αναπτυσσόμενης κοινότητας προγραμματιστών που δημιουργούν την επόμενη γενιά διαδικτυακών εφαρμογών.</value>
   </data>
   <data name="K8s / Swarm Ready" xml:space="preserve">
     <value>Έτοιμο για K8s / Swarm</value>
@@ -529,7 +528,7 @@
     <value>Μάθηση &amp; Συνήθειες</value>
   </data>
   <data name="Lint Check" xml:space="preserve">
-    <value>Ελέγχους Lint</value>
+    <value>Έλεγχος Lint</value>
   </data>
   <data name="Log garden watering, bird sightings, photography outings, or any hobby with the exact custom fields your activity demands." xml:space="preserve">
     <value>Καταγράψτε το πότισμα του κήπου, τις παρατηρήσεις πουλιών, τις εξόδους φωτογράφισης ή οποιαδήποτε ενασχόληση με τα ακριβή προσαρμοσμένα πεδία που απαιτεί η δραστηριότητά σας.</value>
@@ -541,7 +540,7 @@
     <value>Άδεια MIT</value>
   </data>
   <data name="MIT License" xml:space="preserve">
-    <value>MIT License</value>
+    <value>Άδεια MIT</value>
   </data>
   <data name="Maintain High Code Quality" xml:space="preserve">
     <value>Διατηρήστε Υψηλή Ποιότητα Κώδικα</value>
@@ -637,10 +636,10 @@
     <value>ORM &amp; Μεταναστεύσεις</value>
   </data>
   <data name="Offline Capable" xml:space="preserve">
-    <value>Εκτός Σύνδεσης Εφοδιασμένο</value>
+    <value>Λειτουργία εκτός σύνδεσης</value>
   </data>
   <data name="One Click Start" xml:space="preserve">
-    <value>Μία κλικ για έναρξη</value>
+    <value>Έναρξη με ένα κλικ</value>
   </data>
   <data name="Open Source" xml:space="preserve">
     <value>Ανοιχτού Κώδικα</value>
@@ -667,7 +666,7 @@
     <value>Προκαθορισμένες αλυσίδες για dev/prod</value>
   </data>
   <data name="Quality Gate" xml:space="preserve">
-    <value>Ποιότητα Πύλης</value>
+    <value>Πύλη Ποιότητας</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
     <value>Εξουσιοδότηση RBAC</value>
@@ -688,7 +687,7 @@
     <value>Απαιτεί διαμόρφωση Spring Security</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
-    <value>Αποκρισιμό Σχεδιασμό</value>
+    <value>Προσαρμόσιμος Σχεδιασμός</value>
   </data>
   <data name="Reviews" xml:space="preserve">
     <value>Κριτικές</value>
@@ -709,7 +708,7 @@
     <value>Αυτοεξυπηρετούμενο</value>
   </data>
   <data name="Self-host it, fork it, and adapt it to your needs freely under the MIT License." xml:space="preserve">
-    <value>Ξεναπό-εσάς το, κάντε fork, και προσαρμόστε το στις ανάγκες σας ελεύθερα υπό την Άδεια MIT.</value>
+    <value>Φιλοξενήστε το οι ίδιοι, κάντε fork και προσαρμόστε το στις ανάγκες σας ελεύθερα υπό την Άδεια MIT.</value>
   </data>
   <data name="Shift with confidence" xml:space="preserve">
     <value>Μετακινηθείτε με αυτοπεποίθηση</value>
@@ -721,15 +720,15 @@
     <value>Απλό και εύκολο</value>
   </data>
   <data name="Single Container" xml:space="preserve">
-    <value>Μοναδικός Εγκαταστάτης</value>
+    <value>Ένα Container</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Έξυπνες Υπερκαλύψεις Ρυθμίσεων</value>
   </data>
-  <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that adapts to the user's system settings." xml:space="preserve">
     <value>Έξυπνος σκούρος τρόπος που προσαρμόζεται στις ρυθμίσεις του συστήματος του χρήστη.</value>
   </data>
-  <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that automatically adapts to the user's system settings." xml:space="preserve">
     <value>Έξυπνη λειτουργία σκούρου θέματος που προσαρμόζεται αυτόματα στις ρυθμίσεις συστήματος του χρήστη.</value>
   </data>
   <data name="Standard OpenID" xml:space="preserve">
@@ -747,8 +746,8 @@
   <data name="Start recording your events today!" xml:space="preserve">
     <value>Ξεκινήστε την καταγραφή των γεγονότων σας σήμερα!</value>
   </data>
-  <data name="Start with a single &apos;docker run&apos; command." xml:space="preserve">
-    <value>Ξεκινήστε με μία μόνο εντολή &apos;docker run&apos;.</value>
+  <data name="Start with a single 'docker run' command." xml:space="preserve">
+    <value>Ξεκινήστε με μία μόνο εντολή 'docker run'.</value>
   </data>
   <data name="Starts without any configuration" xml:space="preserve">
     <value>Ξεκινά χωρίς καμία ρύθμιση</value>
@@ -769,13 +768,13 @@
     <value>Αυστηροί κανόνες lint με 0 προειδοποιήσεις στο προκαθορισμένο έργο.</value>
   </data>
   <data name="Strongly Consistent Linting" xml:space="preserve">
-    <value>Ισχυρή και Συνεπής Έλεγχος Κώδικα</value>
+    <value>Αυστηρός και Συνεπής Έλεγχος Κώδικα</value>
   </data>
   <data name="Supports JetBrains Rider for easy code style fixes." xml:space="preserve">
     <value>Υποστηρίζει το JetBrains Rider για εύκολη διόρθωση του στυλ κώδικα.</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
-    <value>Υποστηρίζει και τις δύο μεταβλητές περιβάλλοντος και ρυθμίσεις που βασίζονται σε βάση δεδομένων, με αυτόματη προτεραιότητα προς τις μεταβλητές περιβάλλοντος για ομαλή αντικατάσταση.</value>
+    <value>Υποστηρίζει τόσο μεταβλητές περιβάλλοντος όσο και ρυθμίσεις που αποθηκεύονται στη βάση δεδομένων, με αυτόματη προτεραιότητα στις μεταβλητές περιβάλλοντος για απρόσκοπτη αντικατάσταση.</value>
   </data>
   <data name="Task Runner" xml:space="preserve">
     <value>Task Runner</value>
@@ -786,11 +785,11 @@
   <data name="The Philosophy" xml:space="preserve">
     <value>Η Φιλοσοφία</value>
   </data>
-  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
+  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we've solved the hard parts so you don't have to." xml:space="preserve">
     <value>Η αποφασιστική, δοκιμασμένη στην πράξη βάση επιχειρηματικών εφαρμογών .NET. Από την Αυθεντικοποίηση μέχρι την Τεχνητή Νοημοσύνη, έχουμε λύσει τα δύσκολα μέρη, ώστε να μην χρειαστεί να τα κάνετε εσείς.</value>
   </data>
-  <data name="The easiest way is Docker: a single &apos;docker run&apos; command is all you need. EventsRecorder is fully self-contained and works offline with SQLite by default. You can also install it directly on Ubuntu via the provided install script, or run it locally with the .NET 10 SDK." xml:space="preserve">
-    <value>Ο πιο εύκολος τρόπος είναι το Docker: αρκεί μία εντολή &apos;docker run&apos;. Το EventsRecorder είναι πλήρως αυτοπεριεχόμενο και λειτουργεί εκτός σύνδεσης με SQLite ως προεπιλογή. Μπορείτε επίσης να το εγκαταστήσετε απευθείας στο Ubuntu μέσω του παρεχόμενου script εγκατάστασης, ή να το εκτελέσετε τοπικά με το .NET 10 SDK.</value>
+  <data name="The easiest way is Docker: a single 'docker run' command is all you need. EventsRecorder is fully self-contained and works offline with SQLite by default. You can also install it directly on Ubuntu via the provided install script, or run it locally with the .NET 10 SDK." xml:space="preserve">
+    <value>Ο πιο εύκολος τρόπος είναι το Docker: αρκεί μία εντολή 'docker run'. Το EventsRecorder είναι πλήρως αυτοπεριεχόμενο και λειτουργεί εκτός σύνδεσης με SQLite ως προεπιλογή. Μπορείτε επίσης να το εγκαταστήσετε απευθείας στο Ubuntu μέσω του παρεχόμενου script εγκατάστασης, ή να το εκτελέσετε τοπικά με το .NET 10 SDK.</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
     <value>Η γραμμή πλοήγησης προσαρμόζεται αυτόματα με βάση τους ρόλους και τα δικαιώματα των χρηστών.</value>
@@ -816,14 +815,14 @@
   <data name="Track work sessions, meeting outcomes, task completions, or any recurring workplace activity with structured data fields." xml:space="preserve">
     <value>Ακολουθήστε συναντήσεις εργασίας, αποτελέσματα συναντήσεων, ολοκληρώσεις εργασιών ή οποιαδήποτε επαναλαμβανόμενη εργασία στον χώρο εργασίας με πεδία δομημένων δεδομένων.</value>
   </data>
-  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
-    <value>Εμπιστεύεται εφαρμογές προσαρμοσμένες για παραγωγή, συμπεριλαμβανομένων AnduinOS, StatHub και Warp. Δεν μοιραζόμαστε απλώς αυτόν τον κώδικα· τρέχουμε την επιχείρησή μας εντελώς με αυτόν.</value>
+  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don't just share this code; we run our entire business on it." xml:space="preserve">
+    <value>Το εμπιστεύονται εφαρμογές παραγωγής, συμπεριλαμβανομένων των AnduinOS, StatHub και Warp. Δεν μοιραζόμαστε απλώς αυτόν τον κώδικα· λειτουργούμε ολόκληρη την επιχείρησή μας πάνω σε αυτόν.</value>
   </data>
   <data name="Unified Env" xml:space="preserve">
-    <value>Ομοστατικό Περιβάλλον</value>
+    <value>Ενιαίο Περιβάλλον</value>
   </data>
   <data name="Unified Identity" xml:space="preserve">
-    <value>Ομοιομορφισμός Ταυτότητας</value>
+    <value>Ενιαία Ταυτότητα</value>
   </data>
   <data name="Usage" xml:space="preserve">
     <value>Χρήση</value>
@@ -865,7 +864,7 @@
     <value>Γιατί να επιλέξετε το Aiursoft Event Recorder;</value>
   </data>
   <data name="Why use the Aiursoft Event Recorder?" xml:space="preserve">
-    <value>Γιατί να χρησιμοποιήσετε το Πρότυπο Aiursoft;</value>
+    <value>Γιατί να χρησιμοποιήσετε το Aiursoft Event Recorder;</value>
   </data>
   <data name="Win/Lin/Mac" xml:space="preserve">
     <value>Win/Lin/Mac</value>
@@ -885,10 +884,10 @@
   <data name="You can get community support via GitHub Discussions. Please visit our" xml:space="preserve">
     <value>Μπορείτε να λάβετε υποστήριξη από την κοινότητα μέσω των Συζητήσεων GitHub. Παρακαλούμε επισκεφτείτε την</value>
   </data>
-  <data name="You&apos;ll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
+  <data name="You'll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
     <value>Θα χρειαστείτε το .NET 10 SDK, το npm και το αγαπημένο σας περιβάλλον ανάπτυξης (IDE), όπως το Visual Studio ή το JetBrains Rider. Μπορείτε να βρείτε τον πλήρη οδηγό ρύθμισης στην τεκμηρίωσή μας.</value>
   </data>
-  <data name="Your enterprise users don&apos;t need to register repeatedly." xml:space="preserve">
+  <data name="Your enterprise users don't need to register repeatedly." xml:space="preserve">
     <value>Οι χρήστες της επιχείρησής σας δεν χρειάζεται να εγγραφούν εκ νέου.</value>
   </data>
   <data name="Yubikey &amp; TOTP" xml:space="preserve">
@@ -912,5 +911,4 @@
   <data name="is Free Software" xml:space="preserve">
     <value>είναι Ελεύθερο Λογισμικό</value>
   </data>
-
 </root>

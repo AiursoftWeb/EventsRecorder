@@ -1,25 +1,24 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>Hỗ trợ kiểu &quot;Fire-and-forget&quot; cho các tác vụ dài hạn (như email hoặc AI), đi kèm giao diện người dùng đồ họa (GUI) để quản lý hàng đợi, xử lý song song và hủy bỏ.</value>
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
+    <value>Hỗ trợ kiểu "Fire-and-forget" cho các tác vụ dài hạn (như email hoặc AI), đi kèm giao diện người dùng đồ họa (GUI) để quản lý hàng đợi, xử lý song song và hủy bỏ.</value>
   </data>
   <data name="1. Define an Event Type" xml:space="preserve">
     <value>1. Xác định Loại sự kiện</value>
@@ -46,7 +45,7 @@
     <value>Một nền tảng hiện đại, giàu tính năng và có khả năng mở rộng cao cho ứng dụng web tiếp theo của bạn.</value>
   </data>
   <data name="AI Driven Translation" xml:space="preserve">
-    <value>Dịch thuật do AI dẫn dắt</value>
+    <value>Dịch thuật bằng AI</value>
   </data>
   <data name="AI Readable" xml:space="preserve">
     <value>Đọc được bởi AI</value>
@@ -57,7 +56,7 @@
   <data name="Achieve more with Aiursoft Event Recorder" xml:space="preserve">
     <value>Đạt được nhiều hơn với Aiursoft Event Recorder</value>
   </data>
-  <data name="Add free-form notes to any event record for additional context that doesn&apos;t fit neatly into structured fields." xml:space="preserve">
+  <data name="Add free-form notes to any event record for additional context that doesn't fit neatly into structured fields." xml:space="preserve">
     <value>Thêm ghi chú tự do vào bất kỳ bản ghi sự kiện nào để bổ sung ngữ cảnh không thể vừa khít vào các trường có cấu trúc.</value>
   </data>
   <data name="Add the data fields that matter for this event — Distance, Duration, Medication Name, Dosage — choosing the field type and whether each is required." xml:space="preserve">
@@ -75,14 +74,14 @@
   <data name="Aiursoft Event Recorder" xml:space="preserve">
     <value>Aiursoft Event Recorder</value>
   </data>
-  <data name="Aiursoft Event Recorder is our definitive choice for enterprise projects! It&apos;s built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
+  <data name="Aiursoft Event Recorder is our definitive choice for enterprise projects! It's built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
     <value>Aiursoft Event Recorder là lựa chọn tối ưu cho các dự án doanh nghiệp! Nó được xây dựng cho nhà phát triển, nhẹ nhàng nhưng mạnh mẽ. Chúng ta có thể bỏ qua tất cả các mã mẫu cho xác thực và quản lý người dùng.</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>Tất cả các dependency đều được tự động đăng ký và luôn sẵn sàng thông qua constructor injection.</value>
   </data>
-  <data name="An Event Type is a template for a category of events you want to track. For example, &apos;Morning Run&apos; or &apos;Medicine Intake&apos;. Each Event Type can have custom fields so you always capture exactly the data you need." xml:space="preserve">
-    <value>Một Loại Sự kiện là mẫu cho một nhóm sự kiện bạn muốn theo dõi. Ví dụ, &apos;Chạy buổi sáng&apos; hoặc &apos;Uống thuốc&apos;. Mỗi Loại Sự kiện có thể có các trường tùy chỉnh để bạn luôn thu thập chính xác dữ liệu mình cần.</value>
+  <data name="An Event Type is a template for a category of events you want to track. For example, 'Morning Run' or 'Medicine Intake'. Each Event Type can have custom fields so you always capture exactly the data you need." xml:space="preserve">
+    <value>Một Loại Sự kiện là mẫu cho một nhóm sự kiện bạn muốn theo dõi. Ví dụ, 'Chạy buổi sáng' hoặc 'Uống thuốc'. Mỗi Loại Sự kiện có thể có các trường tùy chỉnh để bạn luôn thu thập chính xác dữ liệu mình cần.</value>
   </data>
   <data name="Anduin" xml:space="preserve">
     <value>Anduin</value>
@@ -181,7 +180,7 @@
     <value>Bảng điều khiển quản trị tích hợp</value>
   </data>
   <data name="Can multiple users share the same instance?" xml:space="preserve">
-    <value>Nhiều người dùng có thể chia sẻ cùng một phiên bản không?</value>
+    <value>Nhiều người dùng có thể dùng chung một máy chủ (instance) không?</value>
   </data>
   <data name="Choose from SQLite, MySQL, or SQL Server depending on your scale. Easily swap providers with minimal configuration." xml:space="preserve">
     <value>Chọn SQLite, MySQL hoặc SQL Server tùy theo quy mô của bạn. Dễ dàng chuyển đổi nhà cung cấp với cấu hình tối thiểu.</value>
@@ -219,8 +218,8 @@
   <data name="Coverage Report" xml:space="preserve">
     <value>Báo cáo độ bao phủ</value>
   </data>
-  <data name="Create a named event type such as &apos;Morning Run&apos;, &apos;Medicine Intake&apos;, or &apos;Work Session&apos;. Add a description so everyone knows what it tracks." xml:space="preserve">
-    <value>Tạo một loại sự kiện có tên như &quot;Chạy buổi sáng&quot;, &quot;Uống thuốc&quot;, hoặc &quot;Phiên làm việc&quot;. Thêm mô tả để mọi người biết nó theo dõi cái gì.</value>
+  <data name="Create a named event type such as 'Morning Run', 'Medicine Intake', or 'Work Session'. Add a description so everyone knows what it tracks." xml:space="preserve">
+    <value>Tạo một loại sự kiện có tên như "Chạy buổi sáng", "Uống thuốc", hoặc "Phiên làm việc". Thêm mô tả để mọi người biết nó theo dõi cái gì.</value>
   </data>
   <data name="Cross Platform" xml:space="preserve">
     <value>Đa nền tảng</value>
@@ -241,7 +240,7 @@
     <value>Bảng điều khiển cho các tác vụ nền</value>
   </data>
   <data name="Day 1 Compliance &amp; Security." xml:space="preserve">
-    <value>Tuần lễ 1 Tuân thủ &amp; Bảo mật.</value>
+    <value>Tuân thủ &amp; Bảo mật ngay từ Ngày đầu.</value>
   </data>
   <data name="Day 1 Ready" xml:space="preserve">
     <value>Sẵn sàng từ Ngày 1</value>
@@ -273,7 +272,7 @@
   <data name="DevOps Native" xml:space="preserve">
     <value>Phù hợp với DevOps</value>
   </data>
-  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
+  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone." xml:space="preserve">
     <value>Phát triển chỉ với UTC trong khi hệ thống tự động chuyển đổi và hiển thị ngày tháng theo múi giờ địa phương của người dùng.</value>
   </data>
   <data name="Developer Experience" xml:space="preserve">
@@ -313,7 +312,7 @@
     <value>Bắt buộc</value>
   </data>
   <data name="Enforced quality gate" xml:space="preserve">
-    <value>Rào cản chất lượng được thực thi</value>
+    <value>Cổng kiểm soát chất lượng bắt buộc</value>
   </data>
   <data name="Enterprise C#" xml:space="preserve">
     <value>Enterprise C#</value>
@@ -334,10 +333,10 @@
     <value>EventsRecorder</value>
   </data>
   <data name="EventsRecorder is a structured event recording and tracking system that allows users to define custom event types and log every occurrence with structured data." xml:space="preserve">
-    <value>Đây là một dự án mẫu, nơi chúng ta bắt đầu hành trình khám phá...</value>
+    <value>EventsRecorder là hệ thống ghi nhận và theo dõi sự kiện có cấu trúc, cho phép người dùng định nghĩa các loại sự kiện tùy chỉnh và ghi lại mọi lần xảy ra bằng dữ liệu có cấu trúc.</value>
   </data>
   <data name="EventsRecorder is a structured event recording and tracking system." xml:space="preserve">
-    <value>Đây là một dự án mẫu</value>
+    <value>EventsRecorder là một hệ thống ghi nhận và theo dõi sự kiện có cấu trúc.</value>
   </data>
   <data name="EventsRecorder is schema-flexible. If you have a recurring event you want to capture in a structured way, it fits right in." xml:space="preserve">
     <value>EventsRecorder có tính linh hoạt về lược đồ. Nếu bạn có một sự kiện lặp lại muốn ghi lại theo cách có cấu trúc, nó sẽ phù hợp hoàn hảo.</value>
@@ -406,10 +405,10 @@
     <value>RBAC đầy đủ</value>
   </data>
   <data name="Full Stack Open Source" xml:space="preserve">
-    <value>Toàn bộ Mở nguồn</value>
+    <value>Mã nguồn mở Full Stack</value>
   </data>
   <data name="Full stack open source. Completely free software, no paid features. Built entirely on open standards." xml:space="preserve">
-    <value>Mở nguồn toàn bộ stack. Phần mềm hoàn toàn miễn phí, không có tính năng trả phí. Được xây dựng hoàn toàn dựa trên các chuẩn mở.</value>
+    <value>Mã nguồn mở toàn bộ stack. Phần mềm hoàn toàn miễn phí, không có tính năng trả phí. Được xây dựng hoàn toàn dựa trên các chuẩn mở.</value>
   </data>
   <data name="Fully Offline" xml:space="preserve">
     <value>Hoàn toàn ngoại tuyến</value>
@@ -433,7 +432,7 @@
     <value>GitLab CI/CD Native</value>
   </data>
   <data name="Global Scale" xml:space="preserve">
-    <value>Thang toàn cầu</value>
+    <value>Quy mô toàn cầu</value>
   </data>
   <data name="Go global without extra effort." xml:space="preserve">
     <value>Mở rộng toàn cầu mà không cần thêm nỗ lực</value>
@@ -459,7 +458,7 @@
   <data name="Here are some of the answers you might be looking for." xml:space="preserve">
     <value>Dưới đây là một số câu trả lời bạn có thể đang tìm kiếm.</value>
   </data>
-  <data name="Here&apos;s what developers from our community have to say." xml:space="preserve">
+  <data name="Here's what developers from our community have to say." xml:space="preserve">
     <value>Đây là những gì các nhà phát triển từ cộng đồng của chúng tôi nói.</value>
   </data>
   <data name="High Quality" xml:space="preserve">
@@ -483,7 +482,7 @@
   <data name="How do I deploy my application?" xml:space="preserve">
     <value>Làm thế nào để tôi triển khai ứng dụng của mình?</value>
   </data>
-  <data name="I built Aiursoft Event Recorder because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a template; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
+  <data name="I built Aiursoft Event Recorder because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn't just a template; it's the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
     <value>Tôi tạo ra Aiursoft Event Recorder vì đã chán việc phải thiết lập lại các pipeline Auth, Log và CI/CD giống nhau cho mỗi dự án doanh nghiệp mới. Đây không chỉ đơn thuần là một mẫu; đây là những nguyên tắc tốt nhất đã được tinh luyện qua nhiều năm hoạt động trong môi trường sản xuất có tải cao. Nó giúp đội của tôi bỏ qua phần thiết lập nhàm chán và nhảy thẳng vào logic kinh doanh.</value>
   </data>
   <data name="IDE Support" xml:space="preserve">
@@ -541,7 +540,7 @@
     <value>Giấy phép MIT</value>
   </data>
   <data name="MIT License" xml:space="preserve">
-    <value>MIT License</value>
+    <value>Giấy phép MIT</value>
   </data>
   <data name="Maintain High Code Quality" xml:space="preserve">
     <value>Duy trì chất lượng mã nguồn cao</value>
@@ -595,7 +594,7 @@
     <value>Cần Laravel Sail</value>
   </data>
   <data name="Needs Medialibrary" xml:space="preserve">
-    <value>Cần thư viện phương tiện</value>
+    <value>Cần Medialibrary</value>
   </data>
   <data name="Needs Passport or similar" xml:space="preserve">
     <value>Cần Passport hoặc tương tự</value>
@@ -640,7 +639,7 @@
     <value>Khả năng hoạt động ngoại tuyến</value>
   </data>
   <data name="One Click Start" xml:space="preserve">
-    <value>Một Click Bắt Đầu</value>
+    <value>Bắt đầu chỉ với một cú nhấp</value>
   </data>
   <data name="Open Source" xml:space="preserve">
     <value>Mã nguồn mở</value>
@@ -726,20 +725,20 @@
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Ghi đè cấu hình thông minh</value>
   </data>
-  <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that adapts to the user's system settings." xml:space="preserve">
     <value>Chế độ tối thông minh tự điều chỉnh theo cài đặt hệ thống của người dùng.</value>
   </data>
-  <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that automatically adapts to the user's system settings." xml:space="preserve">
     <value>Chế độ tối thông minh tự động điều chỉnh theo cài đặt hệ thống của người dùng.</value>
   </data>
   <data name="Standard OpenID" xml:space="preserve">
-    <value>Standard OpenID</value>
+    <value>OpenID tiêu chuẩn</value>
   </data>
   <data name="Standard implementation. Switch providers without compilation." xml:space="preserve">
     <value>Thực thi chuẩn. Chuyển đổi nhà cung cấp mà không cần biên dịch.</value>
   </data>
   <data name="Start Shipping Value." xml:space="preserve">
-    <value>Bắt đầu Giao hàng Giá trị.</value>
+    <value>Bắt đầu Mang lại Giá trị.</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
     <value>Bắt đầu một dự án mới</value>
@@ -747,8 +746,8 @@
   <data name="Start recording your events today!" xml:space="preserve">
     <value>Bắt đầu ghi lại các sự kiện của bạn ngay hôm nay!</value>
   </data>
-  <data name="Start with a single &apos;docker run&apos; command." xml:space="preserve">
-    <value>Bắt đầu với một lệnh &apos;docker run&apos; duy nhất.</value>
+  <data name="Start with a single 'docker run' command." xml:space="preserve">
+    <value>Bắt đầu với một lệnh 'docker run' duy nhất.</value>
   </data>
   <data name="Starts without any configuration" xml:space="preserve">
     <value>Bắt đầu mà không cần cấu hình</value>
@@ -786,11 +785,11 @@
   <data name="The Philosophy" xml:space="preserve">
     <value>Triết lý</value>
   </data>
-  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
+  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we've solved the hard parts so you don't have to." xml:space="preserve">
     <value>Nền tảng doanh nghiệp .NET chính xác, đã được kiểm chứng qua thực tế. Từ Xác thực đến Trí tuệ nhân tạo, chúng tôi đã giải quyết những phần khó khăn để bạn không phải lo lắng.</value>
   </data>
-  <data name="The easiest way is Docker: a single &apos;docker run&apos; command is all you need. EventsRecorder is fully self-contained and works offline with SQLite by default. You can also install it directly on Ubuntu via the provided install script, or run it locally with the .NET 10 SDK." xml:space="preserve">
-    <value>Cách dễ nhất là sử dụng Docker: bạn chỉ cần một lệnh &apos;docker run&apos; duy nhất. EventsRecorder hoàn toàn độc lập và mặc định hoạt động ngoại tuyến với SQLite. Bạn cũng có thể cài đặt trực tiếp trên Ubuntu thông qua tập lệnh cài đặt được cung cấp, hoặc chạy nó tại chỗ với .NET 10 SDK.</value>
+  <data name="The easiest way is Docker: a single 'docker run' command is all you need. EventsRecorder is fully self-contained and works offline with SQLite by default. You can also install it directly on Ubuntu via the provided install script, or run it locally with the .NET 10 SDK." xml:space="preserve">
+    <value>Cách dễ nhất là sử dụng Docker: bạn chỉ cần một lệnh 'docker run' duy nhất. EventsRecorder hoàn toàn độc lập và mặc định hoạt động ngoại tuyến với SQLite. Bạn cũng có thể cài đặt trực tiếp trên Ubuntu thông qua tập lệnh cài đặt được cung cấp, hoặc chạy nó tại chỗ với .NET 10 SDK.</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
     <value>Thanh điều hướng tự động điều chỉnh dựa trên vai trò và quyền của người dùng.</value>
@@ -816,7 +815,7 @@
   <data name="Track work sessions, meeting outcomes, task completions, or any recurring workplace activity with structured data fields." xml:space="preserve">
     <value>Theo dõi các phiên làm việc, kết quả cuộc họp, hoàn thành nhiệm vụ hoặc bất kỳ hoạt động làm việc định kỳ nào với các trường dữ liệu có cấu trúc.</value>
   </data>
-  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
+  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don't just share this code; we run our entire business on it." xml:space="preserve">
     <value>Được tin tưởng bởi các ứng dụng sản xuất cấp độ cao, bao gồm AnduinOS, StatHub, và Warp. Chúng tôi không chỉ chia sẻ mã nguồn này; chúng tôi vận hành toàn bộ doanh nghiệp của mình dựa trên nó.</value>
   </data>
   <data name="Unified Env" xml:space="preserve">
@@ -835,7 +834,7 @@
     <value>Hãy sử dụng nó làm nền tảng cho SaaS của bạn, backend cho ứng dụng di động, trang web doanh nghiệp, hoặc blog cá nhân. Các khả năng là vô tận.</value>
   </data>
   <data name="Validation Built In" xml:space="preserve">
-    <value>Xác thực Tích hợp sẵn</value>
+    <value>Kiểm tra Hợp lệ Tích hợp sẵn</value>
   </data>
   <data name="View Source Code" xml:space="preserve">
     <value>Xem mã nguồn</value>
@@ -865,7 +864,7 @@
     <value>Tại sao nên chọn Aiursoft Event Recorder?</value>
   </data>
   <data name="Why use the Aiursoft Event Recorder?" xml:space="preserve">
-    <value>Tại sao nên sử dụng Mẫu Aiursoft?</value>
+    <value>Tại sao nên sử dụng Aiursoft Event Recorder?</value>
   </data>
   <data name="Win/Lin/Mac" xml:space="preserve">
     <value>Win/Lin/Mac</value>
@@ -880,15 +879,15 @@
     <value>Có, EventsRecorder hoàn toàn miễn phí và là phần mềm nguồn mở theo Giấy phép MIT. Bạn có thể sử dụng nó cho mục đích cá nhân hoặc thương mại mà không tốn phí và tự lưu trữ nó trên cơ sở hạ tầng của riêng mình.</value>
   </data>
   <data name="Yes. EventsRecorder supports multiple users on a single instance. Each user has their own private event types and records. Administrators have additional oversight capabilities through the built-in RBAC system." xml:space="preserve">
-    <value>Có. EventsRecorder hỗ trợ nhiều người dùng trên một phiên bản duy nhất. Mỗi người dùng có các loại sự kiện và bản ghi riêng tư của riêng họ. Các quản trị viên có thêm khả năng giám sát thông qua hệ thống RBAC tích hợp sẵn.</value>
+    <value>Có. EventsRecorder hỗ trợ nhiều người dùng trên cùng một hệ thống (instance). Mỗi người dùng có các loại sự kiện và bản ghi riêng tư của riêng họ. Các quản trị viên có thêm khả năng giám sát thông qua hệ thống RBAC tích hợp sẵn.</value>
   </data>
   <data name="You can get community support via GitHub Discussions. Please visit our" xml:space="preserve">
     <value>Bạn có thể nhận hỗ trợ từ cộng đồng thông qua GitHub Discussions. Vui lòng truy cập</value>
   </data>
-  <data name="You&apos;ll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
+  <data name="You'll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
     <value>Bạn sẽ cần .NET 10 SDK, npm và IDE yêu thích của bạn, như Visual Studio hoặc JetBrains Rider. Bạn có thể tìm thấy hướng dẫn thiết lập đầy đủ trong tài liệu của chúng tôi.</value>
   </data>
-  <data name="Your enterprise users don&apos;t need to register repeatedly." xml:space="preserve">
+  <data name="Your enterprise users don't need to register repeatedly." xml:space="preserve">
     <value>Người dùng doanh nghiệp của bạn không cần đăng ký lặp lại.</value>
   </data>
   <data name="Yubikey &amp; TOTP" xml:space="preserve">
@@ -912,5 +911,4 @@
   <data name="is Free Software" xml:space="preserve">
     <value>là Phần mềm miễn phí</value>
   </data>
-
 </root>

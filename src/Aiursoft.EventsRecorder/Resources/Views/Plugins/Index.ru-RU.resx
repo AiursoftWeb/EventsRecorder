@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="30-Day Average" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="30-Day Average" xml:space="preserve">
     <value>Среднее за 30 дней</value>
   </data>
   <data name="30-Day Avg" xml:space="preserve">
@@ -52,10 +51,10 @@
     <value>Среднее время сна</value>
   </data>
   <data name="Average calories per day over the past 42 days." xml:space="preserve">
-    <value>Среднее количество калорий за сеанс за последние 42 дня.</value>
+    <value>Среднее количество калорий в день за последние 42 дня.</value>
   </data>
   <data name="Average calories per day over the past 7 days." xml:space="preserve">
-    <value>Среднее количество калорий за сеанс за последние 7 дней.</value>
+    <value>Среднее количество калорий в день за последние 7 дней.</value>
   </data>
   <data name="Average weight over the past 30 days." xml:space="preserve">
     <value>Средний вес за последние 30 дней.</value>
@@ -64,7 +63,7 @@
     <value>Средний вес за последние 7 дней.</value>
   </data>
   <data name="Computes Fitness (42-day load), Fatigue (7-day load), and Form using the CTL/ATL training-load model. Supports multiple sources." xml:space="preserve">
-    <value>Вычисляет форму (нагрузка за 42 дня), усталость (нагрузка за 7 дней) и форму с использованием модели тренировочной нагрузки CTL/ATL. Поддерживает несколько источников.</value>
+    <value>Вычисляет физическую подготовленность (нагрузка за 42 дня), усталость (нагрузка за 7 дней) и форму с использованием модели тренировочной нагрузки CTL/ATL. Поддерживает несколько источников.</value>
   </data>
   <data name="Configure" xml:space="preserve">
     <value>Настроить</value>
@@ -76,7 +75,7 @@
     <value>Настроен</value>
   </data>
   <data name="Consecutive days with at least one record, up to today." xml:space="preserve">
-    <value>Последовательные дни, когда был хотя бы один рекорд, по сегодняшний день.</value>
+    <value>Последовательные дни, в которые была хотя бы одна запись, по сегодняшний день.</value>
   </data>
   <data name="Current Streak" xml:space="preserve">
     <value>Текущая серия</value>
@@ -163,7 +162,7 @@
     <value>Стабильность сна</value>
   </data>
   <data name="Standard deviation over the past 30 days. Lower = more stable." xml:space="preserve">
-    <value>Среднее отклонение за последние 30 дней. Чем меньше, тем стабильнее.</value>
+    <value>Стандартное отклонение за последние 30 дней. Чем меньше, тем стабильнее.</value>
   </data>
   <data name="Tracks body weight with moving averages and a weekly trend direction computed via linear regression over the past 30 days." xml:space="preserve">
     <value>Отслеживает вес тела с помощью скользящих средних и направления недельного тренда, вычисленного методом линейной регрессии за последние 30 дней.</value>
@@ -186,5 +185,4 @@
   <data name="Your average daily sleep duration over the past 30 days." xml:space="preserve">
     <value>Ваша средняя продолжительность сна в день за последние 30 дней.</value>
   </data>
-
 </root>

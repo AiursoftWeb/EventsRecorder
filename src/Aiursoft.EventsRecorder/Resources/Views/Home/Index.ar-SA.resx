@@ -1,25 +1,24 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>دعم &quot;Fire-and-forget&quot; للمهام الطويلة (مثل البريد الإلكتروني أو الذكاء الاصطناعي)، مع ميزة واجهة مستخدم رسومية لإدارة الطابور، والمعالجة المتوازية، والإلغاء.</value>
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
+    <value>دعم "Fire-and-forget" للمهام الطويلة (مثل البريد الإلكتروني أو الذكاء الاصطناعي)، مع ميزة واجهة مستخدم رسومية لإدارة الطابور، والمعالجة المتوازية، والإلغاء.</value>
   </data>
   <data name="1. Define an Event Type" xml:space="preserve">
     <value>1. تحديد نوع حدث</value>
@@ -55,9 +54,9 @@
     <value>الترجمات المدعومة بالذكاء الاصطناعي</value>
   </data>
   <data name="Achieve more with Aiursoft Event Recorder" xml:space="preserve">
-    <value>احقق المزيد مع قالب Aiursoft</value>
+    <value>حقق المزيد مع Aiursoft Event Recorder</value>
   </data>
-  <data name="Add free-form notes to any event record for additional context that doesn&apos;t fit neatly into structured fields." xml:space="preserve">
+  <data name="Add free-form notes to any event record for additional context that doesn't fit neatly into structured fields." xml:space="preserve">
     <value>أضف ملاحظات حرة الصياغة إلى أي سجل حدث للحصول على سياق إضافي لا يتناسب بسهولة مع الحقول المهيكلة.</value>
   </data>
   <data name="Add the data fields that matter for this event — Distance, Duration, Medication Name, Dosage — choosing the field type and whether each is required." xml:space="preserve">
@@ -75,14 +74,14 @@
   <data name="Aiursoft Event Recorder" xml:space="preserve">
     <value>Aiursoft Event Recorder</value>
   </data>
-  <data name="Aiursoft Event Recorder is our definitive choice for enterprise projects! It&apos;s built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
-    <value>يُعتبر قالب Aiursoft خيارنا النهائي لمشاريع المؤسسات! فهو مصمم خصيصًا للمطورين، ويتميز بخفته مع قوته. يمكننا تخطي جميع الإجراءات الروتينية للمصادقة وإدارة المستخدمين.</value>
+  <data name="Aiursoft Event Recorder is our definitive choice for enterprise projects! It's built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
+    <value>يُعتبر Aiursoft Event Recorder خيارنا النهائي لمشاريع المؤسسات! فهو مصمم خصيصًا للمطورين، ويتميز بخفته مع قوته. يمكننا تخطي جميع الإجراءات الروتينية للمصادقة وإدارة المستخدمين.</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>يتم تسجيل جميع التبعيات تلقائيًا وهي متاحة دائمًا عبر حقن المُنشئ.</value>
   </data>
-  <data name="An Event Type is a template for a category of events you want to track. For example, &apos;Morning Run&apos; or &apos;Medicine Intake&apos;. Each Event Type can have custom fields so you always capture exactly the data you need." xml:space="preserve">
-    <value>نوع الحدث هو نموذج لفئة من الأحداث التي ترغب في تتبعها. على سبيل المثال، &quot;الجري الصباحي&quot; أو &quot;تناول الدواء&quot;. يمكن أن يحتوي كل نوع من أنواع الأحداث على حقول مخصصة بحيث تقوم دائمًا بتسجيل البيانات التي تحتاجها بالضبط.</value>
+  <data name="An Event Type is a template for a category of events you want to track. For example, 'Morning Run' or 'Medicine Intake'. Each Event Type can have custom fields so you always capture exactly the data you need." xml:space="preserve">
+    <value>نوع الحدث هو نموذج لفئة من الأحداث التي ترغب في تتبعها. على سبيل المثال، "الجري الصباحي" أو "تناول الدواء". يمكن أن يحتوي كل نوع من أنواع الأحداث على حقول مخصصة بحيث تقوم دائمًا بتسجيل البيانات التي تحتاجها بالضبط.</value>
   </data>
   <data name="Anduin" xml:space="preserve">
     <value>أندوين</value>
@@ -187,7 +186,7 @@
     <value>اختر من بين SQLite أو MySQL أو SQL Server حسب حجم نطاقك. قم بتبديل المزود بسهولة مع الحد الأدنى من الإعدادات.</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
-    <value>يأتي مع دعم Docker لDeployment مبسطة وثابتة.</value>
+    <value>يأتي مع دعم Docker لنشر مبسط ومتسق.</value>
   </data>
   <data name="Comes with full Docker support for simplified, consistent, and reliable deployments." xml:space="preserve">
     <value>يأتي مع دعم كامل لـ Docker لنشر مبسط وموثوق ومتناسق.</value>
@@ -208,7 +207,7 @@
     <value>التحقق من الاتساق</value>
   </data>
   <data name="Coordinate Comfortably" xml:space="preserve">
-    <value>coordination بسلاسة</value>
+    <value>نسّق بسلاسة</value>
   </data>
   <data name="Core Features" xml:space="preserve">
     <value>الميزات الأساسية</value>
@@ -219,8 +218,8 @@
   <data name="Coverage Report" xml:space="preserve">
     <value>تقرير التغطية</value>
   </data>
-  <data name="Create a named event type such as &apos;Morning Run&apos;, &apos;Medicine Intake&apos;, or &apos;Work Session&apos;. Add a description so everyone knows what it tracks." xml:space="preserve">
-    <value>أنشئ نوع حدث مسمى مثل &quot;الجري الصباحي&quot; أو &quot;تناول الدواء&quot; أو &quot;جلسة العمل&quot;. أضف وصفاً لي everyone يعرف ما الذي يتتبعه.</value>
+  <data name="Create a named event type such as 'Morning Run', 'Medicine Intake', or 'Work Session'. Add a description so everyone knows what it tracks." xml:space="preserve">
+    <value>أنشئ نوع حدث مسمى مثل "الجري الصباحي" أو "تناول الدواء" أو "جلسة العمل". أضف وصفًا لكي يعرف الجميع ما الذي يتتبعه.</value>
   </data>
   <data name="Cross Platform" xml:space="preserve">
     <value>متعدد المنصات</value>
@@ -241,7 +240,7 @@
     <value>لوحة تحكم للمهام الخلفية</value>
   </data>
   <data name="Day 1 Compliance &amp; Security." xml:space="preserve">
-    <value>يوم 1 الامتثال والأمان.</value>
+    <value>الامتثال والأمان منذ اليوم الأول.</value>
   </data>
   <data name="Day 1 Ready" xml:space="preserve">
     <value>جاهز من اليوم الأول</value>
@@ -268,12 +267,12 @@
     <value>مُصمم خصيصًا لعصر الحاويات. يشمل خطوط تشغيل CI/CD المُهيأة مسبقًا لـ GitLab. قم برفع الكود، نجاح التحقق الصارم من التنسيق، الاختبار التلقائي، والنشر تلقائيًا إلى Docker Swarm أو Kubernetes.</value>
   </data>
   <data name="Dev &amp; Prod" xml:space="preserve">
-    <value>مطوّر وانتاج</value>
+    <value>التطوير والإنتاج</value>
   </data>
   <data name="DevOps Native" xml:space="preserve">
     <value>مُصمم لبيئة DevOps</value>
   </data>
-  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
+  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone." xml:space="preserve">
     <value>قم بتطوير النظام بشكل حصري باستخدام التوقيت العالمي الموحد (UTC) بينما يقوم النظام تلقائيًا بتحويل التواريخ وعرضها بتوقيت المستخدم المحلي.</value>
   </data>
   <data name="Developer Experience" xml:space="preserve">
@@ -283,13 +282,13 @@
     <value>صفحة المناقشات</value>
   </data>
   <data name="Docker Native" xml:space="preserve">
-    <value>Native Docker</value>
+    <value>متوافق أصليًا مع Docker</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>معبأ في حاويات للنشر</value>
   </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
-    <value>مُحَوَّل إلى دوكير لDeployment سهل</value>
+    <value>مُعبّأ في حاويات Docker لنشر سهل</value>
   </data>
   <data name="Dynamic Navigation Bar" xml:space="preserve">
     <value>شريط التنقل الديناميكي</value>
@@ -340,7 +339,7 @@
     <value>هذا مشروع قالب</value>
   </data>
   <data name="EventsRecorder is schema-flexible. If you have a recurring event you want to capture in a structured way, it fits right in." xml:space="preserve">
-    <value>يسجل الأحداث مرن من حيث المخطط. إذا كان لديك حدث متكرر تريد تسجيله بطريقة منظمة، فهو مناسب تماماً.</value>
+    <value>يتميز EventsRecorder بمرونة المخطط. إذا كان لديك حدث متكرر تريد تسجيله بطريقة منظمة، فهو مناسب تمامًا.</value>
   </data>
   <data name="EventsRecorder supports multiple field types including text, numbers, and booleans. Each field can be marked as required and assigned a display order, giving you full control over the data structure." xml:space="preserve">
     <value>يدعم EventsRecorder أنواع حقول متعددة بما في ذلك النصوص والأرقام والقيم المنطقية. يمكن تحديد كل حقل كحقل مطلوب وتعيين ترتيب عرض له، مما يمنحك سيطرة كاملة على بنية البيانات.</value>
@@ -400,7 +399,7 @@
     <value>من العادات الصحية الشخصية إلى نقاط التفتيش في سير عمل الفريق، يتكيف EventsRecorder مع أي بيانات منظمة ترغب في التقاطها بمرور الوقت.</value>
   </data>
   <data name="From the Architect" xml:space="preserve">
-    <value>من المصمم</value>
+    <value>كلمة المهندس المعماري</value>
   </data>
   <data name="Full RBAC" xml:space="preserve">
     <value>التحكم بالوصول القائم على الصلاحيات الكامل</value>
@@ -415,7 +414,7 @@
     <value>كاملة بدون اتصال</value>
   </data>
   <data name="Fully open source. No paid tiers, no vendor lock-in. Your data stays on your infrastructure." xml:space="preserve">
-    <value>مفتوح المصدر بالكامل. لا توجد مستويات مدفوعة، ولا قفل مع المورد. بياناتك تبقى على بنية التحتية الخاصة بك.</value>
+    <value>مفتوح المصدر بالكامل. لا توجد خطط مدفوعة، ولا تقييد بمورد محدد. بياناتك تبقى على البنية التحتية الخاصة بك.</value>
   </data>
   <data name="Generic Dockerfile only" xml:space="preserve">
     <value>ملف Docker عام فقط</value>
@@ -445,7 +444,7 @@
     <value>إدارة المهام المتكررة مثل التنظيف والمزامنة باستخدام واجهة مستخدم شاملة لمراقبة سجلات التنفيذ والسجلات.</value>
   </data>
   <data name="Hands-on tutorials suitable for computer science interns." xml:space="preserve">
-    <value>دروس تطبيقية مناسبة لمتدربين علوم الحاسوب.</value>
+    <value>دروس تطبيقية مناسبة لمتدربي علوم الحاسوب.</value>
   </data>
   <data name="Handwritten based on Policies" xml:space="preserve">
     <value>مكتوب يدويًا بناءً على السياسات</value>
@@ -459,7 +458,7 @@
   <data name="Here are some of the answers you might be looking for." xml:space="preserve">
     <value>إليك بعض الإجابات التي قد تبحث عنها.</value>
   </data>
-  <data name="Here&apos;s what developers from our community have to say." xml:space="preserve">
+  <data name="Here's what developers from our community have to say." xml:space="preserve">
     <value>إليكم ما يقوله المطورون من مجتمعنا.</value>
   </data>
   <data name="High Quality" xml:space="preserve">
@@ -483,7 +482,7 @@
   <data name="How do I deploy my application?" xml:space="preserve">
     <value>كيف أقوم بنشر تطبيقي؟</value>
   </data>
-  <data name="I built Aiursoft Event Recorder because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a template; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
+  <data name="I built Aiursoft Event Recorder because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn't just a template; it's the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
     <value>بنيت Aiursoft Event Recorder لأنني كنت متعبًا من إعداد نفس أنظمة المصادقة، السجلات، وخطوط أنابيب CI/CD لكل مشروع مؤسسي جديد. هذا ليس مجرد قالب؛ بل هو أفضل الممارسات المُكثفة من سنوات من البيئات الإنتاجية عالية التوافر. يسمح لفريقي بالتجاهل التهيئة المملة والقفز مباشرة إلى المنطق التجاري.</value>
   </data>
   <data name="IDE Support" xml:space="preserve">
@@ -511,7 +510,7 @@
     <value>هل استخدام EventsRecorder مجاني؟</value>
   </data>
   <data name="Is it free to use Aiursoft Event Recorder?" xml:space="preserve">
-    <value>هل استخدام قالب Aiursoft مجاني؟</value>
+    <value>هل استخدام Aiursoft Event Recorder مجاني؟</value>
   </data>
   <data name="Join Discussions" xml:space="preserve">
     <value>انضم إلى النقاشات</value>
@@ -532,7 +531,7 @@
     <value>فحص اللينت</value>
   </data>
   <data name="Log garden watering, bird sightings, photography outings, or any hobby with the exact custom fields your activity demands." xml:space="preserve">
-    <value>سجّل ريّ الحديقة، وملاحظات الطيور، ورحلات التصوير، أو أي هواية أخرى باستخدام الحقول المخصصة الدقيقة التي تتطلبها نشاطك.</value>
+    <value>سجّل ريّ الحديقة، ومشاهدات الطيور، ورحلات التصوير، أو أي هواية أخرى باستخدام الحقول المخصصة الدقيقة التي يتطلبها نشاطك.</value>
   </data>
   <data name="Log runs, workouts, medicine intake, sleep hours, or blood pressure readings with custom fields for every metric that matters to you." xml:space="preserve">
     <value>سجّل الجري، والتمارين الرياضية، وجرعات الدواء، وساعات النوم، أو قراءات ضغط الدم باستخدام حقول مخصصة لكل مقياس يهمك.</value>
@@ -544,7 +543,7 @@
     <value>رخصة MIT</value>
   </data>
   <data name="Maintain High Code Quality" xml:space="preserve">
-    <value>الحفاظ على جودة الرمز العالي</value>
+    <value>الحفاظ على جودة الكود العالية</value>
   </data>
   <data name="Maintenance Logs" xml:space="preserve">
     <value>سجلات الصيانة</value>
@@ -565,7 +564,7 @@
     <value>التعامل مع مناطق زمنية متعددة</value>
   </data>
   <data name="Multiple Database Provider Support" xml:space="preserve">
-    <value>دعم مزود قواعد البيانات متعددة</value>
+    <value>دعم مزودي قواعد البيانات المتعددين</value>
   </data>
   <data name="Multiple Database Support" xml:space="preserve">
     <value>دعم قواعد بيانات متعددة</value>
@@ -634,7 +633,7 @@
     <value>OIDC &amp; SSO</value>
   </data>
   <data name="ORM &amp; Migrations" xml:space="preserve">
-    <value>نموذج كائن العلائقي وهجرات قاعدة البيانات</value>
+    <value>ORM وترحيلات قاعدة البيانات</value>
   </data>
   <data name="Offline Capable" xml:space="preserve">
     <value>قادر على العمل دون اتصال</value>
@@ -658,7 +657,7 @@
     <value>اكتشاف الصلاحيات ومزامنتها</value>
   </data>
   <data name="Pre-configured CI/CD pipelines specifically for GitLab." xml:space="preserve">
-    <value>ممرات CI/CD المُهيأة مسبقًا بشكل خاص لـ GitLab.</value>
+    <value>خطوط أنابيب CI/CD مُهيّأة مسبقًا خصيصًا لـ GitLab.</value>
   </data>
   <data name="Pre-configured and tested" xml:space="preserve">
     <value>مُهيأة مسبقًا ومُختبرة</value>
@@ -709,7 +708,7 @@
     <value>مُضَيَّف ذاتيًا</value>
   </data>
   <data name="Self-host it, fork it, and adapt it to your needs freely under the MIT License." xml:space="preserve">
-    <value>استضافته بنفسك، وشاركه، وقم بتكييفه لاحتياجاتك بحرية بموجب ترخيص MIT.</value>
+    <value>استضفه بنفسك، وانسخه (fork)، وقم بتكييفه لاحتياجاتك بحرية بموجب ترخيص MIT.</value>
   </data>
   <data name="Shift with confidence" xml:space="preserve">
     <value>انقل بثقة</value>
@@ -726,10 +725,10 @@
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>تجاوزات الإعداد الذكية</value>
   </data>
-  <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that adapts to the user's system settings." xml:space="preserve">
     <value>وضع الظلام الذكي الذي يتكيف مع إعدادات نظام المستخدم.</value>
   </data>
-  <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that automatically adapts to the user's system settings." xml:space="preserve">
     <value>وضع الظلام الذكي الذي يتكيف تلقائيًا مع إعدادات نظام المستخدم.</value>
   </data>
   <data name="Standard OpenID" xml:space="preserve">
@@ -747,8 +746,8 @@
   <data name="Start recording your events today!" xml:space="preserve">
     <value>ابدأ بتسجيل أحداثك اليوم!</value>
   </data>
-  <data name="Start with a single &apos;docker run&apos; command." xml:space="preserve">
-    <value>ابدأ بتنفيذ أمر واحد فقط هو &apos;docker run&apos;.</value>
+  <data name="Start with a single 'docker run' command." xml:space="preserve">
+    <value>ابدأ بتنفيذ أمر واحد فقط هو 'docker run'.</value>
   </data>
   <data name="Starts without any configuration" xml:space="preserve">
     <value>يبدأ بدون أي إعداد</value>
@@ -769,13 +768,13 @@
     <value>قواعد التحقق الصارمة مع 0 تحذيرات في المشروع الافتراضي.</value>
   </data>
   <data name="Strongly Consistent Linting" xml:space="preserve">
-    <value>تصحيح صارم ومتزامن</value>
+    <value>فحص كود صارم ومتسق</value>
   </data>
   <data name="Supports JetBrains Rider for easy code style fixes." xml:space="preserve">
     <value>يدعم JetBrains Rider لتصحيح أنماط الكود بسهولة.</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
-    <value>يدعم كلًا من متغيرات البيئة والإعدادات المخزنة في قاعدة البيانات، مع إعطاء الأولوية التلقائية لمتغيرات البيئة لضمان التفادي السلس.</value>
+    <value>يدعم كلًا من متغيرات البيئة والإعدادات المخزنة في قاعدة البيانات، مع إعطاء الأولوية التلقائية لمتغيرات البيئة لتمكين التجاوزات السلسة.</value>
   </data>
   <data name="Task Runner" xml:space="preserve">
     <value>مُنَفِّذ المهام</value>
@@ -786,11 +785,11 @@
   <data name="The Philosophy" xml:space="preserve">
     <value>الفلسفة</value>
   </data>
-  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
+  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we've solved the hard parts so you don't have to." xml:space="preserve">
     <value>الأساس المؤسسي المتميز، المختبر في الميدان، لمنصة .NET المؤسسية. من المصادقة إلى الذكاء الاصطناعي، فقد حللنا الجزء الصعب حتى لا يتعين عليك ذلك.</value>
   </data>
-  <data name="The easiest way is Docker: a single &apos;docker run&apos; command is all you need. EventsRecorder is fully self-contained and works offline with SQLite by default. You can also install it directly on Ubuntu via the provided install script, or run it locally with the .NET 10 SDK." xml:space="preserve">
-    <value>أفضل طريقة هي استخدام Docker: كل ما تحتاجه هو أمر &apos;docker run&apos; واحد. يعتمد EventsRecorder على نفسه بالكامل ويعمل دون اتصال مع SQLite افتراضيًا. يمكنك أيضًا تثبيته مباشرة على Ubuntu عبر سكريبت التثبيت المقدم، أو تشغيله محليًا باستخدام .NET 10 SDK.</value>
+  <data name="The easiest way is Docker: a single 'docker run' command is all you need. EventsRecorder is fully self-contained and works offline with SQLite by default. You can also install it directly on Ubuntu via the provided install script, or run it locally with the .NET 10 SDK." xml:space="preserve">
+    <value>أفضل طريقة هي استخدام Docker: كل ما تحتاجه هو أمر 'docker run' واحد. يعتمد EventsRecorder على نفسه بالكامل ويعمل دون اتصال مع SQLite افتراضيًا. يمكنك أيضًا تثبيته مباشرة على Ubuntu عبر سكريبت التثبيت المقدم، أو تشغيله محليًا باستخدام .NET 10 SDK.</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
     <value>يتم تعديل شريط التنقل تلقائيًا بناءً على أدوار المستخدمين وأذوناتهم.</value>
@@ -816,7 +815,7 @@
   <data name="Track work sessions, meeting outcomes, task completions, or any recurring workplace activity with structured data fields." xml:space="preserve">
     <value>تتبع جلسات العمل، ونتائج الاجتماعات، وإكمال المهام، أو أي نشاط متكرر في مكان العمل باستخدام حقول بيانات منظمة.</value>
   </data>
-  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
+  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don't just share this code; we run our entire business on it." xml:space="preserve">
     <value>مُوثوق به من قبل تطبيقات إنتاجية بما في ذلك AnduinOS وStatHub وWarp. لا نشارك هذا الكود فقط؛ بل نُدير عملنا بالكامل عليه.</value>
   </data>
   <data name="Unified Env" xml:space="preserve">
@@ -841,7 +840,7 @@
     <value>شاهد الكود المصدري</value>
   </data>
   <data name="View on GitHub" xml:space="preserve">
-    <value>عرض على جيثب</value>
+    <value>عرض على GitHub</value>
   </data>
   <data name="Welcome" xml:space="preserve">
     <value>مرحباً بك</value>
@@ -862,10 +861,10 @@
     <value>ماذا يقول مطورونا</value>
   </data>
   <data name="Why choose Aiursoft Event Recorder?" xml:space="preserve">
-    <value>لماذا تختار قالب Aiursoft؟</value>
+    <value>لماذا تختار Aiursoft Event Recorder؟</value>
   </data>
   <data name="Why use the Aiursoft Event Recorder?" xml:space="preserve">
-    <value>لماذا تستخدم قالب Aiursoft؟</value>
+    <value>لماذا تستخدم Aiursoft Event Recorder؟</value>
   </data>
   <data name="Win/Lin/Mac" xml:space="preserve">
     <value>وين/لين/ماك</value>
@@ -874,10 +873,10 @@
     <value>العمل والإنتاجية</value>
   </data>
   <data name="Yes, Aiursoft Event Recorder is completely free and open-source under the MIT License. You can use it for personal and commercial projects without any cost." xml:space="preserve">
-    <value>نعم، قالب Aiursoft مجاني تمامًا ومفتوح المصدر تحت رخصة MIT. يمكنك استخدامه في المشاريع الشخصية والتجارية دون أي تكلفة.</value>
+    <value>نعم، Aiursoft Event Recorder مجاني تمامًا ومفتوح المصدر تحت رخصة MIT. يمكنك استخدامه في المشاريع الشخصية والتجارية دون أي تكلفة.</value>
   </data>
   <data name="Yes, EventsRecorder is completely free and open-source under the MIT License. You can use it for personal or commercial purposes at no cost and self-host it on your own infrastructure." xml:space="preserve">
-    <value>نعم، EventsRecorder مجاني تمامًا ومفتوح المصدر بموجب ترخيص MIT. يمكنك استخدامه للأغراض الشخصية أو التجارية دون أي تكلفة، واستضافته ذاتيًا على بنية التحتية الخاصة بك.</value>
+    <value>نعم، EventsRecorder مجاني تمامًا ومفتوح المصدر بموجب ترخيص MIT. يمكنك استخدامه للأغراض الشخصية أو التجارية دون أي تكلفة، واستضافته ذاتيًا على البنية التحتية الخاصة بك.</value>
   </data>
   <data name="Yes. EventsRecorder supports multiple users on a single instance. Each user has their own private event types and records. Administrators have additional oversight capabilities through the built-in RBAC system." xml:space="preserve">
     <value>نعم. يدعم EventsRecorder مستخدمين متعددين على مثيل واحد. يمتلك كل مستخدم أنواع أحداث وسجلات خاصة به. يتمتع المسؤولون بقدرات إشرافية إضافية من خلال نظام RBAC المدمج.</value>
@@ -885,10 +884,10 @@
   <data name="You can get community support via GitHub Discussions. Please visit our" xml:space="preserve">
     <value>يمكنك الحصول على دعم المجتمع عبر مناقشات GitHub. يرجى زيارة</value>
   </data>
-  <data name="You&apos;ll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
+  <data name="You'll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
     <value>ستحتاج إلى .NET 10 SDK و npm وبيئة التطوير المتكاملة المفضلة لديك، مثل Visual Studio أو JetBrains Rider. يمكنك العثور على دليل الإعداد الكامل في وثائقنا.</value>
   </data>
-  <data name="Your enterprise users don&apos;t need to register repeatedly." xml:space="preserve">
+  <data name="Your enterprise users don't need to register repeatedly." xml:space="preserve">
     <value>لا يحتاج مستخدمو المؤسسة إلى التسجيل بشكل متكرر.</value>
   </data>
   <data name="Yubikey &amp; TOTP" xml:space="preserve">
@@ -898,7 +897,7 @@
     <value>تكوين صفري (SQLite)</value>
   </data>
   <data name="Zero Configuration" xml:space="preserve">
-    <value>توصيل صفر</value>
+    <value>دون الحاجة إلى إعداد</value>
   </data>
   <data name="Zero Tolerance Lint" xml:space="preserve">
     <value>فحص صارم بدون تسامح</value>
@@ -912,5 +911,4 @@
   <data name="is Free Software" xml:space="preserve">
     <value>هو برنامج مجاني</value>
   </data>
-
 </root>

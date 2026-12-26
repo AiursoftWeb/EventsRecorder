@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="Actions" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Actions" xml:space="preserve">
     <value>Hành động</value>
   </data>
   <data name="Add Field" xml:space="preserve">
@@ -34,7 +33,7 @@
     <value>Trở lại</value>
   </data>
   <data name="Contains True" xml:space="preserve">
-    <value>Chứa True</value>
+    <value>Chứa Đúng</value>
   </data>
   <data name="Created" xml:space="preserve">
     <value>Đã tạo</value>
@@ -61,10 +60,10 @@
     <value>Lọc Xu hướng</value>
   </data>
   <data name="Fri" xml:space="preserve">
-    <value>Fri</value>
+    <value>T6</value>
   </data>
   <data name="Mon" xml:space="preserve">
-    <value>Th</value>
+    <value>T2</value>
   </data>
   <data name="Name" xml:space="preserve">
     <value>Tên</value>
@@ -82,7 +81,7 @@
     <value>Xu hướng số liệu</value>
   </data>
   <data name="Occurrence" xml:space="preserve">
-    <value>thời gian</value>
+    <value>lần</value>
   </data>
   <data name="Occurrences" xml:space="preserve">
     <value>lần</value>
@@ -118,13 +117,13 @@
     <value>CN</value>
   </data>
   <data name="Thu" xml:space="preserve">
-    <value>Thứ Năm</value>
+    <value>T5</value>
   </data>
   <data name="Time" xml:space="preserve">
     <value>Thời gian</value>
   </data>
   <data name="Tue" xml:space="preserve">
-    <value>Thứ Ba</value>
+    <value>T3</value>
   </data>
   <data name="Type" xml:space="preserve">
     <value>Kiểu</value>
@@ -136,7 +135,6 @@
     <value>Xem tất cả hồ sơ</value>
   </data>
   <data name="Wed" xml:space="preserve">
-    <value>Tứ</value>
+    <value>T4</value>
   </data>
-
 </root>

@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="Actions" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Actions" xml:space="preserve">
     <value>Działania</value>
   </data>
   <data name="Background Jobs" xml:space="preserve">
@@ -49,10 +48,10 @@
     <value>Monitoruj i zarządzaj kolejkami zadań w tle oraz ich stanem wykonywania.</value>
   </data>
   <data name="Monitor and manage background job queues. Trigger any registered job manually or let the scheduler run it automatically." xml:space="preserve">
-    <value>Monitoruj i zarządzaj kolejkami zadań w tle. Uruchamiaj dowolne zarejestrowane zadanie ręcznie lub pozwól harmonogramowi uruchomić je automatycznie.</value>
+    <value>Monitoruj i zarządzaj kolejkami zadań w tle. Uruchamiaj dowolne zarejestrowane zadanie ręcznie lub pozwól harmonogramowi uruchamiać je automatycznie.</value>
   </data>
   <data name="Never executed" xml:space="preserve">
-    <value>Nigdy nie uruchomiono</value>
+    <value>Nigdy nie wykonano</value>
   </data>
   <data name="New Job A" xml:space="preserve">
     <value>Nowe Zadanie A</value>
@@ -67,7 +66,7 @@
     <value>Brak zadań</value>
   </data>
   <data name="No jobs have run in the last hour." xml:space="preserve">
-    <value>Brak uruchomionych zadań w ciągu ostatniej godziny.</value>
+    <value>Brak zrealizowanych zadań w ciągu ostatniej godziny.</value>
   </data>
   <data name="Pending" xml:space="preserve">
     <value>Oczekujące</value>
@@ -100,7 +99,6 @@
     <value>Uruchom teraz</value>
   </data>
   <data name="last hour" xml:space="preserve">
-    <value>ostatniej godziny</value>
+    <value>ostatnia godzina</value>
   </data>
-
 </root>

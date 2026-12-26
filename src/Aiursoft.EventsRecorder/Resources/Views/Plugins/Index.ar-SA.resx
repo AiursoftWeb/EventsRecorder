@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="30-Day Average" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="30-Day Average" xml:space="preserve">
     <value>متوسط 30 يومًا</value>
   </data>
   <data name="30-Day Avg" xml:space="preserve">
@@ -52,10 +51,10 @@
     <value>متوسط النوم</value>
   </data>
   <data name="Average calories per day over the past 42 days." xml:space="preserve">
-    <value>متوسط السعرات الحرارية لكل جلسة خلال الـ 42 يومًا الماضية.</value>
+    <value>متوسط السعرات الحرارية يوميًا خلال الـ 42 يومًا الماضية.</value>
   </data>
   <data name="Average calories per day over the past 7 days." xml:space="preserve">
-    <value>متوسط السعرات الحرارية لكل جلسة خلال الأيام السبعة الماضية.</value>
+    <value>متوسط السعرات الحرارية يوميًا خلال الأيام السبعة الماضية.</value>
   </data>
   <data name="Average weight over the past 30 days." xml:space="preserve">
     <value>متوسط الوزن خلال آخر 30 يومًا.</value>
@@ -64,7 +63,7 @@
     <value>متوسط الوزن خلال الأيام السبعة الماضية.</value>
   </data>
   <data name="Computes Fitness (42-day load), Fatigue (7-day load), and Form using the CTL/ATL training-load model. Supports multiple sources." xml:space="preserve">
-    <value>تحسب اللياقة (حمولة 42 يومًا)، والتعب (حمولة 7 أيام)، والشكل باستخدام نموذج حمل التدريب CTL/ATL. يدعم مصادر متعددة.</value>
+    <value>يحسب اللياقة (حمل 42 يومًا)، والإرهاق (حمل 7 أيام)، والجاهزية باستخدام نموذج حمل التدريب CTL/ATL. يدعم مصادر متعددة.</value>
   </data>
   <data name="Configure" xml:space="preserve">
     <value>تكوين</value>
@@ -103,7 +102,7 @@
     <value>اللياقة ناقص التعب. موجب = نشيط؛ سالب = متعب.</value>
   </data>
   <data name="Form (CTL − ATL)" xml:space="preserve">
-    <value>الشكل (CTL − ATL)</value>
+    <value>الجاهزية (CTL − ATL)</value>
   </data>
   <data name="Habit Streak" xml:space="preserve">
     <value>سلسلة العادات</value>
@@ -118,7 +117,7 @@
     <value>أطول سلسلة متتالية</value>
   </data>
   <data name="Mood EMA" xml:space="preserve">
-    <value>متوسط الحركة الأسري للمزاج</value>
+    <value>المتوسط المتحرك الأسي للمزاج</value>
   </data>
   <data name="Mood Tracker" xml:space="preserve">
     <value>متتبع المزاج</value>
@@ -163,10 +162,10 @@
     <value>استقرار النوم</value>
   </data>
   <data name="Standard deviation over the past 30 days. Lower = more stable." xml:space="preserve">
-    <value>الانحراف المعياري خلال الـ 30 يوماً الماضية. كلما انخفض، زادت الاستقرار.</value>
+    <value>الانحراف المعياري خلال الـ 30 يومًا الماضية. كلما انخفض، زاد الاستقرار.</value>
   </data>
   <data name="Tracks body weight with moving averages and a weekly trend direction computed via linear regression over the past 30 days." xml:space="preserve">
-    <value>يتبع وزن الجسم باستخدام المتوسطات المتحركة واتجاه الاتجاه الأسبوعي المحسوب عبر الانحدار الخطي خلال الـ 30 يومًا الماضية.</value>
+    <value>يتتبع وزن الجسم باستخدام المتوسطات المتحركة واتجاه التغير الأسبوعي المحسوب عبر الانحدار الخطي خلال الـ 30 يومًا الماضية.</value>
   </data>
   <data name="Tracks mood trends with an exponential moving average (α=0.2), 7/30-day averages, and 30-day volatility (standard deviation)." xml:space="preserve">
     <value>يتتبع اتجاهات المزاج باستخدام متوسط متحرك أسي (α=0.2)، ومتوسطات لمدة 7/30 يومًا، وتقلب لمدة 30 يومًا (الانحراف المعياري).</value>
@@ -186,5 +185,4 @@
   <data name="Your average daily sleep duration over the past 30 days." xml:space="preserve">
     <value>متوسط مدة نومك اليومي خلال الـ 30 يومًا الماضية.</value>
   </data>
-
 </root>
