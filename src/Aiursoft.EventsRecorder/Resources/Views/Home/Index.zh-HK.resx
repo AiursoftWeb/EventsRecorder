@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
     <value>「Fire-and-forget」支援長時間執行的任務（例如電郵或AI），並配備用於佇列管理、平行處理及取消的GUI。</value>
   </data>
   <data name="1. Define an Event Type" xml:space="preserve">
@@ -31,19 +30,19 @@
     <value>3. 記錄每次發生</value>
   </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
-    <value>內建嘅角色存取控制（RBAC）系統，用於精細嘅權限管理。</value>
+    <value>內置基於角色的存取控制（RBAC）系統，用於精細的權限管理。</value>
   </data>
   <data name="A complete solution for user authentication and profile management right out of the box." xml:space="preserve">
-    <value>一個完整嘅用戶驗證同檔案管理解決方案，開箱即用。</value>
+    <value>一套完整的用戶驗證及個人檔案管理解決方案，開箱即用。</value>
   </data>
   <data name="A complete solution for user authentication and profile management." xml:space="preserve">
     <value>一個完整的用戶身分驗證和個人資料管理解決方案。</value>
   </data>
   <data name="A fully responsive layout that looks great on both desktop and mobile devices." xml:space="preserve">
-    <value>完全響應式佈局，喺桌面同流動裝置上都睇落好靚。</value>
+    <value>完全響應式佈局，在桌面及流動裝置上均呈現出色效果。</value>
   </data>
   <data name="A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
-    <value>一個現代化、功能豐富且高度可擴展嘅基礎，為您嘅下一個網頁應用程式提供強大支援。</value>
+    <value>一個現代化、功能豐富且高度可擴展的基礎，為您的下一個網頁應用程式提供強大支援。</value>
   </data>
   <data name="AI Driven Translation" xml:space="preserve">
     <value>AI 驅動翻譯</value>
@@ -55,13 +54,13 @@
     <value>人工智能驅動翻譯</value>
   </data>
   <data name="Achieve more with Aiursoft Event Recorder" xml:space="preserve">
-    <value>使用 Aiursoft 模板成就更多</value>
+    <value>使用 Aiursoft Event Recorder 成就更多</value>
   </data>
-  <data name="Add free-form notes to any event record for additional context that doesn&apos;t fit neatly into structured fields." xml:space="preserve">
+  <data name="Add free-form notes to any event record for additional context that doesn't fit neatly into structured fields." xml:space="preserve">
     <value>為任何事件記錄添加自由格式的註記，以提供無法適當地放入結構化欄位的額外背景資訊。</value>
   </data>
   <data name="Add the data fields that matter for this event — Distance, Duration, Medication Name, Dosage — choosing the field type and whether each is required." xml:space="preserve">
-    <value>新增此事件所需的数据字段 — 距离、时长、药物名称、剂量 — 并选择字段类型及指定每个字段是否为必填。</value>
+    <value>新增此事件所需的資料欄位 — 距離、時長、藥物名稱、劑量 — 並選擇欄位類型及指定每個欄位是否為必填。</value>
   </data>
   <data name="Admin Settings" xml:space="preserve">
     <value>管理員設定</value>
@@ -70,18 +69,18 @@
     <value>內置管理網站</value>
   </data>
   <data name="Administrators can manage global settings through the dashboard, with environment variable overrides for production deployments." xml:space="preserve">
-    <value>管理員可透過儀表板管理全局設置，並在生產部署中使用環境變量覆蓋。</value>
+    <value>管理員可透過儀表板管理全域設定，並在生產部署中使用環境變數覆蓋。</value>
   </data>
   <data name="Aiursoft Event Recorder" xml:space="preserve">
     <value>Aiursoft Event Recorder</value>
   </data>
-  <data name="Aiursoft Event Recorder is our definitive choice for enterprise projects! It&apos;s built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
-    <value>Aiursoft Event Recorder 係我哋企業項目嘅不二之選！佢專為開發者打造，輕量之餘功能強大。我哋可以跳過所有驗證同用戶管理嘅樣板代碼。</value>
+  <data name="Aiursoft Event Recorder is our definitive choice for enterprise projects! It's built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
+    <value>Aiursoft Event Recorder 是我們企業項目的不二之選！它專為開發者打造，輕量且功能強大，讓我們省去所有驗證與用戶管理的樣板程式碼。</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>所有依賴項都會自動註冊，並可隨時透過構造函數注入使用。</value>
   </data>
-  <data name="An Event Type is a template for a category of events you want to track. For example, &apos;Morning Run&apos; or &apos;Medicine Intake&apos;. Each Event Type can have custom fields so you always capture exactly the data you need." xml:space="preserve">
+  <data name="An Event Type is a template for a category of events you want to track. For example, 'Morning Run' or 'Medicine Intake'. Each Event Type can have custom fields so you always capture exactly the data you need." xml:space="preserve">
     <value>事件類型是用於追蹤您想要記錄的事件類別的範本。例如，「晨跑」或「服藥」。每個事件類型均可設定自訂欄位，確保您能精確捕捉所需資料。</value>
   </data>
   <data name="Anduin" xml:space="preserve">
@@ -97,7 +96,7 @@
     <value>人工智能翻譯</value>
   </data>
   <data name="Attach custom fields of various types to each event type — text, numbers, booleans, and more — with configurable order and required constraints." xml:space="preserve">
-    <value>為每個事件類型附加各種類型的自訂字段 — 文本、數字、布林值等 — 並可配置順序與必填約束。</value>
+    <value>為每個事件類型附加各種類型的自訂欄位 — 文字、數字、布林值等 — 並可設定順序與必填約束。</value>
   </data>
   <data name="Authentik &amp; Okta" xml:space="preserve">
     <value>Authentik &amp; Okta</value>
@@ -127,7 +126,7 @@
     <value>自動 UTC/本地時間轉換</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages for global reach." xml:space="preserve">
-    <value>自動化、人工智能驅動嘅翻譯，支援 28 種語言，助您拓展全球市場。</value>
+    <value>自動化、人工智能驅動的翻譯，支援 28 種語言，助您拓展全球市場。</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages." xml:space="preserve">
     <value>自動，AI驅動的28種語言翻譯。</value>
@@ -136,7 +135,7 @@
     <value>自動部署至 Docker Swarm 或 Kubernetes 集群。</value>
   </data>
   <data name="Automatically sync OpenID roles. Unified Rule management." xml:space="preserve">
-    <value>自動同步 OpenID 權限。統一規則管理。</value>
+    <value>自動同步 OpenID 角色。統一規則管理。</value>
   </data>
   <data name="Background Job Processing" xml:space="preserve">
     <value>背景工作處理</value>
@@ -151,7 +150,7 @@
     <value>瀏覽、搜尋及篩選您的事件記錄，以識別模式、回顧過往活動，並從長期數據中獲取洞察。</value>
   </data>
   <data name="Build once, run anywhere. Fully containerized architecture." xml:space="preserve">
-    <value>一次建構，随处執行。完全容器化架構。</value>
+    <value>一次建構，隨處執行。完全容器化架構。</value>
   </data>
   <data name="Build your next big thing," xml:space="preserve">
     <value>打造你的下一個大項目，</value>
@@ -219,7 +218,7 @@
   <data name="Coverage Report" xml:space="preserve">
     <value>覆蓋率報告</value>
   </data>
-  <data name="Create a named event type such as &apos;Morning Run&apos;, &apos;Medicine Intake&apos;, or &apos;Work Session&apos;. Add a description so everyone knows what it tracks." xml:space="preserve">
+  <data name="Create a named event type such as 'Morning Run', 'Medicine Intake', or 'Work Session'. Add a description so everyone knows what it tracks." xml:space="preserve">
     <value>建立一個命名事件類型，例如「晨跑」、「服藥」或「工作時段」。添加描述，讓每個人了解其追蹤內容。</value>
   </data>
   <data name="Cross Platform" xml:space="preserve">
@@ -247,7 +246,7 @@
     <value>第一天就準備就緒</value>
   </data>
   <data name="Deep integration testing with Authentik. Compatible with Okta." xml:space="preserve">
-    <value>深度整合測試與 Authentik。相容 Okta。</value>
+    <value>與 Authentik 進行深度整合測試。相容 Okta。</value>
   </data>
   <data name="Deep integration with DotLang AI" xml:space="preserve">
     <value>與 DotLang AI 深度整合</value>
@@ -273,8 +272,8 @@
   <data name="DevOps Native" xml:space="preserve">
     <value>DevOps 原生</value>
   </data>
-  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
-    <value>以 UTC 為主開發，系統會自動將日期轉換並顯示為用戶的本地時間區。</value>
+  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone." xml:space="preserve">
+    <value>全程以 UTC 開發，系統會自動將日期轉換並顯示為用戶的本地時區。</value>
   </data>
   <data name="Developer Experience" xml:space="preserve">
     <value>開發者體驗</value>
@@ -283,7 +282,7 @@
     <value>討論頁面</value>
   </data>
   <data name="Docker Native" xml:space="preserve">
-    <value>Docker Native</value>
+    <value>Docker 原生</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>已容器化以便部署</value>
@@ -295,7 +294,7 @@
     <value>動態導航欄</value>
   </data>
   <data name="Each time the event happens, create a record. Fill in the field values, optionally add notes, and the timestamp is captured automatically." xml:space="preserve">
-    <value>每次發生此事件，請建立記錄。填入欄位數值，可選地添加備註，時間戳將自動捕捉。</value>
+    <value>每次發生此事件，請建立記錄。填入欄位數值，並可視需要添加備註，系統將自動記錄時間戳記。</value>
   </data>
   <data name="Each user manages their own isolated event types and records. Built-in RBAC ensures administrators can oversee all activity." xml:space="preserve">
     <value>每位用戶管理其各自隔離的事件類型和記錄。內建的 RBAC 確保管理員能監察所有活動。</value>
@@ -304,7 +303,7 @@
     <value>輕鬆切換至不同的資料庫提供者，包括 SQLite、MySQL、SQL Server，以及用於測試的記憶體資料庫。</value>
   </data>
   <data name="Easily switch between providers like SQLite, MySQL, SQL Server, and an in-memory database for testing." xml:space="preserve">
-    <value>輕鬆切換不同供應商，例如 SQLite、MySQL、SQL Server 同記憶體數據庫，方便測試。</value>
+    <value>輕鬆切換不同供應商，例如 SQLite、MySQL、SQL Server 及用於測試的記憶體資料庫。</value>
   </data>
   <data name="Effortlessly write integration tests using in-memory databases, temporary file systems, built-in mocking, and real-world HTTP request simulation." xml:space="preserve">
     <value>輕鬆撰寫整合測試，使用記憶體資料庫、暫存檔案系統、內建模擬及真實世界的 HTTP 請求模擬。</value>
@@ -316,7 +315,7 @@
     <value>強制質量閘門</value>
   </data>
   <data name="Enterprise C#" xml:space="preserve">
-    <value>Enterprise C#</value>
+    <value>企業級 C#</value>
   </data>
   <data name="Enterprise Features" xml:space="preserve">
     <value>企業功能</value>
@@ -334,10 +333,10 @@
     <value>EventsRecorder</value>
   </data>
   <data name="EventsRecorder is a structured event recording and tracking system that allows users to define custom event types and log every occurrence with structured data." xml:space="preserve">
-    <value>這是一個模板項目，我們由此展開探索之旅...</value>
+    <value>EventsRecorder 是一個結構化的事件記錄與追蹤系統，讓用戶可定義自訂事件類型，並以結構化資料記錄每次發生。</value>
   </data>
   <data name="EventsRecorder is a structured event recording and tracking system." xml:space="preserve">
-    <value>這是一個模板項目</value>
+    <value>EventsRecorder 是一個結構化的事件記錄與追蹤系統。</value>
   </data>
   <data name="EventsRecorder is schema-flexible. If you have a recurring event you want to capture in a structured way, it fits right in." xml:space="preserve">
     <value>EventsRecorder 採用靈活的資料結構。如果您希望以結構化的方式記錄重複性事件，它將完美契合您的需求。</value>
@@ -364,7 +363,7 @@
     <value>內置檔案管理系統，具備自動頭像壓縮功能。</value>
   </data>
   <data name="Fields are validated on both client and server sides, ensuring your data is clean and consistent across all records." xml:space="preserve">
-    <value>欄位會在客戶端和服務器端進行驗證，確保您的數據在所有記錄中保持清潔和一致。</value>
+    <value>欄位會在客戶端及伺服器端進行驗證，確保您的資料在所有記錄中保持整潔和一致。</value>
   </data>
   <data name="File Mgmt &amp; Optimization" xml:space="preserve">
     <value>檔案管理與優化</value>
@@ -379,7 +378,7 @@
     <value>彈性欄位定義</value>
   </data>
   <data name="Founder &amp; Architect at Aiursoft" xml:space="preserve">
-    <value>創辦人兼建築師，Aiursoft</value>
+    <value>Aiursoft 創辦人兼架構師</value>
   </data>
   <data name="Framework vs. Solution" xml:space="preserve">
     <value>框架與解決方案</value>
@@ -400,13 +399,13 @@
     <value>從個人健康習慣到團隊工作流程檢查點，EventsRecorder 可適應您隨時間推移想要捕捉的任何結構化數據。</value>
   </data>
   <data name="From the Architect" xml:space="preserve">
-    <value>來自建築師</value>
+    <value>來自架構師</value>
   </data>
   <data name="Full RBAC" xml:space="preserve">
     <value>完整 RBAC</value>
   </data>
   <data name="Full Stack Open Source" xml:space="preserve">
-    <value>全棧開源</value>
+    <value>全端開源</value>
   </data>
   <data name="Full stack open source. Completely free software, no paid features. Built entirely on open standards." xml:space="preserve">
     <value>全棧開源。完全免費軟件，無付費功能。完全基於開放標準打造。</value>
@@ -436,7 +435,7 @@
     <value>全球規模</value>
   </data>
   <data name="Go global without extra effort." xml:space="preserve">
-    <value>全球拓展，無需額外努力</value>
+    <value>全球拓展，無需額外努力。</value>
   </data>
   <data name="Go to dashboard" xml:space="preserve">
     <value>前往控制台</value>
@@ -445,7 +444,7 @@
     <value>處理重複執行的工作，例如清理和同步，並提供全面的GUI以監控執行歷史和記錄。</value>
   </data>
   <data name="Hands-on tutorials suitable for computer science interns." xml:space="preserve">
-    <value>實用教程，適合電腦科學實習生</value>
+    <value>實用教程，適合電腦科學實習生。</value>
   </data>
   <data name="Handwritten based on Policies" xml:space="preserve">
     <value>基於策略手寫</value>
@@ -457,10 +456,10 @@
     <value>你好世界！</value>
   </data>
   <data name="Here are some of the answers you might be looking for." xml:space="preserve">
-    <value>以下係一啲你可能想搵嘅答案。</value>
+    <value>以下是一些您可能正在尋找的答案。</value>
   </data>
-  <data name="Here&apos;s what developers from our community have to say." xml:space="preserve">
-    <value>等我哋社群嘅開發者同你分享下。</value>
+  <data name="Here's what developers from our community have to say." xml:space="preserve">
+    <value>以下是我們社群開發者的評價。</value>
   </data>
   <data name="High Quality" xml:space="preserve">
     <value>高質素</value>
@@ -483,7 +482,7 @@
   <data name="How do I deploy my application?" xml:space="preserve">
     <value>我如何部署我的應用程式？</value>
   </data>
-  <data name="I built Aiursoft Event Recorder because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a template; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
+  <data name="I built Aiursoft Event Recorder because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn't just a template; it's the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
     <value>我開發 Aiursoft Event Recorder 是因為厭倦了為每一個新的企業項目重複設置相同的 Auth、Log 和 CI/CD 管道。這不僅僅是一個模板；它是多年高併發生產環境中總結的最佳實踐的結晶。它讓我的團隊可以跳過枯燥的設置，直接進入業務邏輯的開發。</value>
   </data>
   <data name="IDE Support" xml:space="preserve">
@@ -496,7 +495,7 @@
     <value>包含教學指南</value>
   </data>
   <data name="Includes extensive documentation and practical examples to get you started quickly." xml:space="preserve">
-    <value>包含豐富嘅文檔同實用例子，讓你快速上手。</value>
+    <value>包含豐富的說明文件及實用範例，助您快速上手。</value>
   </data>
   <data name="Integrated File Management" xml:space="preserve">
     <value>整合式檔案管理</value>
@@ -511,13 +510,13 @@
     <value>EventsRecorder 是否免費使用？</value>
   </data>
   <data name="Is it free to use Aiursoft Event Recorder?" xml:space="preserve">
-    <value>使用 Aiursoft Event Recorder 係咪免費㗎？</value>
+    <value>使用 Aiursoft Event Recorder 是否免費？</value>
   </data>
   <data name="Join Discussions" xml:space="preserve">
     <value>參與討論</value>
   </data>
   <data name="Join our community and start building today!" xml:space="preserve">
-    <value>加入我哋嘅社群，立即開始構建！</value>
+    <value>加入我們的社群，立即開始建構！</value>
   </data>
   <data name="Join our growing community of developers building the next generation of web applications." xml:space="preserve">
     <value>加入我們不斷壯大的開發者社區，共同打造下一代網絡應用程式。</value>
@@ -726,11 +725,11 @@
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>智能設定覆蓋</value>
   </data>
-  <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
+  <data name="Smart dark mode that adapts to the user's system settings." xml:space="preserve">
     <value>智能深色模式會根據用戶的系統設定自動調整。</value>
   </data>
-  <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
-    <value>智能深色模式，會自動適應使用者嘅系統設定。</value>
+  <data name="Smart dark mode that automatically adapts to the user's system settings." xml:space="preserve">
+    <value>智能深色模式，會自動適應使用者的系統設定。</value>
   </data>
   <data name="Standard OpenID" xml:space="preserve">
     <value>標準 OpenID</value>
@@ -739,7 +738,7 @@
     <value>標準實作。無需重新編譯即可切換提供者。</value>
   </data>
   <data name="Start Shipping Value." xml:space="preserve">
-    <value>開始交付價值</value>
+    <value>開始交付價值。</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
     <value>開始新項目</value>
@@ -747,8 +746,8 @@
   <data name="Start recording your events today!" xml:space="preserve">
     <value>今日開始記錄您的活動！</value>
   </data>
-  <data name="Start with a single &apos;docker run&apos; command." xml:space="preserve">
-    <value>由一條 &apos;docker run&apos; 命令開始。</value>
+  <data name="Start with a single 'docker run' command." xml:space="preserve">
+    <value>由一條 'docker run' 命令開始。</value>
   </data>
   <data name="Starts without any configuration" xml:space="preserve">
     <value>無需任何配置即可啟動</value>
@@ -763,7 +762,7 @@
     <value>嚴格單元測試</value>
   </data>
   <data name="Strict linting rules and zero warnings by default." xml:space="preserve">
-    <value>嚴格的程式碼檢查規則及預設零警告</value>
+    <value>嚴格的程式碼檢查規則及預設零警告。</value>
   </data>
   <data name="Strict linting rules with 0 warnings in the default project." xml:space="preserve">
     <value>嚴格的程式碼檢查規則，預設專案中無警告。</value>
@@ -786,14 +785,14 @@
   <data name="The Philosophy" xml:space="preserve">
     <value>理念</value>
   </data>
-  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
+  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we've solved the hard parts so you don't have to." xml:space="preserve">
     <value>最穩健、經過實戰考驗的 .NET 企業級基礎架構。從身份認證到人工智能，我們已解決所有難題，讓你無需再煩惱。</value>
   </data>
-  <data name="The easiest way is Docker: a single &apos;docker run&apos; command is all you need. EventsRecorder is fully self-contained and works offline with SQLite by default. You can also install it directly on Ubuntu via the provided install script, or run it locally with the .NET 10 SDK." xml:space="preserve">
-    <value>最簡單的方法是 Docker：只需一個 &apos;docker run&apos; 指令即可。EventsRecorder 完全獨立，預設使用 SQLite 離線運行。您也可透過提供的安裝腳本直接在 Ubuntu 上安裝，或使用 .NET 10 SDK 在本地運行。</value>
+  <data name="The easiest way is Docker: a single 'docker run' command is all you need. EventsRecorder is fully self-contained and works offline with SQLite by default. You can also install it directly on Ubuntu via the provided install script, or run it locally with the .NET 10 SDK." xml:space="preserve">
+    <value>最簡單的方法是 Docker：只需一個 'docker run' 指令即可。EventsRecorder 完全獨立，預設使用 SQLite 離線運行。您也可透過提供的安裝腳本直接在 Ubuntu 上安裝，或使用 .NET 10 SDK 在本地運行。</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
-    <value>導覽列會根據用戶角色同權限自動調整。</value>
+    <value>導覽列會根據用戶角色及權限自動調整。</value>
   </data>
   <data name="The template is built for easy deployment. It includes full Docker support, so you can containerize your app and run it anywhere. You can also deploy it directly to IIS, Azure App Service, or any server that supports ASP.NET Core." xml:space="preserve">
     <value>此模板專為簡易部署而設計。它包含完整的 Docker 支援，因此您可以將應用程式容器化並在任何地方運行。您亦可直接將其部署到 IIS、Azure App Service 或任何支援 ASP.NET Core 的伺服器上。</value>
@@ -814,9 +813,9 @@
     <value>追蹤車輛保養、家居維修、設備維護，或任何帶時間戳記錄的定期維護活動。</value>
   </data>
   <data name="Track work sessions, meeting outcomes, task completions, or any recurring workplace activity with structured data fields." xml:space="preserve">
-    <value>追蹤工作會話、會議結果、任務完成情況，或任何重複性的工作活動，並使用結構化數據字段。</value>
+    <value>追蹤工作時段、會議結果、任務完成情況，或任何重複性的工作活動，並使用結構化資料欄位。</value>
   </data>
-  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
+  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don't just share this code; we run our entire business on it." xml:space="preserve">
     <value>由包括 AnduinOS、StatHub 和 Warp 在內的生產級應用程式信賴。我們不僅分享這段程式碼；我們更將整個業務運作於其上。</value>
   </data>
   <data name="Unified Env" xml:space="preserve">
@@ -832,7 +831,7 @@
     <value>使用案例</value>
   </data>
   <data name="Use it as a foundation for your SaaS, a backend for your mobile app, a corporate website, or a personal blog. The possibilities are endless." xml:space="preserve">
-    <value>你可以將佢作為你 SaaS 嘅基礎、流動應用嘅後端、公司網站，或者個人網誌。可能性係無窮無盡嘅。</value>
+    <value>您可以將它作為 SaaS 應用的基礎、流動應用程式的後端、企業網站或個人網誌。可能性無窮無盡。</value>
   </data>
   <data name="Validation Built In" xml:space="preserve">
     <value>內建驗證</value>
@@ -850,7 +849,7 @@
     <value>EventsRecorder 能追蹤哪些項目？</value>
   </data>
   <data name="What do I need to get started?" xml:space="preserve">
-    <value>我需要準備啲咩先可以開始？</value>
+    <value>我需要準備什麼才能開始？</value>
   </data>
   <data name="What field types are supported?" xml:space="preserve">
     <value>支援哪些資料欄位類型？</value>
@@ -859,13 +858,13 @@
     <value>什麼是事件類型？</value>
   </data>
   <data name="What our developers say" xml:space="preserve">
-    <value>我哋嘅開發者點樣講</value>
+    <value>我們的開發者怎麼說</value>
   </data>
   <data name="Why choose Aiursoft Event Recorder?" xml:space="preserve">
     <value>為何選擇 Aiursoft Event Recorder？</value>
   </data>
   <data name="Why use the Aiursoft Event Recorder?" xml:space="preserve">
-    <value>點解要用 Aiursoft 模板？</value>
+    <value>為何使用 Aiursoft Event Recorder？</value>
   </data>
   <data name="Win/Lin/Mac" xml:space="preserve">
     <value>Win/Lin/Mac</value>
@@ -874,7 +873,7 @@
     <value>工作與生產力</value>
   </data>
   <data name="Yes, Aiursoft Event Recorder is completely free and open-source under the MIT License. You can use it for personal and commercial projects without any cost." xml:space="preserve">
-    <value>係嘅，Aiursoft Event Recorder 係完全免費同開源嘅，採用 MIT 許可證。你可以用喺個人同商業項目度，唔使畀任何費用。</value>
+    <value>是的，Aiursoft Event Recorder 採用 MIT 授權條款，完全免費且開源。您可以免費將其用於個人及商業項目。</value>
   </data>
   <data name="Yes, EventsRecorder is completely free and open-source under the MIT License. You can use it for personal or commercial purposes at no cost and self-host it on your own infrastructure." xml:space="preserve">
     <value>是的，EventsRecorder 完全免費及開源，採用 MIT 授權。您可免費用於個人或商業用途，並可自行在自有基礎設施上託管。</value>
@@ -885,10 +884,10 @@
   <data name="You can get community support via GitHub Discussions. Please visit our" xml:space="preserve">
     <value>你可以透過 GitHub Discussions 獲得社群支援。請瀏覽我們的</value>
   </data>
-  <data name="You&apos;ll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
-    <value>你需要安裝 .NET 10 SDK、npm 同你鍾意嘅 IDE，例如 Visual Studio 或者 JetBrains Rider。完整嘅設定指南可以喺我哋嘅說明文件度搵到。</value>
+  <data name="You'll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
+    <value>您需要安裝 .NET 10 SDK、npm 及您喜愛的 IDE，例如 Visual Studio 或 JetBrains Rider。完整的設定指南可在我們的說明文件中找到。</value>
   </data>
-  <data name="Your enterprise users don&apos;t need to register repeatedly." xml:space="preserve">
+  <data name="Your enterprise users don't need to register repeatedly." xml:space="preserve">
     <value>您的企業用戶無需重複註冊。</value>
   </data>
   <data name="Yubikey &amp; TOTP" xml:space="preserve">
@@ -912,5 +911,4 @@
   <data name="is Free Software" xml:space="preserve">
     <value>是自由軟件</value>
   </data>
-
 </root>

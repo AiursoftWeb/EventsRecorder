@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="Actions" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Actions" xml:space="preserve">
     <value>Actions</value>
   </data>
   <data name="Add Field" xml:space="preserve">
@@ -34,7 +33,7 @@
     <value>Retour</value>
   </data>
   <data name="Contains True" xml:space="preserve">
-    <value>Contient True</value>
+    <value>Contient Vrai</value>
   </data>
   <data name="Created" xml:space="preserve">
     <value>Créé</value>
@@ -49,7 +48,7 @@
     <value>Date de fin</value>
   </data>
   <data name="Event Occurrences" xml:space="preserve">
-    <value>Occurrences d&apos;événements</value>
+    <value>Occurrences d'événements</value>
   </data>
   <data name="Fields" xml:space="preserve">
     <value>Champs</value>
@@ -64,7 +63,7 @@
     <value>Ven</value>
   </data>
   <data name="Mon" xml:space="preserve">
-    <value>Mon</value>
+    <value>Lun</value>
   </data>
   <data name="Name" xml:space="preserve">
     <value>Nom</value>
@@ -82,7 +81,7 @@
     <value>Évolutions des nombres</value>
   </data>
   <data name="Occurrence" xml:space="preserve">
-    <value>temps</value>
+    <value>fois</value>
   </data>
   <data name="Occurrences" xml:space="preserve">
     <value>fois</value>
@@ -138,5 +137,4 @@
   <data name="Wed" xml:space="preserve">
     <value>Mer</value>
   </data>
-
 </root>

@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="1. Define an Event Type" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="1. Define an Event Type" xml:space="preserve">
     <value>1. Definirajte tip događaja</value>
   </data>
   <data name="2. Configure Custom Fields" xml:space="preserve">
@@ -27,7 +26,7 @@
   <data name="3. Log Every Occurrence" xml:space="preserve">
     <value>3. Zabilježite svaki slučaj</value>
   </data>
-  <data name="Add free-form notes to any event record for additional context that doesn&apos;t fit neatly into structured fields." xml:space="preserve">
+  <data name="Add free-form notes to any event record for additional context that doesn't fit neatly into structured fields." xml:space="preserve">
     <value>Dodajte bilješke slobodnog oblika bilo kojem zapisu događaja radi dodatnog konteksta koji se ne uklapa u strukturirana polja.</value>
   </data>
   <data name="Add the data fields that matter for this event — Distance, Duration, Medication Name, Dosage — choosing the field type and whether each is required." xml:space="preserve">
@@ -39,8 +38,8 @@
   <data name="Administrators can manage global settings through the dashboard, with environment variable overrides for production deployments." xml:space="preserve">
     <value>Administratori mogu upravljati globalnim postavkama putem nadzorne ploče, s izmjenama varijabli okruženja za produkcijska razmještavanja.</value>
   </data>
-  <data name="An Event Type is a template for a category of events you want to track. For example, &apos;Morning Run&apos; or &apos;Medicine Intake&apos;. Each Event Type can have custom fields so you always capture exactly the data you need." xml:space="preserve">
-    <value>Vrsta događaja predložak je za kategoriju događaja koje želite pratiti. Na primjer, &apos;Jutarnji trčanje&apos; ili &apos;Uzimanje lijekova&apos;. Svaka vrsta događaja može imati prilagođena polja kako biste uvijek zabilježili točno one podatke koje trebate.</value>
+  <data name="An Event Type is a template for a category of events you want to track. For example, 'Morning Run' or 'Medicine Intake'. Each Event Type can have custom fields so you always capture exactly the data you need." xml:space="preserve">
+    <value>Vrsta događaja predložak je za kategoriju događaja koje želite pratiti. Na primjer, 'Jutarnji trčanje' ili 'Uzimanje lijekova'. Svaka vrsta događaja može imati prilagođena polja kako biste uvijek zabilježili točno one podatke koje trebate.</value>
   </data>
   <data name="Anything Else" xml:space="preserve">
     <value>Sve ostalo</value>
@@ -63,14 +62,14 @@
   <data name="Core Features" xml:space="preserve">
     <value>Osnovne značajke</value>
   </data>
-  <data name="Create a named event type such as &apos;Morning Run&apos;, &apos;Medicine Intake&apos;, or &apos;Work Session&apos;. Add a description so everyone knows what it tracks." xml:space="preserve">
-    <value>Stvorite imenovanu vrstu događaja, na primjer &apos;Jutarnji trčanje&apos;, &apos;Uzimanje lijekova&apos; ili &apos;Radna sesija&apos;. Dodajte opis kako bi svi znali što se prati.</value>
+  <data name="Create a named event type such as 'Morning Run', 'Medicine Intake', or 'Work Session'. Add a description so everyone knows what it tracks." xml:space="preserve">
+    <value>Stvorite imenovanu vrstu događaja, na primjer 'Jutarnji trčanje', 'Uzimanje lijekova' ili 'Radna sesija'. Dodajte opis kako bi svi znali što se prati.</value>
   </data>
   <data name="Custom Event Types" xml:space="preserve">
     <value>Prilagodljive vrste događaja</value>
   </data>
   <data name="Default SQLite database, no configuration needed." xml:space="preserve">
-    <value>Zadana SQLite baza podataka, nije potrebna konfiguracija.</value>
+    <value>Zadana SQLite baza podataka, bez potrebe za konfiguracijom.</value>
   </data>
   <data name="Define your own event types with custom fields, then log every occurrence with structured data. Understand your habits, activities, and history at a glance." xml:space="preserve">
     <value>Definirajte vlastite tipove događaja s prilagođenim poljima, a zatim zabilježite svaki pojavnost strukturiranim podacima. Razumijte svoje navike, aktivnosti i povijest na prvi pogled.</value>
@@ -79,7 +78,7 @@
     <value>Definirajte vlastite vrste događaja s imenima i opisima prilagođenima vašim specifičnim potrebama praćenja.</value>
   </data>
   <data name="Dev &amp; Prod" xml:space="preserve">
-    <value>Razvoj i produkcija</value>
+    <value>Dev &amp; Prod</value>
   </data>
   <data name="Each time the event happens, create a record. Fill in the field values, optionally add notes, and the timestamp is captured automatically." xml:space="preserve">
     <value>Svaki put kada se događaj dogodi, kreirajte zapis. Popunite vrijednosti polja, po želji dodajte bilješke, a vremenska oznaka se bilježi automatski.</value>
@@ -103,7 +102,7 @@
     <value>Sve što vam je potrebno za praćenje strukturiranih događaja.</value>
   </data>
   <data name="FAQ" xml:space="preserve">
-    <value>ČPP</value>
+    <value>FAQ</value>
   </data>
   <data name="Fields are validated on both client and server sides, ensuring your data is clean and consistent across all records." xml:space="preserve">
     <value>Polja se provjeravaju na klijentskoj i poslužiteljskoj strani, čime se osigurava da su vaši podaci čisti i dosljedni u svim zapiskama.</value>
@@ -115,13 +114,13 @@
     <value>Besplatno</value>
   </data>
   <data name="Free Software" xml:space="preserve">
-    <value>Besplatni softver</value>
+    <value>Slobodni softver</value>
   </data>
   <data name="Free for Commercial Use" xml:space="preserve">
     <value>Besplatno za komercijalnu upotrebu</value>
   </data>
   <data name="Frequently asked questions" xml:space="preserve">
-    <value>Česta pitanja</value>
+    <value>Često postavljana pitanja</value>
   </data>
   <data name="From personal health habits to team workflow checkpoints, EventsRecorder adapts to any structured data you want to capture over time." xml:space="preserve">
     <value>Od osobnih zdravstvenih navika do točaka provjere timskih radnih tokova, EventsRecorder se prilagođava bilo kakvim strukturiranim podacima koje želite bilježiti s vremenom.</value>
@@ -130,10 +129,10 @@
     <value>Potpuni RBAC</value>
   </data>
   <data name="Full Stack Open Source" xml:space="preserve">
-    <value>Open Source cijeli stack</value>
+    <value>Full Stack open source</value>
   </data>
   <data name="Fully Offline" xml:space="preserve">
-    <value>U potpunosti offline</value>
+    <value>Potpuno offline</value>
   </data>
   <data name="Fully open source. No paid tiers, no vendor lock-in. Your data stays on your infrastructure." xml:space="preserve">
     <value>Potpuno otvorenog koda. Nema plaćenih razina, nema ovisnosti o dobavljaču. Vaši podaci ostaju na vašoj infrastrukturi.</value>
@@ -172,10 +171,10 @@
     <value>Evidirajte trčanje, vježbe, unos lijekova, sate spavanja ili mjerenja krvnog tlaka uz prilagodljiva polja za svaku metriku koja je vama važna.</value>
   </data>
   <data name="MIT Licence" xml:space="preserve">
-    <value>MIT licence</value>
+    <value>MIT licenca</value>
   </data>
   <data name="MIT License" xml:space="preserve">
-    <value>MIT License</value>
+    <value>MIT licenca</value>
   </data>
   <data name="Maintenance Logs" xml:space="preserve">
     <value>Dnevnik održavanja</value>
@@ -208,7 +207,7 @@
     <value>Zabilježite dnevne sesije čitanja, vježbanje jezika, satove učenja ili bilo koju naviku koju želite usvojiti — s vidljivim napretkom s vremenom.</value>
   </data>
   <data name="Runs without any internet connection required." xml:space="preserve">
-    <value>Radi bez potrebe za internetskom vezom.</value>
+    <value>Radi bez ikakve potrebe za internetskom vezom.</value>
   </data>
   <data name="Self Hosted" xml:space="preserve">
     <value>Samostalo hostano</value>
@@ -220,16 +219,16 @@
     <value>Prijavite se besplatno i počnite definirati svoje tipove događaja u nekoliko minuta.</value>
   </data>
   <data name="Single Container" xml:space="preserve">
-    <value>Jedini kontejner</value>
+    <value>Jedan kontejner</value>
   </data>
   <data name="Start recording your events today!" xml:space="preserve">
     <value>Počnite snimati svoje događaje danas!</value>
   </data>
-  <data name="Start with a single &apos;docker run&apos; command." xml:space="preserve">
-    <value>Pokrenite s jednim &apos;docker run&apos; naredbom.</value>
+  <data name="Start with a single 'docker run' command." xml:space="preserve">
+    <value>Pokrenite s jednom 'docker run' naredbom.</value>
   </data>
-  <data name="The easiest way is Docker: a single &apos;docker run&apos; command is all you need. EventsRecorder is fully self-contained and works offline with SQLite by default. You can also install it directly on Ubuntu via the provided install script, or run it locally with the .NET 10 SDK." xml:space="preserve">
-    <value>Najlakši način je Docker: potrebna vam je samo jedna &apos;docker run&apos; naredba. EventsRecorder je potpuno samostalan i radi offline s SQLite po zadanoj postavci. Možete ga i instalirati izravno na Ubuntu putem priloženog skripte za instalaciju ili pokrenuti lokalno pomoću .NET 10 SDK-a.</value>
+  <data name="The easiest way is Docker: a single 'docker run' command is all you need. EventsRecorder is fully self-contained and works offline with SQLite by default. You can also install it directly on Ubuntu via the provided install script, or run it locally with the .NET 10 SDK." xml:space="preserve">
+    <value>Najlakši način je Docker: potrebna vam je samo jedna 'docker run' naredba. EventsRecorder je potpuno samostalan i radi offline s SQLite po zadanoj postavci. Možete ga i instalirati izravno na Ubuntu putem priloženog skripte za instalaciju ili pokrenuti lokalno pomoću .NET 10 SDK-a.</value>
   </data>
   <data name="Three simple steps to structured event tracking." xml:space="preserve">
     <value>Tri jednostavna koraka do strukturiranog praćenja događaja.</value>
@@ -279,5 +278,4 @@
   <data name="is Free Software" xml:space="preserve">
     <value>je besplatni softver</value>
   </data>
-
 </root>

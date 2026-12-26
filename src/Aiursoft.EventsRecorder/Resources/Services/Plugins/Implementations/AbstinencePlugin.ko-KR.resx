@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="Abstinence Score" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Abstinence Score" xml:space="preserve">
     <value>금욕 점수</value>
   </data>
   <data name="Days Since Last Event" xml:space="preserve">
@@ -31,7 +30,7 @@
     <value>하루 +10 회복 (최대 100). 각 사건 발생 시 ÷2.</value>
   </data>
   <data name="Tracks self-control for any behavior you want to reduce. Score recovers +10/day (max 100) and halves on each event." xml:space="preserve">
-    <value>감당하고 싶은 행동을 위한 자기 통제력을 추적합니다. 점수는 하루에 +10 회복(최대 100)하며, 각 이벤트마다 절반으로 줄어듭니다.</value>
+    <value>줄이고 싶은 행동에 대한 자기 통제력을 추적합니다. 점수는 하루에 +10 회복(최대 100)하며, 각 이벤트마다 절반으로 줄어듭니다.</value>
   </data>
   <data name="Trigger Event Types" xml:space="preserve">
     <value>트리거 이벤트 유형</value>
@@ -39,5 +38,4 @@
   <data name="Which event types count as relapse events? (e.g. smoking, drinking, …)" xml:space="preserve">
     <value>재발로 간주되는 이벤트 유형은 무엇입니까? (예: 흡연, 음주, ...)</value>
   </data>
-
 </root>

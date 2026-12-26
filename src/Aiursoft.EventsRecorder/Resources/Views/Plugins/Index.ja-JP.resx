@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="30-Day Average" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="30-Day Average" xml:space="preserve">
     <value>30日平均</value>
   </data>
   <data name="30-Day Avg" xml:space="preserve">
@@ -52,10 +51,10 @@
     <value>平均睡眠時間</value>
   </data>
   <data name="Average calories per day over the past 42 days." xml:space="preserve">
-    <value>過去42日間のセッションあたりの平均カロリー</value>
+    <value>過去42日間の1日あたりの平均カロリー。</value>
   </data>
   <data name="Average calories per day over the past 7 days." xml:space="preserve">
-    <value>過去7日間のセッションあたりの平均カロリー</value>
+    <value>過去7日間の1日あたりの平均カロリー。</value>
   </data>
   <data name="Average weight over the past 30 days." xml:space="preserve">
     <value>過去30日間の平均体重</value>
@@ -76,7 +75,7 @@
     <value>設定済み</value>
   </data>
   <data name="Consecutive days with at least one record, up to today." xml:space="preserve">
-    <value>過去1日でも少なくとも1件の記録がある連続日数。</value>
+    <value>今日まで少なくとも1件の記録がある連続日数。</value>
   </data>
   <data name="Current Streak" xml:space="preserve">
     <value>現在のストリーク</value>
@@ -100,7 +99,7 @@
     <value>フィットネス（CTL）</value>
   </data>
   <data name="Fitness minus Fatigue. Positive = fresh; negative = fatigued." xml:space="preserve">
-    <value>フィットネスから疲労度を引いた値。正の数＝新鮮；負の数＝疲労</value>
+    <value>フィットネスから疲労を引いた値。正の値＝好調（フレッシュ）；負の値＝疲労</value>
   </data>
   <data name="Form (CTL − ATL)" xml:space="preserve">
     <value>フォーム (CTL − ATL)</value>
@@ -186,5 +185,4 @@
   <data name="Your average daily sleep duration over the past 30 days." xml:space="preserve">
     <value>過去30日間の1日あたりの平均睡眠時間</value>
   </data>
-
 </root>

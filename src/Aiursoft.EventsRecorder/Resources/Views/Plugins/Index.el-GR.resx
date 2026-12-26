@@ -1,24 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:element name="root" ns1:IsDataSet="true">
 
-<root>
-    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-        <xsd:element name="root" msdata:IsDataSet="true">
-
-        </xsd:element>
-    </xsd:schema>
-    <resheader name="resmimetype">
-        <value>text/microsoft-resx</value>
-    </resheader>
-    <resheader name="version">
-        <value>1.3</value>
-    </resheader>
-    <resheader name="reader">
-        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-    <resheader name="writer">
-        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-    </resheader>
-      <data name="30-Day Average" xml:space="preserve">
+        </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="30-Day Average" xml:space="preserve">
     <value>Μέσος όρος 30 ημερών</value>
   </data>
   <data name="30-Day Avg" xml:space="preserve">
@@ -52,10 +51,10 @@
     <value>Μέση Διάρκεια Ύπνου</value>
   </data>
   <data name="Average calories per day over the past 42 days." xml:space="preserve">
-    <value>Μέσος όρος θερμίδων ανά συνεδρία κατά τις τελευταίες 42 ημέρες.</value>
+    <value>Μέσος όρος θερμίδων ανά ημέρα κατά τις τελευταίες 42 ημέρες.</value>
   </data>
   <data name="Average calories per day over the past 7 days." xml:space="preserve">
-    <value>Μέσος όρος θερμίδων ανά συνεδρία τα τελευταία 7 ημέρες.</value>
+    <value>Μέσος όρος θερμίδων ανά ημέρα τις τελευταίες 7 ημέρες.</value>
   </data>
   <data name="Average weight over the past 30 days." xml:space="preserve">
     <value>Μέσο βάρος κατά τα τελευταία 30 ημέρες.</value>
@@ -64,7 +63,7 @@
     <value>Μέσο βάρος των τελευταίων 7 ημερών.</value>
   </data>
   <data name="Computes Fitness (42-day load), Fatigue (7-day load), and Form using the CTL/ATL training-load model. Supports multiple sources." xml:space="preserve">
-    <value>Υπολογίζει τη Φιτνές (φορτίο 42 ημερών), την Κόπωση (φορτίο 7 ημερών) και τη Μορφή χρησιμοποιώντας το μοντέλο φορτίου εκπαίδευσης CTL/ATL. Υποστηρίζει πολλαπλές πηγές.</value>
+    <value>Υπολογίζει τη Φυσική κατάσταση (φορτίο 42 ημερών), την Κόπωση (φορτίο 7 ημερών) και τη Φόρμα χρησιμοποιώντας το μοντέλο φορτίου προπόνησης CTL/ATL. Υποστηρίζει πολλαπλές πηγές.</value>
   </data>
   <data name="Configure" xml:space="preserve">
     <value>Ρύθμιση</value>
@@ -85,7 +84,7 @@
     <value>Ημέρες από την τελευταία εκδήλωση</value>
   </data>
   <data name="Days elapsed since the most recent recorded event." xml:space="preserve">
-    <value>Ημέρες που πέρασαν από την πιο πρόσφατη καταγεγραμμένη συμβάν.</value>
+    <value>Ημέρες που πέρασαν από το πιο πρόσφατο καταγεγραμμένο συμβάν.</value>
   </data>
   <data name="Exercise Analytics" xml:space="preserve">
     <value>Ανάλυση Άσκησης</value>
@@ -100,10 +99,10 @@
     <value>Αθλητική Κατάσταση (CTL)</value>
   </data>
   <data name="Fitness minus Fatigue. Positive = fresh; negative = fatigued." xml:space="preserve">
-    <value>Ασέβεια μείον Κόπωση. Θετικό = φρέσκο; αρνητικό = κοπιασμένο.</value>
+    <value>Φυσική κατάσταση μείον Κόπωση. Θετικό = ξεκούραστος· αρνητικό = κουρασμένος.</value>
   </data>
   <data name="Form (CTL − ATL)" xml:space="preserve">
-    <value>Μορφή (CTL − ATL)</value>
+    <value>Φόρμα (CTL − ATL)</value>
   </data>
   <data name="Habit Streak" xml:space="preserve">
     <value>Σειρά Συνηθειών</value>
@@ -124,13 +123,13 @@
     <value>Καταγραφέας Διάθεσης</value>
   </data>
   <data name="Mood Volatility" xml:space="preserve">
-    <value>Παιχνίδι Διάθεσης</value>
+    <value>Μεταβλητότητα Διάθεσης</value>
   </data>
   <data name="Most recent recorded weight." xml:space="preserve">
     <value>Τελευταία καταγεγραμμένη τιμή βάρους.</value>
   </data>
   <data name="My Plugins" xml:space="preserve">
-    <value>Τα Πλαγίν μου</value>
+    <value>Τα Πρόσθετά μου</value>
   </data>
   <data name="No metrics available." xml:space="preserve">
     <value>Δεν υπάρχουν διαθέσιμες μετρήσεις.</value>
@@ -172,19 +171,18 @@
     <value>Καταγράφει τάσεις της διάθεσης με εκθετικό κινούμενο μέσο (α=0,2), μέσους όρους 7/30 ημερών και 30ημερο όγκο διακύμανσης (τυπική απόκλιση).</value>
   </data>
   <data name="Tracks self-control for any behavior you want to reduce. Score recovers +10/day (max 100) and halves on each event." xml:space="preserve">
-    <value>Καταγράφει την αυτοσυγκέντρωση για οποιαδήποτε συμπεριφορά που επιθυμείτε να μειώσετε. Η βαθμολογία ανακτάται +10/ημέρα (μέγ 100) και υποδιπλασιάζεται σε κάθε γεγονός.</value>
+    <value>Παρακολουθεί την αυτοκυριαρχία για οποιαδήποτε συμπεριφορά επιθυμείτε να μειώσετε. Η βαθμολογία ανακάμπτει +10/ημέρα (μέγ. 100) και υποδιπλασιάζεται σε κάθε γεγονός.</value>
   </data>
   <data name="Tracks your daily habit streak, all-time longest streak, and 30-day completion rate. Any day with at least one record counts as a completed day." xml:space="preserve">
-    <value>Παρακολουθεί τη συνεχόμενη ημέρα συνήθειας, τη μακροβιότερη συνεχόμενη ημέρα και τον ποσοστό ολοκλήρωσης 30 ημερών. Κάθε ημέρα με τουλάχιστον ένα αρχείο μετράει ως ολοκληρωμένη.</value>
+    <value>Παρακολουθεί το καθημερινό σερί συνήθειας, το μεγαλύτερο σερί όλων των εποχών και το ποσοστό ολοκλήρωσης 30 ημερών. Κάθε ημέρα με τουλάχιστον μία εγγραφή μετράει ως ολοκληρωμένη.</value>
   </data>
   <data name="Weekly Trend" xml:space="preserve">
     <value>Εβδομαδιαία Τάση</value>
   </data>
   <data name="Weight Trend" xml:space="preserve">
-    <value>Τάξη Βάρους</value>
+    <value>Τάση Βάρους</value>
   </data>
   <data name="Your average daily sleep duration over the past 30 days." xml:space="preserve">
     <value>Η μέση ημερήσια διάρκεια ύπνου σας τους τελευταίους 30 ημέρες.</value>
   </data>
-
 </root>
