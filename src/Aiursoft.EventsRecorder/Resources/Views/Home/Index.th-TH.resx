@@ -1,24 +1,25 @@
-<?xml version='1.0' encoding='utf-8'?>
-<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
-  <xs:schema id="root">
-    <xs:element name="root" ns1:IsDataSet="true">
+<?xml version="1.0" encoding="utf-8"?>
 
-        </xs:element>
-  </xs:schema>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
-  <resheader name="version">
-    <value>1.3</value>
-  </resheader>
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>การสนับสนุนแบบ "Fire-and-forget" สำหรับงานที่ใช้เวลานาน (เช่น อีเมลหรือ AI) พร้อมด้วย GUI สำหรับการจัดการคิว การประมวลผลแบบขนาน และการยกเลิก</value>
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
+    <value>การสนับสนุนแบบ &quot;Fire-and-forget&quot; สำหรับงานที่ใช้เวลานาน (เช่น อีเมลหรือ AI) พร้อมด้วย GUI สำหรับการจัดการคิว การประมวลผลแบบขนาน และการยกเลิก</value>
   </data>
   <data name="1. Define an Event Type" xml:space="preserve">
     <value>1. กำหนดประเภทเหตุการณ์</value>
@@ -56,7 +57,7 @@
   <data name="Achieve more with Aiursoft Event Recorder" xml:space="preserve">
     <value>บรรลุผลได้มากขึ้นด้วย Aiursoft Event Recorder</value>
   </data>
-  <data name="Add free-form notes to any event record for additional context that doesn't fit neatly into structured fields." xml:space="preserve">
+  <data name="Add free-form notes to any event record for additional context that doesn&apos;t fit neatly into structured fields." xml:space="preserve">
     <value>เพิ่มบันทึกแบบอิสระลงในบันทึกเหตุการณ์ใดๆ เพื่อเพิ่มบริบทเพิ่มเติมที่ไม่สามารถใส่ลงในฟิลด์ที่มีโครงสร้างได้อย่างลงตัว</value>
   </data>
   <data name="Add the data fields that matter for this event — Distance, Duration, Medication Name, Dosage — choosing the field type and whether each is required." xml:space="preserve">
@@ -74,14 +75,14 @@
   <data name="Aiursoft Event Recorder" xml:space="preserve">
     <value>Aiursoft Event Recorder</value>
   </data>
-  <data name="Aiursoft Event Recorder is our definitive choice for enterprise projects! It's built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
+  <data name="Aiursoft Event Recorder is our definitive choice for enterprise projects! It&apos;s built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
     <value>Aiursoft Event Recorder คือตัวเลือกที่ดีที่สุดสำหรับโครงการระดับองค์กร! มันถูกสร้างขึ้นสำหรับนักพัฒนา มีน้ำหนักเบาแต่ทรงพลัง เราสามารถข้ามขั้นตอนพื้นฐานสำหรับการยืนยันตัวตนและการจัดการผู้ใช้ได้ทั้งหมด</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>การอ้างอิงทั้งหมดจะถูกลงทะเบียนโดยอัตโนมัติและพร้อมใช้งานเสมอผ่าน Constructor Injection</value>
   </data>
-  <data name="An Event Type is a template for a category of events you want to track. For example, 'Morning Run' or 'Medicine Intake'. Each Event Type can have custom fields so you always capture exactly the data you need." xml:space="preserve">
-    <value>ประเภทเหตุการณ์เป็นแม่แบบสำหรับหมวดหมู่ของเหตุการณ์ที่คุณต้องการติดตาม ตัวอย่างเช่น 'การวิ่งตอนเช้า' หรือ 'การทานยา' แต่ละประเภทเหตุการณ์สามารถมีฟิลด์ที่กำหนดเองได้ เพื่อให้คุณสามารถเก็บรวบรวมข้อมูลที่จำเป็นได้อย่างแม่นยำ</value>
+  <data name="An Event Type is a template for a category of events you want to track. For example, &apos;Morning Run&apos; or &apos;Medicine Intake&apos;. Each Event Type can have custom fields so you always capture exactly the data you need." xml:space="preserve">
+    <value>ประเภทเหตุการณ์เป็นแม่แบบสำหรับหมวดหมู่ของเหตุการณ์ที่คุณต้องการติดตาม ตัวอย่างเช่น &apos;การวิ่งตอนเช้า&apos; หรือ &apos;การทานยา&apos; แต่ละประเภทเหตุการณ์สามารถมีฟิลด์ที่กำหนดเองได้ เพื่อให้คุณสามารถเก็บรวบรวมข้อมูลที่จำเป็นได้อย่างแม่นยำ</value>
   </data>
   <data name="Anduin" xml:space="preserve">
     <value>Anduin</value>
@@ -218,8 +219,8 @@
   <data name="Coverage Report" xml:space="preserve">
     <value>รายงานการครอบคลุม</value>
   </data>
-  <data name="Create a named event type such as 'Morning Run', 'Medicine Intake', or 'Work Session'. Add a description so everyone knows what it tracks." xml:space="preserve">
-    <value>สร้างประเภทเหตุการณ์ที่มีชื่อ เช่น 'วิ่งตอนเช้า', 'การทานยา', หรือ 'ช่วงทำงาน' เพิ่มคำอธิบายเพื่อให้ทุกคนทราบว่ากำลังติดตามอะไร</value>
+  <data name="Create a named event type such as &apos;Morning Run&apos;, &apos;Medicine Intake&apos;, or &apos;Work Session&apos;. Add a description so everyone knows what it tracks." xml:space="preserve">
+    <value>สร้างประเภทเหตุการณ์ที่มีชื่อ เช่น &apos;วิ่งตอนเช้า&apos;, &apos;การทานยา&apos;, หรือ &apos;ช่วงทำงาน&apos; เพิ่มคำอธิบายเพื่อให้ทุกคนทราบว่ากำลังติดตามอะไร</value>
   </data>
   <data name="Cross Platform" xml:space="preserve">
     <value>ข้ามแพลตฟอร์ม</value>
@@ -272,7 +273,7 @@
   <data name="DevOps Native" xml:space="preserve">
     <value>รองรับ DevOps โดยธรรมชาติ</value>
   </data>
-  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user's local time zone." xml:space="preserve">
+  <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>พัฒนาเฉพาะในเวลา UTC ในขณะที่ระบบจะแปลงและแสดงวันที่โดยอัตโนมัติในเขตเวลาท้องถิ่นของผู้ใช้</value>
   </data>
   <data name="Developer Experience" xml:space="preserve">
@@ -458,7 +459,7 @@
   <data name="Here are some of the answers you might be looking for." xml:space="preserve">
     <value>นี่คือบางส่วนของคำตอบที่คุณอาจกำลังมองหา</value>
   </data>
-  <data name="Here's what developers from our community have to say." xml:space="preserve">
+  <data name="Here&apos;s what developers from our community have to say." xml:space="preserve">
     <value>นี่คือสิ่งที่นักพัฒนาจากชุมชนของเราพูดถึงเรา</value>
   </data>
   <data name="High Quality" xml:space="preserve">
@@ -482,7 +483,7 @@
   <data name="How do I deploy my application?" xml:space="preserve">
     <value>ฉันจะปรับใช้แอปพลิเคชันของฉันได้อย่างไร?</value>
   </data>
-  <data name="I built Aiursoft Event Recorder because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn't just a template; it's the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
+  <data name="I built Aiursoft Event Recorder because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a template; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
     <value>ฉันสร้าง Aiursoft Event Recorder เพราะรู้สึกเบื่อหน่ายกับการตั้งค่า pipelines ด้าน Auth, Log, และ CI/CD เดียวกันทุกครั้งสำหรับโครงการองค์กรใหม่ทุกโครงการ นี่ไม่ใช่แค่เทมเพลตเท่านั้น แต่เป็นหลักปฏิบัติที่ดีที่สุดที่ถูกถ่ายทอดมาจากประสบการณ์การใช้งานในสภาพแวดล้อมผลิตภัณฑ์ที่มีความหนาแน่นสูงหลายปี ช่วยให้ทีมของฉันสามารถข้ามขั้นตอนการตั้งค่าที่น่าเบื่อหน่ายและเริ่มทำงานกับตรรกะทางธุรกิจได้ทันที</value>
   </data>
   <data name="IDE Support" xml:space="preserve">
@@ -725,10 +726,10 @@
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>การแทนที่การตั้งค่าที่ชาญฉลาด</value>
   </data>
-  <data name="Smart dark mode that adapts to the user's system settings." xml:space="preserve">
+  <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
     <value>โหมดมืดอัจฉริยะที่ปรับตัวตามการตั้งค่าระบบของผู้ใช้</value>
   </data>
-  <data name="Smart dark mode that automatically adapts to the user's system settings." xml:space="preserve">
+  <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
     <value>โหมดมืดอัจฉริยะที่ปรับเปลี่ยนอัตโนมัติตามการตั้งค่าระบบของผู้ใช้</value>
   </data>
   <data name="Standard OpenID" xml:space="preserve">
@@ -746,8 +747,8 @@
   <data name="Start recording your events today!" xml:space="preserve">
     <value>เริ่มบันทึกเหตุการณ์ของคุณวันนี้!</value>
   </data>
-  <data name="Start with a single 'docker run' command." xml:space="preserve">
-    <value>เริ่มต้นด้วยคำสั่ง 'docker run' เพียงคำสั่งเดียว</value>
+  <data name="Start with a single &apos;docker run&apos; command." xml:space="preserve">
+    <value>เริ่มต้นด้วยคำสั่ง &apos;docker run&apos; เพียงคำสั่งเดียว</value>
   </data>
   <data name="Starts without any configuration" xml:space="preserve">
     <value>เริ่มใช้งานได้ทันทีโดยไม่ต้องตั้งค่าใดๆ</value>
@@ -785,11 +786,11 @@
   <data name="The Philosophy" xml:space="preserve">
     <value>ปรัชญา</value>
   </data>
-  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we've solved the hard parts so you don't have to." xml:space="preserve">
+  <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
     <value>รากฐาน .NET ระดับองค์กรที่สมบูรณ์แบบและผ่านการพิสูจน์จากการใช้งานจริงแล้ว ตั้งแต่การยืนยันตัวตน (Auth) ไปจนถึง AI เราได้แก้ปัญหาส่วนที่ยากไว้ให้แล้ว เพื่อให้คุณไม่ต้องทำเอง</value>
   </data>
-  <data name="The easiest way is Docker: a single 'docker run' command is all you need. EventsRecorder is fully self-contained and works offline with SQLite by default. You can also install it directly on Ubuntu via the provided install script, or run it locally with the .NET 10 SDK." xml:space="preserve">
-    <value>วิธีที่ง่ายที่สุดคือใช้ Docker: คุณเพียงแค่ต้องใช้คำสั่ง 'docker run' เดียว EventsRecorder เป็นระบบที่สมบูรณ์ในตัวและทำงานแบบออฟไลน์ด้วย SQLite โดยค่าเริ่มต้น คุณยังสามารถติดตั้งโดยตรงบน Ubuntu ผ่านสคริปต์ติดตั้งที่ให้มา หรือรันในเครื่องของคุณเองโดยใช้ .NET 10 SDK</value>
+  <data name="The easiest way is Docker: a single &apos;docker run&apos; command is all you need. EventsRecorder is fully self-contained and works offline with SQLite by default. You can also install it directly on Ubuntu via the provided install script, or run it locally with the .NET 10 SDK." xml:space="preserve">
+    <value>วิธีที่ง่ายที่สุดคือใช้ Docker: คุณเพียงแค่ต้องใช้คำสั่ง &apos;docker run&apos; เดียว EventsRecorder เป็นระบบที่สมบูรณ์ในตัวและทำงานแบบออฟไลน์ด้วย SQLite โดยค่าเริ่มต้น คุณยังสามารถติดตั้งโดยตรงบน Ubuntu ผ่านสคริปต์ติดตั้งที่ให้มา หรือรันในเครื่องของคุณเองโดยใช้ .NET 10 SDK</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
     <value>แถบนำทางจะปรับเปลี่ยนโดยอัตโนมัติตามบทบาทและสิทธิ์ของผู้ใช้</value>
@@ -815,7 +816,7 @@
   <data name="Track work sessions, meeting outcomes, task completions, or any recurring workplace activity with structured data fields." xml:space="preserve">
     <value>ติดตามช่วงเวลาการทำงาน ผลลัพธ์ของการประชุม ความคืบหน้าของงาน หรือกิจกรรมในที่ทำงานที่เกิดขึ้นซ้ำๆ ด้วยฟิลด์ข้อมูลที่มีโครงสร้าง</value>
   </data>
-  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don't just share this code; we run our entire business on it." xml:space="preserve">
+  <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
     <value>ได้รับความไว้วางใจจากแอปพลิเคชันระดับการใช้งานจริง รวมถึง AnduinOS, StatHub และ Warp เราไม่ได้แค่แบ่งปันโค้ดนี้ แต่เราใช้มันขับเคลื่อนธุรกิจทั้งหมดของเรา</value>
   </data>
   <data name="Unified Env" xml:space="preserve">
@@ -884,10 +885,10 @@
   <data name="You can get community support via GitHub Discussions. Please visit our" xml:space="preserve">
     <value>คุณสามารถรับการสนับสนุนจากชุมชนผ่าน GitHub Discussions กรุณาเยี่ยมชม</value>
   </data>
-  <data name="You'll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
+  <data name="You&apos;ll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
     <value>คุณจะต้องมี .NET 10 SDK, npm และ IDE ที่คุณชื่นชอบ เช่น Visual Studio หรือ JetBrains Rider คุณสามารถค้นหาแนวทางการติดตั้งแบบเต็มได้ในเอกสารประกอบของเรา</value>
   </data>
-  <data name="Your enterprise users don't need to register repeatedly." xml:space="preserve">
+  <data name="Your enterprise users don&apos;t need to register repeatedly." xml:space="preserve">
     <value>ผู้ใช้งานองค์กรของคุณไม่จำเป็นต้องลงทะเบียนซ้ำ</value>
   </data>
   <data name="Yubikey &amp; TOTP" xml:space="preserve">
@@ -911,4 +912,5 @@
   <data name="is Free Software" xml:space="preserve">
     <value>เป็นซอฟต์แวร์เสรี</value>
   </data>
+
 </root>
